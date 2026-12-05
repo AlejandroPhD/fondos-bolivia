@@ -6,6 +6,8 @@ Alejandro Vargas Sánchez · Servicio independiente de la Autoridad de Supervisi
 [Consultar y descargar](https://alejandrophd.github.io/fondos-bolivia/) · [API: manifiesto](https://alejandrophd.github.io/fondos-bolivia/api/v1/manifest.json) ·
 [Catálogo](https://alejandrophd.github.io/fondos-bolivia/api/v1/catalog.json) · [Guía de conexión](clients/README.md)
 
+[Descargas: API CSV/JSON y base SQLite](https://github.com/AlejandroPhD/fondos-bolivia/releases/tag/datos-20261205T134956Z-f9eae09c)
+
 | Cobertura inicial | Cantidad |
 |---|---:|
 | Fondos con historia | 101 |
@@ -80,7 +82,17 @@ datos públicos de ASFI organizados para consulta*. Edición
 
 ## Desarrollo y publicación
 
-Validar: `python tools/validate_publication.py`. Vista local:
+Los datos completos se almacenan en una release versionada, fuera del historial
+Git. Se ofrecen dos ZIP independientes, uno con la API CSV/JSON y otro con la
+base maestra SQLite, acompañados de `SHA256SUMS.txt`.
+`dataset-release.json` fija la URL, el tamaño y el SHA256 del paquete de API.
+GitHub Actions recupera esa edición, valida sus archivos y publica la API
+completa en Pages. El repositorio Git contiene el código, los contratos y la
+configuración; clonar solo el código no descarga toda la base.
+
+Preparar los datos: `python tools/materialize_dataset.py` (o añadir
+`--archive RUTA_AL_ZIP` para usar el paquete local). Luego validar:
+`python tools/validate_publication.py`. Vista local:
 `python -m http.server 8765 --bind 127.0.0.1 --directory site`.
 El despliegue usa GitHub Actions y GitHub Pages, con raíz `site/` y rutas relativas
 compatibles con `fondos-bolivia/`. No se requieren credenciales en los clientes.

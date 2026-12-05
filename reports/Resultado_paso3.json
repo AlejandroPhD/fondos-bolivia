@@ -1,0 +1,31 @@
+{
+  "result": "passed",
+  "stage": 3,
+  "scope": "Local consumer pilot and reusable clients",
+  "dataset_version": "20261205T134956Z-f9eae09c",
+  "client_version": "0.1.0",
+  "data_max_date": "2026-11-29",
+  "checks": {
+    "python_http_and_pandas": 34,
+    "python_snapshot_faults": 11,
+    "javascript_node_http_and_faults": 44,
+    "real_browser_cross_origin": 15
+  },
+  "integrity_report": "reports/Integridad_paso3.json",
+  "clients": [
+    "clients/python",
+    "clients/javascript/fondos-client.mjs"
+  ],
+  "pilot": "clients/pilot",
+  "guide": "clients/README.md",
+  "current_data_query_all_series_rows_2026_11_16_to_20": 440,
+  "remote_publication": false,
+  "daily_update_implemented": false,
+  "existing_analysis_app_modified": false,
+  "limits": [
+    "Public-domain CORS remains to be verified after deployment",
+    "Consumer caches are in-memory per client instance",
+    "Other applications need an adapter; not Yahoo Finance protocol",
+    "No benchmarks, adjusted NAV or automatic currency conversion"
+  ]
+}

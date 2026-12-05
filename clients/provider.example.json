@@ -1,0 +1,31 @@
+{
+  "provider_id": "fondos_bolivia_asfi",
+  "display_name": "Fondos de inversión Bolivia · datos ASFI",
+  "status": "public_distribution_configuration",
+  "base_url": "https://alejandrophd.github.io/fondos-bolivia/",
+  "schema_version": "1.0.0",
+  "client_version": "0.1.0",
+  "api_prefix": "/api/v1/",
+  "discovery": "manifest.json",
+  "catalog": "catalog.json",
+  "latest": "latest.json",
+  "history": "manifest.files where role=series_partition and media_type=application/json",
+  "identity": [
+    "fund_id",
+    "series_id",
+    "observation_date"
+  ],
+  "date_field": "observation_date",
+  "default_measure": "quota_value",
+  "currency_field": "currency",
+  "currency_segment_field": "segment_id",
+  "quality_field": "quality_flags",
+  "date_bounds": "inclusive",
+  "missing_value_policy": "preserve_null_do_not_fill",
+  "matrix_join": "explicit_intersection_or_union",
+  "integrity": "manifest_sha256_and_consistent_snapshot",
+  "rate_units": "ASFI published percent; not cumulative horizon returns",
+  "requires_application_adapter": true,
+  "yahoo_finance_protocol_compatible": false,
+  "note": "Configuration for an application adapter; not an executable plugin or Yahoo Finance protocol."
+}

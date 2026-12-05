@@ -1,0 +1,990 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:avs:fondos:schemas:1.0.0",
+  "title": "Contratos de datos ASFI para publicación estática",
+  "description": "Diseño de etapa 1. Aplicar el $defs correspondiente; reglas entre filas, IDs y manifiesto están en Politica_actualizacion.json. No es una API desplegada.",
+  "$defs": {
+    "Observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "fund_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]{2,20}$"
+        },
+        "series_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$",
+          "maxLength": 50
+        },
+        "observation_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "currency": {
+          "type": "string",
+          "enum": [
+            "BOB",
+            "USD",
+            "UFV"
+          ]
+        },
+        "segment_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*-R[0-9]{3,}$"
+        },
+        "quota_value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "units_outstanding": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reported_rate_1d_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reported_rate_30d_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reported_rate_90d_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reported_rate_180d_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reported_rate_360d_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "reported_effective_annual_rate_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "liquidity_total": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "portfolio_net": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "portfolio_gross": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "participant_count": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "source_file_id": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "source_sheet": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_row": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_series_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_currency_code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quality_flags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "negative_liquidity_reported",
+              "negative_quota_reported",
+              "negative_units_reported",
+              "negative_participants_reported",
+              "negative_portfolio_reported",
+              "missing_source_value",
+              "unreviewed_currency_transition",
+              "source_value_warning"
+            ]
+          }
+        }
+      },
+      "required": [
+        "fund_id",
+        "series_id",
+        "observation_date",
+        "currency",
+        "segment_id",
+        "quota_value",
+        "units_outstanding",
+        "reported_rate_1d_pct",
+        "reported_rate_30d_pct",
+        "reported_rate_90d_pct",
+        "reported_rate_180d_pct",
+        "reported_rate_360d_pct",
+        "reported_effective_annual_rate_pct",
+        "liquidity_total",
+        "portfolio_net",
+        "portfolio_gross",
+        "participant_count",
+        "source_file_id",
+        "source_sheet",
+        "source_row",
+        "source_series_label",
+        "source_currency_code",
+        "quality_flags"
+      ],
+      "description": "Campos publicados y trazabilidad. Los números negativos de origen se conservan con alertas. Unicidad serie/fecha y referencias se validan como reglas relacionales."
+    },
+    "CurrencySegment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "segment_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*-R[0-9]{3,}$"
+        },
+        "currency": {
+          "type": "string",
+          "enum": [
+            "BOB",
+            "USD",
+            "UFV"
+          ]
+        },
+        "first_observation_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "last_observation_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "observations": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "event_interpretation": {
+          "type": "string",
+          "enum": [
+            "observed_currency_transition_unreviewed",
+            "initial_observed_currency"
+          ]
+        }
+      },
+      "required": [
+        "segment_id",
+        "currency",
+        "first_observation_date",
+        "last_observation_date",
+        "observations",
+        "event_interpretation"
+      ]
+    },
+    "Series": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "series_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$",
+          "maxLength": 50
+        },
+        "fund_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]{2,20}$"
+        },
+        "source_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "first_observation_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "last_observation_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "observations": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "currency_segments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CurrencySegment"
+          }
+        }
+      },
+      "required": [
+        "series_id",
+        "fund_id",
+        "source_label",
+        "first_observation_date",
+        "last_observation_date",
+        "observations",
+        "currency_segments"
+      ]
+    },
+    "Fund": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "fund_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]{2,20}$"
+        },
+        "source_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fund_type": {
+          "type": "string",
+          "enum": [
+            "open_end",
+            "closed_end"
+          ]
+        },
+        "history_status": {
+          "type": "string",
+          "enum": [
+            "available",
+            "not_published_in_source_selector"
+          ]
+        },
+        "reporting_status": {
+          "type": "string",
+          "enum": [
+            "reporting_at_reference_cutoff",
+            "historical_series",
+            "not_assessed_without_history"
+          ]
+        },
+        "series_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$",
+            "maxLength": 50
+          }
+        },
+        "first_observation_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "last_observation_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "observations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "legal_status_verified": {
+          "type": "boolean",
+          "const": false
+        }
+      },
+      "required": [
+        "fund_id",
+        "source_name",
+        "fund_type",
+        "history_status",
+        "reporting_status",
+        "series_ids",
+        "first_observation_date",
+        "last_observation_date",
+        "observations",
+        "legal_status_verified"
+      ],
+      "description": "Estado de reporte operativo, sin declarar vigencia/cancelación legal. Nombre proviene del catálogo, no se atribuye vigencia histórica a ese nombre."
+    },
+    "Catalog": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "funds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Fund"
+          }
+        },
+        "series": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Series"
+          }
+        },
+        "capabilities": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "benchmarks": {
+              "const": false
+            },
+            "adjusted_nav": {
+              "const": false
+            },
+            "holdings": {
+              "const": false
+            },
+            "server_side_filters": {
+              "const": false
+            }
+          },
+          "required": [
+            "benchmarks",
+            "adjusted_nav",
+            "holdings",
+            "server_side_filters"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "funds",
+        "series",
+        "capabilities"
+      ]
+    },
+    "FundMetadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "fund": {
+          "$ref": "#/$defs/Fund"
+        },
+        "series": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Series"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "fund",
+        "series"
+      ]
+    },
+    "Partition": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "fund_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]{2,20}$"
+        },
+        "series_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$",
+          "maxLength": 50
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1900,
+          "maximum": 2199
+        },
+        "row_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Observation"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "fund_id",
+        "series_id",
+        "year",
+        "row_count",
+        "rows"
+      ],
+      "description": "Partición serie/año. No contiene dataset_version o timestamp de generación: reutilizable si sus bytes no cambian."
+    },
+    "Latest": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "row_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Observation"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "row_count",
+        "rows"
+      ],
+      "description": "Última observación de cada serie; sus fechas pueden diferir. Una fila por serie con historia."
+    },
+    "File": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)[A-Za-z0-9_./-]+\\.(json|csv)$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "media_type": {
+          "type": "string",
+          "enum": [
+            "application/json",
+            "text/csv"
+          ]
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "catalog",
+            "latest",
+            "dictionary",
+            "series_partition",
+            "fund_metadata",
+            "fund_history",
+            "sources",
+            "quality",
+            "corrections"
+          ]
+        },
+        "fund_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]{2,20}$"
+        },
+        "series_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$",
+          "maxLength": 50
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1900,
+          "maximum": 2199
+        },
+        "rows": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "bytes",
+        "media_type",
+        "role"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "role": {
+                "const": "series_partition"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "fund_id",
+              "series_id",
+              "year",
+              "rows"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "role": {
+                "enum": [
+                  "fund_history",
+                  "fund_metadata"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "fund_id"
+            ]
+          }
+        }
+      ]
+    },
+    "Manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "dataset_version": {
+          "type": "string",
+          "pattern": "^[0-9]{8}T[0-9]{6}Z-[a-f0-9]{8}$"
+        },
+        "published_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "max_observation_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "history_funds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "catalog_funds": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "series_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "observation_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/File"
+          }
+        },
+        "status_path": {
+          "const": "status.json"
+        },
+        "source": {
+          "const": "ASFI Evolutivo Fondos de Inversión"
+        },
+        "checks_state": {
+          "type": "string",
+          "enum": [
+            "passed",
+            "passed_with_warnings"
+          ]
+        },
+        "data_reuse_terms_status": {
+          "type": "string",
+          "enum": [
+            "verified_before_publication",
+            "pending_verification"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "dataset_version",
+        "published_at",
+        "max_observation_date",
+        "history_funds",
+        "catalog_funds",
+        "series_count",
+        "observation_count",
+        "files",
+        "status_path",
+        "source",
+        "checks_state",
+        "data_reuse_terms_status"
+      ],
+      "description": "Inventario de una publicación. published_at es publicación, no fecha del dato. pending_verification se admite en ejemplos/candidatos, pero bloquea el despliegue público por política. status.json es operativo y no integra los hashes del snapshot."
+    },
+    "FundUpdateStatus": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "fund_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]{2,20}$"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "not_checked",
+            "checked_no_change",
+            "updated",
+            "failed",
+            "no_published_history"
+          ]
+        },
+        "last_checked_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "last_observation_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "message": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "fund_id",
+        "outcome",
+        "last_checked_at",
+        "last_observation_date",
+        "message"
+      ]
+    },
+    "Status": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "active_dataset_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{8}T[0-9]{6}Z-[a-f0-9]{8}$"
+        },
+        "last_attempt_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "last_successful_publication_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "run_outcome": {
+          "type": "string",
+          "enum": [
+            "never_run",
+            "succeeded",
+            "no_change",
+            "failed"
+          ]
+        },
+        "funds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FundUpdateStatus"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "active_dataset_version",
+        "last_attempt_at",
+        "last_successful_publication_at",
+        "run_outcome",
+        "funds"
+      ]
+    },
+    "Source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_file_id": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "fund_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]{2,20}$"
+        },
+        "original_filename": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retrieved_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "retrieved_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "archive_reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "source_file_id",
+        "fund_id",
+        "original_filename",
+        "retrieved_on",
+        "retrieved_at",
+        "source_url",
+        "archive_reference",
+        "bytes"
+      ],
+      "description": "La descarga inicial se conoce por día: no inventar hora. Archivo físico de originales se conserva fuera del sitio operativo."
+    },
+    "SourceIndex": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Source"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "sources"
+      ]
+    },
+    "QualityIssue": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "series_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$",
+          "maxLength": 50
+        },
+        "observation_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "field": {
+          "type": "string",
+          "minLength": 1
+        },
+        "flag": {
+          "type": "string",
+          "enum": [
+            "negative_liquidity_reported",
+            "negative_quota_reported",
+            "negative_units_reported",
+            "negative_participants_reported",
+            "negative_portfolio_reported",
+            "missing_source_value",
+            "unreviewed_currency_transition",
+            "source_value_warning"
+          ]
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "warning"
+          ]
+        },
+        "source_file_id": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "series_id",
+        "observation_date",
+        "field",
+        "flag",
+        "severity",
+        "source_file_id"
+      ]
+    },
+    "QualityReport": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/QualityIssue"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "issues"
+      ]
+    },
+    "Correction": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "series_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$",
+          "maxLength": 50
+        },
+        "observation_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "field": {
+          "type": "string",
+          "minLength": 1
+        },
+        "old_value": {
+          "type": [
+            "string",
+            "number",
+            "boolean",
+            "null"
+          ]
+        },
+        "new_value": {
+          "type": [
+            "string",
+            "number",
+            "boolean",
+            "null"
+          ]
+        },
+        "old_source_file_id": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "new_source_file_id": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "detected_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "reason": {
+          "type": "string",
+          "enum": [
+            "source_revision",
+            "parser_fix",
+            "metadata_fix"
+          ]
+        }
+      },
+      "required": [
+        "series_id",
+        "observation_date",
+        "field",
+        "old_value",
+        "new_value",
+        "old_source_file_id",
+        "new_source_file_id",
+        "detected_at",
+        "reason"
+      ]
+    },
+    "CorrectionLog": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "changes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Correction"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "changes"
+      ]
+    }
+  }
+}

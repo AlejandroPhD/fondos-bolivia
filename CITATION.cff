@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite también a ASFI como fuente original de los datos."
+type: dataset
+title: "Fondos de inversión de Bolivia: datos públicos de ASFI organizados para consulta"
+authors:
+  - family-names: "Vargas Sánchez"
+    given-names: "Alejandro"
+version: "20261205T134956Z-f9eae09c"
+date-released: 2026-12-05
+url: "https://github.com/AlejandroPhD/fondos-bolivia"
+repository-code: "https://github.com/AlejandroPhD/fondos-bolivia"
+keywords:
+  - fondos de inversión
+  - Bolivia
+  - ASFI
+  - series temporales

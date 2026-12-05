@@ -1,0 +1,7 @@
+{
+  "result": "passed",
+  "tests": 11,
+  "failures": 0,
+  "errors": 0,
+  "scope": "Synthetic snapshot fixtures; no real API mutation"
+}

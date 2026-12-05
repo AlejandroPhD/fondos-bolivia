@@ -1,0 +1,9 @@
+{
+  "name": "@avs/fondos-bolivia",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "exports": "./fondos-client.mjs",
+  "engines": { "node": ">=20" },
+  "description": "Cliente de lectura de la base ASFI; navegador y Node, sin dependencias externas"
+}

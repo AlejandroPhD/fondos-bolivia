@@ -1,0 +1,4559 @@
+{
+  "dataset_version": "20261205T134956Z-f9eae09c",
+  "expected_from": "SQLite read-only independent SQL selection",
+  "cases": [
+    {
+      "name": "Un fondo y límites inclusivos",
+      "python_options": {
+        "fund_ids": [
+          "AME"
+        ],
+        "start": "2026-11-16",
+        "end": "2026-11-20",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "javascript_options": {
+        "fundIds": [
+          "AME"
+        ],
+        "start": "2026-11-16",
+        "end": "2026-11-20",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "rows": [
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2184.3602
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2185.3474
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2186.6485
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2185.6035
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2187.2958
+        }
+      ]
+    },
+    {
+      "name": "Varios fondos y varias variables",
+      "python_options": {
+        "fund_ids": [
+          "AME",
+          "FOL"
+        ],
+        "start": "2026-11-16",
+        "end": "2026-11-20",
+        "fields": [
+          "quota_value",
+          "reported_rate_30d_pct"
+        ]
+      },
+      "javascript_options": {
+        "fundIds": [
+          "AME",
+          "FOL"
+        ],
+        "start": "2026-11-16",
+        "end": "2026-11-20",
+        "fields": [
+          "quota_value",
+          "reported_rate_30d_pct"
+        ]
+      },
+      "rows": [
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2184.3602,
+          "reported_rate_30d_pct": 4.1764
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2185.3474,
+          "reported_rate_30d_pct": 3.8053
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2186.6485,
+          "reported_rate_30d_pct": 4.3921
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2185.6035,
+          "reported_rate_30d_pct": 3.9368
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2187.2958,
+          "reported_rate_30d_pct": 4.4615
+        },
+        {
+          "fund_id": "FOL",
+          "series_id": "FOL",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "FOL-R001",
+          "quality_flags": [],
+          "quota_value": 274.9183,
+          "reported_rate_30d_pct": -0.2131
+        },
+        {
+          "fund_id": "FOL",
+          "series_id": "FOL",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "FOL-R001",
+          "quality_flags": [],
+          "quota_value": 274.9201,
+          "reported_rate_30d_pct": -0.2081
+        },
+        {
+          "fund_id": "FOL",
+          "series_id": "FOL",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "FOL-R001",
+          "quality_flags": [],
+          "quota_value": 274.9222,
+          "reported_rate_30d_pct": -0.202
+        },
+        {
+          "fund_id": "FOL",
+          "series_id": "FOL",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "FOL-R001",
+          "quality_flags": [],
+          "quota_value": 274.9252,
+          "reported_rate_30d_pct": -0.1916
+        },
+        {
+          "fund_id": "FOL",
+          "series_id": "FOL",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "FOL-R001",
+          "quality_flags": [],
+          "quota_value": 274.9268,
+          "reported_rate_30d_pct": -0.1869
+        }
+      ]
+    },
+    {
+      "name": "Dos clases elegidas explícitamente",
+      "python_options": {
+        "series_ids": [
+          "CGF-A",
+          "CGF-B"
+        ],
+        "start": "2026-11-16",
+        "end": "2026-11-18",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "javascript_options": {
+        "seriesIds": [
+          "CGF-A",
+          "CGF-B"
+        ],
+        "start": "2026-11-16",
+        "end": "2026-11-18",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "rows": [
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-A",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "CGF-A-R001",
+          "quality_flags": [],
+          "quota_value": 1671774.5768
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-A",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "CGF-A-R001",
+          "quality_flags": [],
+          "quota_value": 1672046.2402
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-A",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "CGF-A-R001",
+          "quality_flags": [],
+          "quota_value": 1672317.9477
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-B",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "CGF-B-R001",
+          "quality_flags": [],
+          "quota_value": 6612023.2658
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-B",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "CGF-B-R001",
+          "quality_flags": [],
+          "quota_value": 6617018.1555
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-B",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "CGF-B-R001",
+          "quality_flags": [],
+          "quota_value": 6622965.0493
+        }
+      ]
+    },
+    {
+      "name": "Historia con transición de moneda",
+      "python_options": {
+        "fund_ids": [
+          "GFC"
+        ],
+        "start": "2025-06-29",
+        "end": "2025-07-02",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "javascript_options": {
+        "fundIds": [
+          "GFC"
+        ],
+        "start": "2025-06-29",
+        "end": "2025-07-02",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "rows": [
+        {
+          "fund_id": "GFC",
+          "series_id": "GFC",
+          "observation_date": "2025-06-29",
+          "currency": "USD",
+          "segment_id": "GFC-R001",
+          "quality_flags": [],
+          "quota_value": 23015.4396
+        },
+        {
+          "fund_id": "GFC",
+          "series_id": "GFC",
+          "observation_date": "2025-06-30",
+          "currency": "USD",
+          "segment_id": "GFC-R001",
+          "quality_flags": [],
+          "quota_value": 23015.1059
+        },
+        {
+          "fund_id": "GFC",
+          "series_id": "GFC",
+          "observation_date": "2025-07-01",
+          "currency": "UFV",
+          "segment_id": "GFC-R002",
+          "quality_flags": [],
+          "quota_value": 57493.3286
+        },
+        {
+          "fund_id": "GFC",
+          "series_id": "GFC",
+          "observation_date": "2025-07-02",
+          "currency": "UFV",
+          "segment_id": "GFC-R002",
+          "quality_flags": [],
+          "quota_value": 57469.8233
+        }
+      ]
+    },
+    {
+      "name": "Selección de moneda UFV",
+      "python_options": {
+        "fund_ids": [
+          "GFC"
+        ],
+        "start": "2025-06-29",
+        "end": "2025-07-02",
+        "currency": "UFV",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "javascript_options": {
+        "fundIds": [
+          "GFC"
+        ],
+        "start": "2025-06-29",
+        "end": "2025-07-02",
+        "currency": "UFV",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "rows": [
+        {
+          "fund_id": "GFC",
+          "series_id": "GFC",
+          "observation_date": "2025-07-01",
+          "currency": "UFV",
+          "segment_id": "GFC-R002",
+          "quality_flags": [],
+          "quota_value": 57493.3286
+        },
+        {
+          "fund_id": "GFC",
+          "series_id": "GFC",
+          "observation_date": "2025-07-02",
+          "currency": "UFV",
+          "segment_id": "GFC-R002",
+          "quality_flags": [],
+          "quota_value": 57469.8233
+        }
+      ]
+    },
+    {
+      "name": "Liquidez negativa fuente con alerta",
+      "python_options": {
+        "fund_ids": [
+          "BSK"
+        ],
+        "start": "1999-07-23",
+        "end": "1999-07-26",
+        "fields": [
+          "liquidity_total"
+        ]
+      },
+      "javascript_options": {
+        "fundIds": [
+          "BSK"
+        ],
+        "start": "1999-07-23",
+        "end": "1999-07-26",
+        "fields": [
+          "liquidity_total"
+        ]
+      },
+      "rows": [
+        {
+          "fund_id": "BSK",
+          "series_id": "BSK",
+          "observation_date": "1999-07-23",
+          "currency": "USD",
+          "segment_id": "BSK-R001",
+          "quality_flags": [
+            "negative_liquidity_reported"
+          ],
+          "liquidity_total": -47953.41
+        },
+        {
+          "fund_id": "BSK",
+          "series_id": "BSK",
+          "observation_date": "1999-07-24",
+          "currency": "USD",
+          "segment_id": "BSK-R001",
+          "quality_flags": [
+            "negative_liquidity_reported"
+          ],
+          "liquidity_total": -47928.29
+        },
+        {
+          "fund_id": "BSK",
+          "series_id": "BSK",
+          "observation_date": "1999-07-25",
+          "currency": "USD",
+          "segment_id": "BSK-R001",
+          "quality_flags": [
+            "negative_liquidity_reported"
+          ],
+          "liquidity_total": -47928.29
+        },
+        {
+          "fund_id": "BSK",
+          "series_id": "BSK",
+          "observation_date": "1999-07-26",
+          "currency": "USD",
+          "segment_id": "BSK-R001",
+          "quality_flags": [
+            "negative_liquidity_reported"
+          ],
+          "liquidity_total": -47928.29
+        }
+      ]
+    },
+    {
+      "name": "Fondo histórico conservado",
+      "python_options": {
+        "fund_ids": [
+          "CFU"
+        ],
+        "start": "2009-04-21",
+        "end": "2009-04-23",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "javascript_options": {
+        "fundIds": [
+          "CFU"
+        ],
+        "start": "2009-04-21",
+        "end": "2009-04-23",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "rows": [
+        {
+          "fund_id": "CFU",
+          "series_id": "CFU",
+          "observation_date": "2009-04-21",
+          "currency": "UFV",
+          "segment_id": "CFU-R001",
+          "quality_flags": [],
+          "quota_value": 996.9784
+        },
+        {
+          "fund_id": "CFU",
+          "series_id": "CFU",
+          "observation_date": "2009-04-22",
+          "currency": "UFV",
+          "segment_id": "CFU-R001",
+          "quality_flags": [],
+          "quota_value": 996.9369
+        },
+        {
+          "fund_id": "CFU",
+          "series_id": "CFU",
+          "observation_date": "2009-04-23",
+          "currency": "UFV",
+          "segment_id": "CFU-R001",
+          "quality_flags": [],
+          "quota_value": 996.8953
+        }
+      ]
+    },
+    {
+      "name": "Consulta que cruza dos años",
+      "python_options": {
+        "fund_ids": [
+          "AME"
+        ],
+        "start": "2025-12-30",
+        "end": "2026-01-02",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "javascript_options": {
+        "fundIds": [
+          "AME"
+        ],
+        "start": "2025-12-30",
+        "end": "2026-01-02",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "rows": [
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2025-12-30",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 1931.2811
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2025-12-31",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 1931.6088
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-01-01",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 1931.8847
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-01-02",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 1932.1607
+        }
+      ]
+    },
+    {
+      "name": "Todos los fondos con disponibilidad visible",
+      "python_options": {
+        "all_funds": true,
+        "all_series": true,
+        "allow_empty": true,
+        "start": "2026-11-16",
+        "end": "2026-11-20",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "javascript_options": {
+        "allFunds": true,
+        "allSeries": true,
+        "allowEmpty": true,
+        "start": "2026-11-16",
+        "end": "2026-11-20",
+        "fields": [
+          "quota_value"
+        ]
+      },
+      "rows": [
+        {
+          "fund_id": "AEG",
+          "series_id": "AEG",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "AEG-R001",
+          "quality_flags": [],
+          "quota_value": 1067.3553
+        },
+        {
+          "fund_id": "AEG",
+          "series_id": "AEG",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "AEG-R001",
+          "quality_flags": [],
+          "quota_value": 1067.5089
+        },
+        {
+          "fund_id": "AEG",
+          "series_id": "AEG",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "AEG-R001",
+          "quality_flags": [],
+          "quota_value": 1067.6619
+        },
+        {
+          "fund_id": "AEG",
+          "series_id": "AEG",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "AEG-R001",
+          "quality_flags": [],
+          "quota_value": 1067.8156
+        },
+        {
+          "fund_id": "AEG",
+          "series_id": "AEG",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "AEG-R001",
+          "quality_flags": [],
+          "quota_value": 1067.9683
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2184.3602
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2185.3474
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2186.6485
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2185.6035
+        },
+        {
+          "fund_id": "AME",
+          "series_id": "AME",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "AME-R001",
+          "quality_flags": [],
+          "quota_value": 2187.2958
+        },
+        {
+          "fund_id": "AUF",
+          "series_id": "AUF",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "AUF-R001",
+          "quality_flags": [],
+          "quota_value": 1322.9385
+        },
+        {
+          "fund_id": "AUF",
+          "series_id": "AUF",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "AUF-R001",
+          "quality_flags": [],
+          "quota_value": 1323.0322
+        },
+        {
+          "fund_id": "AUF",
+          "series_id": "AUF",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "AUF-R001",
+          "quality_flags": [],
+          "quota_value": 1323.1269
+        },
+        {
+          "fund_id": "AUF",
+          "series_id": "AUF",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "AUF-R001",
+          "quality_flags": [],
+          "quota_value": 1323.2209
+        },
+        {
+          "fund_id": "AUF",
+          "series_id": "AUF",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "AUF-R001",
+          "quality_flags": [],
+          "quota_value": 1323.3264
+        },
+        {
+          "fund_id": "AVZ",
+          "series_id": "AVZ",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "AVZ-R001",
+          "quality_flags": [],
+          "quota_value": 280.2459
+        },
+        {
+          "fund_id": "AVZ",
+          "series_id": "AVZ",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "AVZ-R001",
+          "quality_flags": [],
+          "quota_value": 280.6409
+        },
+        {
+          "fund_id": "AVZ",
+          "series_id": "AVZ",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "AVZ-R001",
+          "quality_flags": [],
+          "quota_value": 281.2585
+        },
+        {
+          "fund_id": "AVZ",
+          "series_id": "AVZ",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "AVZ-R001",
+          "quality_flags": [],
+          "quota_value": 280.4893
+        },
+        {
+          "fund_id": "AVZ",
+          "series_id": "AVZ",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "AVZ-R001",
+          "quality_flags": [],
+          "quota_value": 281.348
+        },
+        {
+          "fund_id": "BEN",
+          "series_id": "BEN",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "BEN-R001",
+          "quality_flags": [],
+          "quota_value": 1366.3019
+        },
+        {
+          "fund_id": "BEN",
+          "series_id": "BEN",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "BEN-R001",
+          "quality_flags": [],
+          "quota_value": 1366.5236
+        },
+        {
+          "fund_id": "BEN",
+          "series_id": "BEN",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "BEN-R001",
+          "quality_flags": [],
+          "quota_value": 1366.7274
+        },
+        {
+          "fund_id": "BEN",
+          "series_id": "BEN",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "BEN-R001",
+          "quality_flags": [],
+          "quota_value": 1366.9358
+        },
+        {
+          "fund_id": "BEN",
+          "series_id": "BEN",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "BEN-R001",
+          "quality_flags": [],
+          "quota_value": 1367.1423
+        },
+        {
+          "fund_id": "BSK",
+          "series_id": "BSK",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "BSK-R001",
+          "quality_flags": [],
+          "quota_value": 194.8826
+        },
+        {
+          "fund_id": "BSK",
+          "series_id": "BSK",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "BSK-R001",
+          "quality_flags": [],
+          "quota_value": 194.8831
+        },
+        {
+          "fund_id": "BSK",
+          "series_id": "BSK",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "BSK-R001",
+          "quality_flags": [],
+          "quota_value": 194.8827
+        },
+        {
+          "fund_id": "BSK",
+          "series_id": "BSK",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "BSK-R001",
+          "quality_flags": [],
+          "quota_value": 194.899
+        },
+        {
+          "fund_id": "BSK",
+          "series_id": "BSK",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "BSK-R001",
+          "quality_flags": [],
+          "quota_value": 194.8943
+        },
+        {
+          "fund_id": "BSP",
+          "series_id": "BSP",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "BSP-R002",
+          "quality_flags": [],
+          "quota_value": 264.502
+        },
+        {
+          "fund_id": "BSP",
+          "series_id": "BSP",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "BSP-R002",
+          "quality_flags": [],
+          "quota_value": 264.5044
+        },
+        {
+          "fund_id": "BSP",
+          "series_id": "BSP",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "BSP-R002",
+          "quality_flags": [],
+          "quota_value": 264.5084
+        },
+        {
+          "fund_id": "BSP",
+          "series_id": "BSP",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "BSP-R002",
+          "quality_flags": [],
+          "quota_value": 264.5284
+        },
+        {
+          "fund_id": "BSP",
+          "series_id": "BSP",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "BSP-R002",
+          "quality_flags": [],
+          "quota_value": 264.531
+        },
+        {
+          "fund_id": "CBO",
+          "series_id": "CBO",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "CBO-R001",
+          "quality_flags": [],
+          "quota_value": 132.3974
+        },
+        {
+          "fund_id": "CBO",
+          "series_id": "CBO",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "CBO-R001",
+          "quality_flags": [],
+          "quota_value": 132.4145
+        },
+        {
+          "fund_id": "CBO",
+          "series_id": "CBO",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "CBO-R001",
+          "quality_flags": [],
+          "quota_value": 132.4332
+        },
+        {
+          "fund_id": "CBO",
+          "series_id": "CBO",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "CBO-R001",
+          "quality_flags": [],
+          "quota_value": 132.4457
+        },
+        {
+          "fund_id": "CBO",
+          "series_id": "CBO",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "CBO-R001",
+          "quality_flags": [],
+          "quota_value": 132.466
+        },
+        {
+          "fund_id": "CCP",
+          "series_id": "CCP",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "CCP-R001",
+          "quality_flags": [],
+          "quota_value": 152.5401
+        },
+        {
+          "fund_id": "CCP",
+          "series_id": "CCP",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "CCP-R001",
+          "quality_flags": [],
+          "quota_value": 152.5423
+        },
+        {
+          "fund_id": "CCP",
+          "series_id": "CCP",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "CCP-R001",
+          "quality_flags": [],
+          "quota_value": 152.5446
+        },
+        {
+          "fund_id": "CCP",
+          "series_id": "CCP",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "CCP-R001",
+          "quality_flags": [],
+          "quota_value": 152.5468
+        },
+        {
+          "fund_id": "CCP",
+          "series_id": "CCP",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "CCP-R001",
+          "quality_flags": [],
+          "quota_value": 152.5491
+        },
+        {
+          "fund_id": "CFB",
+          "series_id": "CFB",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "CFB-R001",
+          "quality_flags": [],
+          "quota_value": 1893.2041
+        },
+        {
+          "fund_id": "CFB",
+          "series_id": "CFB",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "CFB-R001",
+          "quality_flags": [],
+          "quota_value": 1893.5182
+        },
+        {
+          "fund_id": "CFB",
+          "series_id": "CFB",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "CFB-R001",
+          "quality_flags": [],
+          "quota_value": 1893.7992
+        },
+        {
+          "fund_id": "CFB",
+          "series_id": "CFB",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "CFB-R001",
+          "quality_flags": [],
+          "quota_value": 1893.9293
+        },
+        {
+          "fund_id": "CFB",
+          "series_id": "CFB",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "CFB-R001",
+          "quality_flags": [],
+          "quota_value": 1894.2381
+        },
+        {
+          "fund_id": "CFO",
+          "series_id": "CFO",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "CFO-R001",
+          "quality_flags": [],
+          "quota_value": 211.6338
+        },
+        {
+          "fund_id": "CFO",
+          "series_id": "CFO",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "CFO-R001",
+          "quality_flags": [],
+          "quota_value": 211.6352
+        },
+        {
+          "fund_id": "CFO",
+          "series_id": "CFO",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "CFO-R001",
+          "quality_flags": [],
+          "quota_value": 211.6374
+        },
+        {
+          "fund_id": "CFO",
+          "series_id": "CFO",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "CFO-R001",
+          "quality_flags": [],
+          "quota_value": 211.6389
+        },
+        {
+          "fund_id": "CFO",
+          "series_id": "CFO",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "CFO-R001",
+          "quality_flags": [],
+          "quota_value": 211.6405
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-A",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "CGF-A-R001",
+          "quality_flags": [],
+          "quota_value": 1671774.5768
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-A",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "CGF-A-R001",
+          "quality_flags": [],
+          "quota_value": 1672046.2402
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-A",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "CGF-A-R001",
+          "quality_flags": [],
+          "quota_value": 1672317.9477
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-A",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "CGF-A-R001",
+          "quality_flags": [],
+          "quota_value": 1672423.8323
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-A",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "CGF-A-R001",
+          "quality_flags": [],
+          "quota_value": 1672695.6012
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-B",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "CGF-B-R001",
+          "quality_flags": [],
+          "quota_value": 6612023.2658
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-B",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "CGF-B-R001",
+          "quality_flags": [],
+          "quota_value": 6617018.1555
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-B",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "CGF-B-R001",
+          "quality_flags": [],
+          "quota_value": 6622965.0493
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-B",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "CGF-B-R001",
+          "quality_flags": [],
+          "quota_value": 6623384.3895
+        },
+        {
+          "fund_id": "CGF",
+          "series_id": "CGF-B",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "CGF-B-R001",
+          "quality_flags": [],
+          "quota_value": 6630305.1498
+        },
+        {
+          "fund_id": "CMR",
+          "series_id": "CMR",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "CMR-R001",
+          "quality_flags": [],
+          "quota_value": 1572.0492
+        },
+        {
+          "fund_id": "CMR",
+          "series_id": "CMR",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "CMR-R001",
+          "quality_flags": [],
+          "quota_value": 1572.281
+        },
+        {
+          "fund_id": "CMR",
+          "series_id": "CMR",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "CMR-R001",
+          "quality_flags": [],
+          "quota_value": 1572.4911
+        },
+        {
+          "fund_id": "CMR",
+          "series_id": "CMR",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "CMR-R001",
+          "quality_flags": [],
+          "quota_value": 1572.9467
+        },
+        {
+          "fund_id": "CMR",
+          "series_id": "CMR",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "CMR-R001",
+          "quality_flags": [],
+          "quota_value": 1573.1549
+        },
+        {
+          "fund_id": "CPF",
+          "series_id": "CPF",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "CPF-R001",
+          "quality_flags": [],
+          "quota_value": 188051.026
+        },
+        {
+          "fund_id": "CPF",
+          "series_id": "CPF",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "CPF-R001",
+          "quality_flags": [],
+          "quota_value": 188108.0104
+        },
+        {
+          "fund_id": "CPF",
+          "series_id": "CPF",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "CPF-R001",
+          "quality_flags": [],
+          "quota_value": 188117.1706
+        },
+        {
+          "fund_id": "CPF",
+          "series_id": "CPF",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "CPF-R001",
+          "quality_flags": [],
+          "quota_value": 188105.6838
+        },
+        {
+          "fund_id": "CPF",
+          "series_id": "CPF",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "CPF-R001",
+          "quality_flags": [],
+          "quota_value": 188189.9704
+        },
+        {
+          "fund_id": "CRB",
+          "series_id": "CRB",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "CRB-R001",
+          "quality_flags": [],
+          "quota_value": 1788.0836
+        },
+        {
+          "fund_id": "CRB",
+          "series_id": "CRB",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "CRB-R001",
+          "quality_flags": [],
+          "quota_value": 1788.3101
+        },
+        {
+          "fund_id": "CRB",
+          "series_id": "CRB",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "CRB-R001",
+          "quality_flags": [],
+          "quota_value": 1788.5368
+        },
+        {
+          "fund_id": "CRB",
+          "series_id": "CRB",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "CRB-R001",
+          "quality_flags": [],
+          "quota_value": 1788.7622
+        },
+        {
+          "fund_id": "CRB",
+          "series_id": "CRB",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "CRB-R001",
+          "quality_flags": [],
+          "quota_value": 1789.0847
+        },
+        {
+          "fund_id": "CRF",
+          "series_id": "CRF",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "CRF-R001",
+          "quality_flags": [],
+          "quota_value": 125512.7043
+        },
+        {
+          "fund_id": "CRF",
+          "series_id": "CRF",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "CRF-R001",
+          "quality_flags": [],
+          "quota_value": 125527.7939
+        },
+        {
+          "fund_id": "CRF",
+          "series_id": "CRF",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "CRF-R001",
+          "quality_flags": [],
+          "quota_value": 125542.9938
+        },
+        {
+          "fund_id": "CRF",
+          "series_id": "CRF",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "CRF-R001",
+          "quality_flags": [],
+          "quota_value": 125557.7242
+        },
+        {
+          "fund_id": "CRF",
+          "series_id": "CRF",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "CRF-R001",
+          "quality_flags": [],
+          "quota_value": 125572.8937
+        },
+        {
+          "fund_id": "CRR",
+          "series_id": "CRR",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "CRR-R001",
+          "quality_flags": [],
+          "quota_value": 89725.8973
+        },
+        {
+          "fund_id": "CRR",
+          "series_id": "CRR",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "CRR-R001",
+          "quality_flags": [],
+          "quota_value": 89746.7777
+        },
+        {
+          "fund_id": "CRR",
+          "series_id": "CRR",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "CRR-R001",
+          "quality_flags": [],
+          "quota_value": 89775.0605
+        },
+        {
+          "fund_id": "CRR",
+          "series_id": "CRR",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "CRR-R001",
+          "quality_flags": [],
+          "quota_value": 89795.5735
+        },
+        {
+          "fund_id": "CRR",
+          "series_id": "CRR",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "CRR-R001",
+          "quality_flags": [],
+          "quota_value": 89825.2248
+        },
+        {
+          "fund_id": "DFA",
+          "series_id": "DFA",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "DFA-R001",
+          "quality_flags": [],
+          "quota_value": 773.5671
+        },
+        {
+          "fund_id": "DFA",
+          "series_id": "DFA",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "DFA-R001",
+          "quality_flags": [],
+          "quota_value": 773.6441
+        },
+        {
+          "fund_id": "DFA",
+          "series_id": "DFA",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "DFA-R001",
+          "quality_flags": [],
+          "quota_value": 773.7385
+        },
+        {
+          "fund_id": "DFA",
+          "series_id": "DFA",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "DFA-R001",
+          "quality_flags": [],
+          "quota_value": 773.8342
+        },
+        {
+          "fund_id": "DFA",
+          "series_id": "DFA",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "DFA-R001",
+          "quality_flags": [],
+          "quota_value": 773.9448
+        },
+        {
+          "fund_id": "DIV",
+          "series_id": "DIV",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "DIV-R001",
+          "quality_flags": [],
+          "quota_value": 2065.9612
+        },
+        {
+          "fund_id": "DIV",
+          "series_id": "DIV",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "DIV-R001",
+          "quality_flags": [],
+          "quota_value": 2065.6976
+        },
+        {
+          "fund_id": "DIV",
+          "series_id": "DIV",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "DIV-R001",
+          "quality_flags": [],
+          "quota_value": 2064.4577
+        },
+        {
+          "fund_id": "DIV",
+          "series_id": "DIV",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "DIV-R001",
+          "quality_flags": [],
+          "quota_value": 2066.0233
+        },
+        {
+          "fund_id": "DIV",
+          "series_id": "DIV",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "DIV-R001",
+          "quality_flags": [],
+          "quota_value": 2064.132
+        },
+        {
+          "fund_id": "DMC",
+          "series_id": "DMC",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "DMC-R001",
+          "quality_flags": [],
+          "quota_value": 612.5473
+        },
+        {
+          "fund_id": "DMC",
+          "series_id": "DMC",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "DMC-R001",
+          "quality_flags": [],
+          "quota_value": 612.6324
+        },
+        {
+          "fund_id": "DMC",
+          "series_id": "DMC",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "DMC-R001",
+          "quality_flags": [],
+          "quota_value": 612.7176
+        },
+        {
+          "fund_id": "DMC",
+          "series_id": "DMC",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "DMC-R001",
+          "quality_flags": [],
+          "quota_value": 612.7948
+        },
+        {
+          "fund_id": "DMC",
+          "series_id": "DMC",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "DMC-R001",
+          "quality_flags": [],
+          "quota_value": 612.8904
+        },
+        {
+          "fund_id": "DUN",
+          "series_id": "DUN",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "DUN-R002",
+          "quality_flags": [],
+          "quota_value": 771.9351
+        },
+        {
+          "fund_id": "DUN",
+          "series_id": "DUN",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "DUN-R002",
+          "quality_flags": [],
+          "quota_value": 771.9995
+        },
+        {
+          "fund_id": "DUN",
+          "series_id": "DUN",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "DUN-R002",
+          "quality_flags": [],
+          "quota_value": 772.0535
+        },
+        {
+          "fund_id": "DUN",
+          "series_id": "DUN",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "DUN-R002",
+          "quality_flags": [],
+          "quota_value": 772.1104
+        },
+        {
+          "fund_id": "DUN",
+          "series_id": "DUN",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "DUN-R002",
+          "quality_flags": [],
+          "quota_value": 772.2067
+        },
+        {
+          "fund_id": "EAF",
+          "series_id": "EAF",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "EAF-R001",
+          "quality_flags": [],
+          "quota_value": 9715.1609
+        },
+        {
+          "fund_id": "EAF",
+          "series_id": "EAF",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "EAF-R001",
+          "quality_flags": [],
+          "quota_value": 9715.9669
+        },
+        {
+          "fund_id": "EAF",
+          "series_id": "EAF",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "EAF-R001",
+          "quality_flags": [],
+          "quota_value": 9717.3162
+        },
+        {
+          "fund_id": "EAF",
+          "series_id": "EAF",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "EAF-R001",
+          "quality_flags": [],
+          "quota_value": 9716.8049
+        },
+        {
+          "fund_id": "EAF",
+          "series_id": "EAF",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "EAF-R001",
+          "quality_flags": [],
+          "quota_value": 9718.1404
+        },
+        {
+          "fund_id": "EFE",
+          "series_id": "EFE",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "EFE-R001",
+          "quality_flags": [],
+          "quota_value": 228.0154
+        },
+        {
+          "fund_id": "EFE",
+          "series_id": "EFE",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "EFE-R001",
+          "quality_flags": [],
+          "quota_value": 227.9969
+        },
+        {
+          "fund_id": "EFE",
+          "series_id": "EFE",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "EFE-R001",
+          "quality_flags": [],
+          "quota_value": 228.0003
+        },
+        {
+          "fund_id": "EFE",
+          "series_id": "EFE",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "EFE-R001",
+          "quality_flags": [],
+          "quota_value": 228.0036
+        },
+        {
+          "fund_id": "EFE",
+          "series_id": "EFE",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "EFE-R001",
+          "quality_flags": [],
+          "quota_value": 228.0077
+        },
+        {
+          "fund_id": "ELI",
+          "series_id": "ELI",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "ELI-R001",
+          "quality_flags": [],
+          "quota_value": 629871.8192
+        },
+        {
+          "fund_id": "ELI",
+          "series_id": "ELI",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "ELI-R001",
+          "quality_flags": [],
+          "quota_value": 629970.0812
+        },
+        {
+          "fund_id": "ELI",
+          "series_id": "ELI",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "ELI-R001",
+          "quality_flags": [],
+          "quota_value": 630035.7715
+        },
+        {
+          "fund_id": "ELI",
+          "series_id": "ELI",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "ELI-R001",
+          "quality_flags": [],
+          "quota_value": 630090.304
+        },
+        {
+          "fund_id": "ELI",
+          "series_id": "ELI",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "ELI-R001",
+          "quality_flags": [],
+          "quota_value": 630178.4393
+        },
+        {
+          "fund_id": "EMP",
+          "series_id": "EMP",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "EMP-R001",
+          "quality_flags": [],
+          "quota_value": 103.9095
+        },
+        {
+          "fund_id": "EMP",
+          "series_id": "EMP",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "EMP-R001",
+          "quality_flags": [],
+          "quota_value": 103.9118
+        },
+        {
+          "fund_id": "EMP",
+          "series_id": "EMP",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "EMP-R001",
+          "quality_flags": [],
+          "quota_value": 103.916
+        },
+        {
+          "fund_id": "EMP",
+          "series_id": "EMP",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "EMP-R001",
+          "quality_flags": [],
+          "quota_value": 103.9182
+        },
+        {
+          "fund_id": "EMP",
+          "series_id": "EMP",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "EMP-R001",
+          "quality_flags": [],
+          "quota_value": 103.9186
+        },
+        {
+          "fund_id": "EXP",
+          "series_id": "EXP",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "EXP-R001",
+          "quality_flags": [],
+          "quota_value": 274387.124
+        },
+        {
+          "fund_id": "EXP",
+          "series_id": "EXP",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "EXP-R001",
+          "quality_flags": [],
+          "quota_value": 274460.7847
+        },
+        {
+          "fund_id": "EXP",
+          "series_id": "EXP",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "EXP-R001",
+          "quality_flags": [],
+          "quota_value": 274556.628
+        },
+        {
+          "fund_id": "EXP",
+          "series_id": "EXP",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "EXP-R001",
+          "quality_flags": [],
+          "quota_value": 274529.4412
+        },
+        {
+          "fund_id": "EXP",
+          "series_id": "EXP",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "EXP-R001",
+          "quality_flags": [],
+          "quota_value": 274649.2368
+        },
+        {
+          "fund_id": "FAE",
+          "series_id": "FAE",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "FAE-R001",
+          "quality_flags": [],
+          "quota_value": 502458.8982
+        },
+        {
+          "fund_id": "FAE",
+          "series_id": "FAE",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "FAE-R001",
+          "quality_flags": [],
+          "quota_value": 502520.4865
+        },
+        {
+          "fund_id": "FAE",
+          "series_id": "FAE",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "FAE-R001",
+          "quality_flags": [],
+          "quota_value": 502586.806
+        },
+        {
+          "fund_id": "FAE",
+          "series_id": "FAE",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "FAE-R001",
+          "quality_flags": [],
+          "quota_value": 502650.9002
+        },
+        {
+          "fund_id": "FAE",
+          "series_id": "FAE",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "FAE-R001",
+          "quality_flags": [],
+          "quota_value": 502722.5511
+        },
+        {
+          "fund_id": "FDO",
+          "series_id": "FDO",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "FDO-R001",
+          "quality_flags": [],
+          "quota_value": 107.2201
+        },
+        {
+          "fund_id": "FDO",
+          "series_id": "FDO",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "FDO-R001",
+          "quality_flags": [],
+          "quota_value": 107.2218
+        },
+        {
+          "fund_id": "FDO",
+          "series_id": "FDO",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "FDO-R001",
+          "quality_flags": [],
+          "quota_value": 107.2235
+        },
+        {
+          "fund_id": "FDO",
+          "series_id": "FDO",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "FDO-R001",
+          "quality_flags": [],
+          "quota_value": 107.2253
+        },
+        {
+          "fund_id": "FDO",
+          "series_id": "FDO",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "FDO-R001",
+          "quality_flags": [],
+          "quota_value": 107.227
+        },
+        {
+          "fund_id": "FFA",
+          "series_id": "FFA",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "FFA-R001",
+          "quality_flags": [],
+          "quota_value": 564.4918
+        },
+        {
+          "fund_id": "FFA",
+          "series_id": "FFA",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "FFA-R001",
+          "quality_flags": [],
+          "quota_value": 564.6003
+        },
+        {
+          "fund_id": "FFA",
+          "series_id": "FFA",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "FFA-R001",
+          "quality_flags": [],
+          "quota_value": 564.7077
+        },
+        {
+          "fund_id": "FFA",
+          "series_id": "FFA",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "FFA-R001",
+          "quality_flags": [],
+          "quota_value": 564.8062
+        },
+        {
+          "fund_id": "FFA",
+          "series_id": "FFA",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "FFA-R001",
+          "quality_flags": [],
+          "quota_value": 564.911
+        },
+        {
+          "fund_id": "FFC",
+          "series_id": "FFC",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "FFC-R001",
+          "quality_flags": [],
+          "quota_value": 196634.943
+        },
+        {
+          "fund_id": "FFC",
+          "series_id": "FFC",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "FFC-R001",
+          "quality_flags": [],
+          "quota_value": 196706.4168
+        },
+        {
+          "fund_id": "FFC",
+          "series_id": "FFC",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "FFC-R001",
+          "quality_flags": [],
+          "quota_value": 196807.6972
+        },
+        {
+          "fund_id": "FFC",
+          "series_id": "FFC",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "FFC-R001",
+          "quality_flags": [],
+          "quota_value": 196729.1842
+        },
+        {
+          "fund_id": "FFC",
+          "series_id": "FFC",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "FFC-R001",
+          "quality_flags": [],
+          "quota_value": 196864.6222
+        },
+        {
+          "fund_id": "FFU",
+          "series_id": "FFU",
+          "observation_date": "2026-11-16",
+          "currency": "UFV",
+          "segment_id": "FFU-R001",
+          "quality_flags": [],
+          "quota_value": 850.7545
+        },
+        {
+          "fund_id": "FFU",
+          "series_id": "FFU",
+          "observation_date": "2026-11-17",
+          "currency": "UFV",
+          "segment_id": "FFU-R001",
+          "quality_flags": [],
+          "quota_value": 850.7021
+        },
+        {
+          "fund_id": "FFU",
+          "series_id": "FFU",
+          "observation_date": "2026-11-18",
+          "currency": "UFV",
+          "segment_id": "FFU-R001",
+          "quality_flags": [],
+          "quota_value": 850.6499
+        },
+        {
+          "fund_id": "FFU",
+          "series_id": "FFU",
+          "observation_date": "2026-11-19",
+          "currency": "UFV",
+          "segment_id": "FFU-R001",
+          "quality_flags": [],
+          "quota_value": 850.5452
+        },
+        {
+          "fund_id": "FFU",
+          "series_id": "FFU",
+          "observation_date": "2026-11-20",
+          "currency": "UFV",
+          "segment_id": "FFU-R001",
+          "quality_flags": [],
+          "quota_value": 850.4853
+        },
+        {
+          "fund_id": "FFY",
+          "series_id": "FFY",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "FFY-R001",
+          "quality_flags": [],
+          "quota_value": 151380.8827
+        },
+        {
+          "fund_id": "FFY",
+          "series_id": "FFY",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "FFY-R001",
+          "quality_flags": [],
+          "quota_value": 151417.1999
+        },
+        {
+          "fund_id": "FFY",
+          "series_id": "FFY",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "FFY-R001",
+          "quality_flags": [],
+          "quota_value": 151453.2382
+        },
+        {
+          "fund_id": "FFY",
+          "series_id": "FFY",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "FFY-R001",
+          "quality_flags": [],
+          "quota_value": 151489.3933
+        },
+        {
+          "fund_id": "FFY",
+          "series_id": "FFY",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "FFY-R001",
+          "quality_flags": [],
+          "quota_value": 151526.6946
+        },
+        {
+          "fund_id": "FII",
+          "series_id": "FII",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "FII-R001",
+          "quality_flags": [],
+          "quota_value": 1.0002
+        },
+        {
+          "fund_id": "FII",
+          "series_id": "FII",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "FII-R001",
+          "quality_flags": [],
+          "quota_value": 1.0002
+        },
+        {
+          "fund_id": "FII",
+          "series_id": "FII",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "FII-R001",
+          "quality_flags": [],
+          "quota_value": 1.0002
+        },
+        {
+          "fund_id": "FII",
+          "series_id": "FII",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "FII-R001",
+          "quality_flags": [],
+          "quota_value": 1.0002
+        },
+        {
+          "fund_id": "FII",
+          "series_id": "FII",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "FII-R001",
+          "quality_flags": [],
+          "quota_value": 1.0002
+        },
+        {
+          "fund_id": "FMU",
+          "series_id": "FMU",
+          "observation_date": "2026-11-16",
+          "currency": "UFV",
+          "segment_id": "FMU-R002",
+          "quality_flags": [],
+          "quota_value": 226.6285
+        },
+        {
+          "fund_id": "FMU",
+          "series_id": "FMU",
+          "observation_date": "2026-11-17",
+          "currency": "UFV",
+          "segment_id": "FMU-R002",
+          "quality_flags": [],
+          "quota_value": 226.637
+        },
+        {
+          "fund_id": "FMU",
+          "series_id": "FMU",
+          "observation_date": "2026-11-18",
+          "currency": "UFV",
+          "segment_id": "FMU-R002",
+          "quality_flags": [],
+          "quota_value": 226.6423
+        },
+        {
+          "fund_id": "FMU",
+          "series_id": "FMU",
+          "observation_date": "2026-11-19",
+          "currency": "UFV",
+          "segment_id": "FMU-R002",
+          "quality_flags": [],
+          "quota_value": 226.6493
+        },
+        {
+          "fund_id": "FMU",
+          "series_id": "FMU",
+          "observation_date": "2026-11-20",
+          "currency": "UFV",
+          "segment_id": "FMU-R002",
+          "quality_flags": [],
+          "quota_value": 226.6575
+        },
+        {
+          "fund_id": "FOI",
+          "series_id": "FOI",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "FOI-R001",
+          "quality_flags": [],
+          "quota_value": 2247.9808
+        },
+        {
+          "fund_id": "FOI",
+          "series_id": "FOI",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "FOI-R001",
+          "quality_flags": [],
+          "quota_value": 2248.205
+        },
+        {
+          "fund_id": "FOI",
+          "series_id": "FOI",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "FOI-R001",
+          "quality_flags": [],
+          "quota_value": 2248.5538
+        },
+        {
+          "fund_id": "FOI",
+          "series_id": "FOI",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "FOI-R001",
+          "quality_flags": [],
+          "quota_value": 2248.743
+        },
+        {
+          "fund_id": "FOI",
+          "series_id": "FOI",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "FOI-R001",
+          "quality_flags": [],
+          "quota_value": 2249.0783
+        },
+        {
+          "fund_id": "FOL",
+          "series_id": "FOL",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "FOL-R001",
+          "quality_flags": [],
+          "quota_value": 274.9183
+        },
+        {
+          "fund_id": "FOL",
+          "series_id": "FOL",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "FOL-R001",
+          "quality_flags": [],
+          "quota_value": 274.9201
+        },
+        {
+          "fund_id": "FOL",
+          "series_id": "FOL",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "FOL-R001",
+          "quality_flags": [],
+          "quota_value": 274.9222
+        },
+        {
+          "fund_id": "FOL",
+          "series_id": "FOL",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "FOL-R001",
+          "quality_flags": [],
+          "quota_value": 274.9252
+        },
+        {
+          "fund_id": "FOL",
+          "series_id": "FOL",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "FOL-R001",
+          "quality_flags": [],
+          "quota_value": 274.9268
+        },
+        {
+          "fund_id": "FOP",
+          "series_id": "FOP",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "FOP-R001",
+          "quality_flags": [],
+          "quota_value": 209.099
+        },
+        {
+          "fund_id": "FOP",
+          "series_id": "FOP",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "FOP-R001",
+          "quality_flags": [],
+          "quota_value": 209.1005
+        },
+        {
+          "fund_id": "FOP",
+          "series_id": "FOP",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "FOP-R001",
+          "quality_flags": [],
+          "quota_value": 209.1019
+        },
+        {
+          "fund_id": "FOP",
+          "series_id": "FOP",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "FOP-R001",
+          "quality_flags": [],
+          "quota_value": 209.1034
+        },
+        {
+          "fund_id": "FOP",
+          "series_id": "FOP",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "FOP-R001",
+          "quality_flags": [],
+          "quota_value": 209.1049
+        },
+        {
+          "fund_id": "FPB",
+          "series_id": "FPB",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "FPB-R001",
+          "quality_flags": [],
+          "quota_value": 7440.233
+        },
+        {
+          "fund_id": "FPB",
+          "series_id": "FPB",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "FPB-R001",
+          "quality_flags": [],
+          "quota_value": 7441.2528
+        },
+        {
+          "fund_id": "FPB",
+          "series_id": "FPB",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "FPB-R001",
+          "quality_flags": [],
+          "quota_value": 7442.4646
+        },
+        {
+          "fund_id": "FPB",
+          "series_id": "FPB",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "FPB-R001",
+          "quality_flags": [],
+          "quota_value": 7443.6565
+        },
+        {
+          "fund_id": "FPB",
+          "series_id": "FPB",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "FPB-R001",
+          "quality_flags": [],
+          "quota_value": 7446.1782
+        },
+        {
+          "fund_id": "FRM",
+          "series_id": "FRM",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "FRM-R001",
+          "quality_flags": [],
+          "quota_value": 135.8006
+        },
+        {
+          "fund_id": "FRM",
+          "series_id": "FRM",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "FRM-R001",
+          "quality_flags": [],
+          "quota_value": 135.8023
+        },
+        {
+          "fund_id": "FRM",
+          "series_id": "FRM",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "FRM-R001",
+          "quality_flags": [],
+          "quota_value": 135.8041
+        },
+        {
+          "fund_id": "FRM",
+          "series_id": "FRM",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "FRM-R001",
+          "quality_flags": [],
+          "quota_value": 135.8063
+        },
+        {
+          "fund_id": "FRM",
+          "series_id": "FRM",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "FRM-R001",
+          "quality_flags": [],
+          "quota_value": 135.808
+        },
+        {
+          "fund_id": "GCT",
+          "series_id": "GCT-A",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "GCT-A-R001",
+          "quality_flags": [],
+          "quota_value": 1140.7677
+        },
+        {
+          "fund_id": "GCT",
+          "series_id": "GCT-A",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "GCT-A-R001",
+          "quality_flags": [],
+          "quota_value": 1140.9788
+        },
+        {
+          "fund_id": "GCT",
+          "series_id": "GCT-A",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "GCT-A-R001",
+          "quality_flags": [],
+          "quota_value": 1141.1898
+        },
+        {
+          "fund_id": "GCT",
+          "series_id": "GCT-A",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "GCT-A-R001",
+          "quality_flags": [],
+          "quota_value": 1141.3994
+        },
+        {
+          "fund_id": "GCT",
+          "series_id": "GCT-A",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "GCT-A-R001",
+          "quality_flags": [],
+          "quota_value": 1141.608
+        },
+        {
+          "fund_id": "GCT",
+          "series_id": "GCT-B",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "GCT-B-R001",
+          "quality_flags": [],
+          "quota_value": 1098.1011
+        },
+        {
+          "fund_id": "GCT",
+          "series_id": "GCT-B",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "GCT-B-R001",
+          "quality_flags": [],
+          "quota_value": 1098.2288
+        },
+        {
+          "fund_id": "GCT",
+          "series_id": "GCT-B",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "GCT-B-R001",
+          "quality_flags": [],
+          "quota_value": 1098.3564
+        },
+        {
+          "fund_id": "GCT",
+          "series_id": "GCT-B",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "GCT-B-R001",
+          "quality_flags": [],
+          "quota_value": 1098.4828
+        },
+        {
+          "fund_id": "GCT",
+          "series_id": "GCT-B",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "GCT-B-R001",
+          "quality_flags": [],
+          "quota_value": 1098.608
+        },
+        {
+          "fund_id": "GFC",
+          "series_id": "GFC",
+          "observation_date": "2026-11-16",
+          "currency": "UFV",
+          "segment_id": "GFC-R002",
+          "quality_flags": [],
+          "quota_value": 53260.828
+        },
+        {
+          "fund_id": "GFC",
+          "series_id": "GFC",
+          "observation_date": "2026-11-17",
+          "currency": "UFV",
+          "segment_id": "GFC-R002",
+          "quality_flags": [],
+          "quota_value": 53281.827
+        },
+        {
+          "fund_id": "GFC",
+          "series_id": "GFC",
+          "observation_date": "2026-11-18",
+          "currency": "UFV",
+          "segment_id": "GFC-R002",
+          "quality_flags": [],
+          "quota_value": 53317.491
+        },
+        {
+          "fund_id": "GFC",
+          "series_id": "GFC",
+          "observation_date": "2026-11-19",
+          "currency": "UFV",
+          "segment_id": "GFC-R002",
+          "quality_flags": [],
+          "quota_value": 53257.8009
+        },
+        {
+          "fund_id": "GFC",
+          "series_id": "GFC",
+          "observation_date": "2026-11-20",
+          "currency": "UFV",
+          "segment_id": "GFC-R002",
+          "quality_flags": [],
+          "quota_value": 53306.5824
+        },
+        {
+          "fund_id": "GIC",
+          "series_id": "GIC",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "GIC-R001",
+          "quality_flags": [],
+          "quota_value": 103.3706
+        },
+        {
+          "fund_id": "GIC",
+          "series_id": "GIC",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "GIC-R001",
+          "quality_flags": [],
+          "quota_value": 103.3714
+        },
+        {
+          "fund_id": "GIC",
+          "series_id": "GIC",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "GIC-R001",
+          "quality_flags": [],
+          "quota_value": 103.3725
+        },
+        {
+          "fund_id": "GIC",
+          "series_id": "GIC",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "GIC-R001",
+          "quality_flags": [],
+          "quota_value": 103.3736
+        },
+        {
+          "fund_id": "GIC",
+          "series_id": "GIC",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "GIC-R001",
+          "quality_flags": [],
+          "quota_value": 103.3747
+        },
+        {
+          "fund_id": "GNP",
+          "series_id": "GNP",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "GNP-R001",
+          "quality_flags": [],
+          "quota_value": 115125.5521
+        },
+        {
+          "fund_id": "GNP",
+          "series_id": "GNP",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "GNP-R001",
+          "quality_flags": [],
+          "quota_value": 115154.3112
+        },
+        {
+          "fund_id": "GNP",
+          "series_id": "GNP",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "GNP-R001",
+          "quality_flags": [],
+          "quota_value": 115183.4303
+        },
+        {
+          "fund_id": "GNP",
+          "series_id": "GNP",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "GNP-R001",
+          "quality_flags": [],
+          "quota_value": 115211.1314
+        },
+        {
+          "fund_id": "GNP",
+          "series_id": "GNP",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "GNP-R001",
+          "quality_flags": [],
+          "quota_value": 115241.5724
+        },
+        {
+          "fund_id": "GRF",
+          "series_id": "GRF",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "GRF-R001",
+          "quality_flags": [],
+          "quota_value": 1257.5492
+        },
+        {
+          "fund_id": "GRF",
+          "series_id": "GRF",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "GRF-R001",
+          "quality_flags": [],
+          "quota_value": 1257.8538
+        },
+        {
+          "fund_id": "GRF",
+          "series_id": "GRF",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "GRF-R001",
+          "quality_flags": [],
+          "quota_value": 1258.1762
+        },
+        {
+          "fund_id": "GRF",
+          "series_id": "GRF",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "GRF-R001",
+          "quality_flags": [],
+          "quota_value": 1258.2652
+        },
+        {
+          "fund_id": "GRF",
+          "series_id": "GRF",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "GRF-R001",
+          "quality_flags": [],
+          "quota_value": 1258.6249
+        },
+        {
+          "fund_id": "GRO",
+          "series_id": "GRO",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "GRO-R001",
+          "quality_flags": [],
+          "quota_value": 110070.3059
+        },
+        {
+          "fund_id": "GRO",
+          "series_id": "GRO",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "GRO-R001",
+          "quality_flags": [],
+          "quota_value": 110090.4604
+        },
+        {
+          "fund_id": "GRO",
+          "series_id": "GRO",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "GRO-R001",
+          "quality_flags": [],
+          "quota_value": 110110.6195
+        },
+        {
+          "fund_id": "GRO",
+          "series_id": "GRO",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "GRO-R001",
+          "quality_flags": [],
+          "quota_value": 110130.7725
+        },
+        {
+          "fund_id": "GRO",
+          "series_id": "GRO",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "GRO-R001",
+          "quality_flags": [],
+          "quota_value": 110150.9951
+        },
+        {
+          "fund_id": "GUF",
+          "series_id": "GUF",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "GUF-R001",
+          "quality_flags": [],
+          "quota_value": 115.8958
+        },
+        {
+          "fund_id": "GUF",
+          "series_id": "GUF",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "GUF-R001",
+          "quality_flags": [],
+          "quota_value": 115.8949
+        },
+        {
+          "fund_id": "GUF",
+          "series_id": "GUF",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "GUF-R001",
+          "quality_flags": [],
+          "quota_value": 115.8964
+        },
+        {
+          "fund_id": "GUF",
+          "series_id": "GUF",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "GUF-R001",
+          "quality_flags": [],
+          "quota_value": 115.9005
+        },
+        {
+          "fund_id": "GUF",
+          "series_id": "GUF",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "GUF-R001",
+          "quality_flags": [],
+          "quota_value": 115.8978
+        },
+        {
+          "fund_id": "HOR",
+          "series_id": "HOR",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "HOR-R001",
+          "quality_flags": [],
+          "quota_value": 170.2848
+        },
+        {
+          "fund_id": "HOR",
+          "series_id": "HOR",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "HOR-R001",
+          "quality_flags": [],
+          "quota_value": 170.2891
+        },
+        {
+          "fund_id": "HOR",
+          "series_id": "HOR",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "HOR-R001",
+          "quality_flags": [],
+          "quota_value": 170.2933
+        },
+        {
+          "fund_id": "HOR",
+          "series_id": "HOR",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "HOR-R001",
+          "quality_flags": [],
+          "quota_value": 170.2975
+        },
+        {
+          "fund_id": "HOR",
+          "series_id": "HOR",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "HOR-R001",
+          "quality_flags": [],
+          "quota_value": 170.3088
+        },
+        {
+          "fund_id": "IIF",
+          "series_id": "IIF",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "IIF-R001",
+          "quality_flags": [],
+          "quota_value": 1344332.0903
+        },
+        {
+          "fund_id": "IIF",
+          "series_id": "IIF",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "IIF-R001",
+          "quality_flags": [],
+          "quota_value": 1344696.4842
+        },
+        {
+          "fund_id": "IIF",
+          "series_id": "IIF",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "IIF-R001",
+          "quality_flags": [],
+          "quota_value": 1345188.2844
+        },
+        {
+          "fund_id": "IIF",
+          "series_id": "IIF",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "IIF-R001",
+          "quality_flags": [],
+          "quota_value": 1345040.9988
+        },
+        {
+          "fund_id": "IIF",
+          "series_id": "IIF",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "IIF-R001",
+          "quality_flags": [],
+          "quota_value": 1345661.9025
+        },
+        {
+          "fund_id": "INC",
+          "series_id": "INC-A",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "INC-A-R001",
+          "quality_flags": [],
+          "quota_value": 1000.0
+        },
+        {
+          "fund_id": "INC",
+          "series_id": "INC-A",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "INC-A-R001",
+          "quality_flags": [],
+          "quota_value": 1004.4295
+        },
+        {
+          "fund_id": "INC",
+          "series_id": "INC-A",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "INC-A-R001",
+          "quality_flags": [],
+          "quota_value": 1006.2082
+        },
+        {
+          "fund_id": "INC",
+          "series_id": "INC-A",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "INC-A-R001",
+          "quality_flags": [],
+          "quota_value": 1003.4028
+        },
+        {
+          "fund_id": "INC",
+          "series_id": "INC-A",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "INC-A-R001",
+          "quality_flags": [],
+          "quota_value": 1008.8782
+        },
+        {
+          "fund_id": "INC",
+          "series_id": "INC-B",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "INC-B-R001",
+          "quality_flags": [],
+          "quota_value": 1034.5274
+        },
+        {
+          "fund_id": "INC",
+          "series_id": "INC-B",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "INC-B-R001",
+          "quality_flags": [],
+          "quota_value": 1036.5556
+        },
+        {
+          "fund_id": "INC",
+          "series_id": "INC-B",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "INC-B-R001",
+          "quality_flags": [],
+          "quota_value": 1036.6667
+        },
+        {
+          "fund_id": "INC",
+          "series_id": "INC-B",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "INC-B-R001",
+          "quality_flags": [],
+          "quota_value": 1036.7778
+        },
+        {
+          "fund_id": "INC",
+          "series_id": "INC-B",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "INC-B-R001",
+          "quality_flags": [],
+          "quota_value": 1036.8889
+        },
+        {
+          "fund_id": "ITF",
+          "series_id": "ITF",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "ITF-R001",
+          "quality_flags": [],
+          "quota_value": 94794.5656
+        },
+        {
+          "fund_id": "ITF",
+          "series_id": "ITF",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "ITF-R001",
+          "quality_flags": [],
+          "quota_value": 94811.2992
+        },
+        {
+          "fund_id": "ITF",
+          "series_id": "ITF",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "ITF-R001",
+          "quality_flags": [],
+          "quota_value": 94828.0381
+        },
+        {
+          "fund_id": "ITF",
+          "series_id": "ITF",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "ITF-R001",
+          "quality_flags": [],
+          "quota_value": 94844.7706
+        },
+        {
+          "fund_id": "ITF",
+          "series_id": "ITF",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "ITF-R001",
+          "quality_flags": [],
+          "quota_value": 94861.5185
+        },
+        {
+          "fund_id": "IVC",
+          "series_id": "IVC",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "IVC-R001",
+          "quality_flags": [],
+          "quota_value": 106721.4736
+        },
+        {
+          "fund_id": "IVC",
+          "series_id": "IVC",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "IVC-R001",
+          "quality_flags": [],
+          "quota_value": 106748.8354
+        },
+        {
+          "fund_id": "IVC",
+          "series_id": "IVC",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "IVC-R001",
+          "quality_flags": [],
+          "quota_value": 106777.2835
+        },
+        {
+          "fund_id": "IVC",
+          "series_id": "IVC",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "IVC-R001",
+          "quality_flags": [],
+          "quota_value": 106804.4443
+        },
+        {
+          "fund_id": "IVC",
+          "series_id": "IVC",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "IVC-R001",
+          "quality_flags": [],
+          "quota_value": 106838.8128
+        },
+        {
+          "fund_id": "KFC",
+          "series_id": "KFC",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "KFC-R002",
+          "quality_flags": [],
+          "quota_value": 1057687.1552
+        },
+        {
+          "fund_id": "KFC",
+          "series_id": "KFC",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "KFC-R002",
+          "quality_flags": [],
+          "quota_value": 1058050.2971
+        },
+        {
+          "fund_id": "KFC",
+          "series_id": "KFC",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "KFC-R002",
+          "quality_flags": [],
+          "quota_value": 1058575.4597
+        },
+        {
+          "fund_id": "KFC",
+          "series_id": "KFC",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "KFC-R002",
+          "quality_flags": [],
+          "quota_value": 1058110.6292
+        },
+        {
+          "fund_id": "KFC",
+          "series_id": "KFC",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "KFC-R002",
+          "quality_flags": [],
+          "quota_value": 1058830.6813
+        },
+        {
+          "fund_id": "KFI",
+          "series_id": "KFI",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "KFI-R001",
+          "quality_flags": [],
+          "quota_value": 245882.5737
+        },
+        {
+          "fund_id": "KFI",
+          "series_id": "KFI",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "KFI-R001",
+          "quality_flags": [],
+          "quota_value": 245803.9447
+        },
+        {
+          "fund_id": "KFI",
+          "series_id": "KFI",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "KFI-R001",
+          "quality_flags": [],
+          "quota_value": 245849.877
+        },
+        {
+          "fund_id": "KFI",
+          "series_id": "KFI",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "KFI-R001",
+          "quality_flags": [],
+          "quota_value": 245671.409
+        },
+        {
+          "fund_id": "KFI",
+          "series_id": "KFI",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "KFI-R001",
+          "quality_flags": [],
+          "quota_value": 245684.9793
+        },
+        {
+          "fund_id": "MFI",
+          "series_id": "MFI",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "MFI-R001",
+          "quality_flags": [],
+          "quota_value": 363345.0914
+        },
+        {
+          "fund_id": "MFI",
+          "series_id": "MFI",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "MFI-R001",
+          "quality_flags": [],
+          "quota_value": 363417.4912
+        },
+        {
+          "fund_id": "MFI",
+          "series_id": "MFI",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "MFI-R001",
+          "quality_flags": [],
+          "quota_value": 363489.7546
+        },
+        {
+          "fund_id": "MFI",
+          "series_id": "MFI",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "MFI-R001",
+          "quality_flags": [],
+          "quota_value": 363561.2792
+        },
+        {
+          "fund_id": "MFI",
+          "series_id": "MFI",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "MFI-R001",
+          "quality_flags": [],
+          "quota_value": 363634.3028
+        },
+        {
+          "fund_id": "MFM",
+          "series_id": "MFM",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "MFM-R001",
+          "quality_flags": [],
+          "quota_value": 211.8104
+        },
+        {
+          "fund_id": "MFM",
+          "series_id": "MFM",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "MFM-R001",
+          "quality_flags": [],
+          "quota_value": 211.8134
+        },
+        {
+          "fund_id": "MFM",
+          "series_id": "MFM",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "MFM-R001",
+          "quality_flags": [],
+          "quota_value": 211.8161
+        },
+        {
+          "fund_id": "MFM",
+          "series_id": "MFM",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "MFM-R001",
+          "quality_flags": [],
+          "quota_value": 211.8189
+        },
+        {
+          "fund_id": "MFM",
+          "series_id": "MFM",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "MFM-R001",
+          "quality_flags": [],
+          "quota_value": 211.8289
+        },
+        {
+          "fund_id": "MPM",
+          "series_id": "MPM",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "MPM-R001",
+          "quality_flags": [],
+          "quota_value": 963745.1436
+        },
+        {
+          "fund_id": "MPM",
+          "series_id": "MPM",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "MPM-R001",
+          "quality_flags": [],
+          "quota_value": 964615.3269
+        },
+        {
+          "fund_id": "MPM",
+          "series_id": "MPM",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "MPM-R001",
+          "quality_flags": [],
+          "quota_value": 965980.5665
+        },
+        {
+          "fund_id": "MPM",
+          "series_id": "MPM",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "MPM-R001",
+          "quality_flags": [],
+          "quota_value": 964380.3748
+        },
+        {
+          "fund_id": "MPM",
+          "series_id": "MPM",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "MPM-R001",
+          "quality_flags": [],
+          "quota_value": 966242.5978
+        },
+        {
+          "fund_id": "MSE",
+          "series_id": "MSE",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "MSE-R001",
+          "quality_flags": [],
+          "quota_value": 518559.3532
+        },
+        {
+          "fund_id": "MSE",
+          "series_id": "MSE",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "MSE-R001",
+          "quality_flags": [],
+          "quota_value": 518737.4559
+        },
+        {
+          "fund_id": "MSE",
+          "series_id": "MSE",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "MSE-R001",
+          "quality_flags": [],
+          "quota_value": 518954.5784
+        },
+        {
+          "fund_id": "MSE",
+          "series_id": "MSE",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "MSE-R001",
+          "quality_flags": [],
+          "quota_value": 518889.1195
+        },
+        {
+          "fund_id": "MSE",
+          "series_id": "MSE",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "MSE-R001",
+          "quality_flags": [],
+          "quota_value": 519136.27
+        },
+        {
+          "fund_id": "MSP",
+          "series_id": "MSP",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "MSP-R001",
+          "quality_flags": [],
+          "quota_value": 287352.1644
+        },
+        {
+          "fund_id": "MSP",
+          "series_id": "MSP",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "MSP-R001",
+          "quality_flags": [],
+          "quota_value": 287414.5759
+        },
+        {
+          "fund_id": "MSP",
+          "series_id": "MSP",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "MSP-R001",
+          "quality_flags": [],
+          "quota_value": 287476.4799
+        },
+        {
+          "fund_id": "MSP",
+          "series_id": "MSP",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "MSP-R001",
+          "quality_flags": [],
+          "quota_value": 287538.6372
+        },
+        {
+          "fund_id": "MSP",
+          "series_id": "MSP",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "MSP-R001",
+          "quality_flags": [],
+          "quota_value": 287591.8461
+        },
+        {
+          "fund_id": "OAC",
+          "series_id": "OAC",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "OAC-R001",
+          "quality_flags": [],
+          "quota_value": 101823.8061
+        },
+        {
+          "fund_id": "OAC",
+          "series_id": "OAC",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "OAC-R001",
+          "quality_flags": [],
+          "quota_value": 101840.0644
+        },
+        {
+          "fund_id": "OAC",
+          "series_id": "OAC",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "OAC-R001",
+          "quality_flags": [],
+          "quota_value": 101860.1656
+        },
+        {
+          "fund_id": "OAC",
+          "series_id": "OAC",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "OAC-R001",
+          "quality_flags": [],
+          "quota_value": 101876.1381
+        },
+        {
+          "fund_id": "OAC",
+          "series_id": "OAC",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "OAC-R001",
+          "quality_flags": [],
+          "quota_value": 101892.6086
+        },
+        {
+          "fund_id": "OFI",
+          "series_id": "OFI",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "OFI-R001",
+          "quality_flags": [],
+          "quota_value": 1965.8864
+        },
+        {
+          "fund_id": "OFI",
+          "series_id": "OFI",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "OFI-R001",
+          "quality_flags": [],
+          "quota_value": 1966.1799
+        },
+        {
+          "fund_id": "OFI",
+          "series_id": "OFI",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "OFI-R001",
+          "quality_flags": [],
+          "quota_value": 1966.7118
+        },
+        {
+          "fund_id": "OFI",
+          "series_id": "OFI",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "OFI-R001",
+          "quality_flags": [],
+          "quota_value": 1966.5785
+        },
+        {
+          "fund_id": "OFI",
+          "series_id": "OFI",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "OFI-R001",
+          "quality_flags": [],
+          "quota_value": 1967.2209
+        },
+        {
+          "fund_id": "OPU",
+          "series_id": "OPU",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "OPU-R002",
+          "quality_flags": [],
+          "quota_value": 2455.9406
+        },
+        {
+          "fund_id": "OPU",
+          "series_id": "OPU",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "OPU-R002",
+          "quality_flags": [],
+          "quota_value": 2456.1288
+        },
+        {
+          "fund_id": "OPU",
+          "series_id": "OPU",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "OPU-R002",
+          "quality_flags": [],
+          "quota_value": 2456.319
+        },
+        {
+          "fund_id": "OPU",
+          "series_id": "OPU",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "OPU-R002",
+          "quality_flags": [],
+          "quota_value": 2456.5126
+        },
+        {
+          "fund_id": "OPU",
+          "series_id": "OPU",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "OPU-R002",
+          "quality_flags": [],
+          "quota_value": 2456.705
+        },
+        {
+          "fund_id": "PBC",
+          "series_id": "PBC",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "PBC-R001",
+          "quality_flags": [],
+          "quota_value": 223.1652
+        },
+        {
+          "fund_id": "PBC",
+          "series_id": "PBC",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "PBC-R001",
+          "quality_flags": [],
+          "quota_value": 223.1253
+        },
+        {
+          "fund_id": "PBC",
+          "series_id": "PBC",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "PBC-R001",
+          "quality_flags": [],
+          "quota_value": 223.1274
+        },
+        {
+          "fund_id": "PBC",
+          "series_id": "PBC",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "PBC-R001",
+          "quality_flags": [],
+          "quota_value": 223.1299
+        },
+        {
+          "fund_id": "PBC",
+          "series_id": "PBC",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "PBC-R001",
+          "quality_flags": [],
+          "quota_value": 223.1323
+        },
+        {
+          "fund_id": "PFA",
+          "series_id": "PFA",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "PFA-R001",
+          "quality_flags": [],
+          "quota_value": 478.4738
+        },
+        {
+          "fund_id": "PFA",
+          "series_id": "PFA",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "PFA-R001",
+          "quality_flags": [],
+          "quota_value": 478.5386
+        },
+        {
+          "fund_id": "PFA",
+          "series_id": "PFA",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "PFA-R001",
+          "quality_flags": [],
+          "quota_value": 478.6123
+        },
+        {
+          "fund_id": "PFA",
+          "series_id": "PFA",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "PFA-R001",
+          "quality_flags": [],
+          "quota_value": 478.6859
+        },
+        {
+          "fund_id": "PFA",
+          "series_id": "PFA",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "PFA-R001",
+          "quality_flags": [],
+          "quota_value": 478.7864
+        },
+        {
+          "fund_id": "PFI",
+          "series_id": "PFI",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "PFI-R001",
+          "quality_flags": [],
+          "quota_value": 6711.5157
+        },
+        {
+          "fund_id": "PFI",
+          "series_id": "PFI",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "PFI-R001",
+          "quality_flags": [],
+          "quota_value": 6712.4135
+        },
+        {
+          "fund_id": "PFI",
+          "series_id": "PFI",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "PFI-R001",
+          "quality_flags": [],
+          "quota_value": 6713.2986
+        },
+        {
+          "fund_id": "PFI",
+          "series_id": "PFI",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "PFI-R001",
+          "quality_flags": [],
+          "quota_value": 6714.1869
+        },
+        {
+          "fund_id": "PFI",
+          "series_id": "PFI",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "PFI-R001",
+          "quality_flags": [],
+          "quota_value": 6715.129
+        },
+        {
+          "fund_id": "PFM",
+          "series_id": "PFM",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "PFM-R001",
+          "quality_flags": [],
+          "quota_value": 1357.446
+        },
+        {
+          "fund_id": "PFM",
+          "series_id": "PFM",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "PFM-R001",
+          "quality_flags": [],
+          "quota_value": 1357.6046
+        },
+        {
+          "fund_id": "PFM",
+          "series_id": "PFM",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "PFM-R001",
+          "quality_flags": [],
+          "quota_value": 1357.656
+        },
+        {
+          "fund_id": "PFM",
+          "series_id": "PFM",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "PFM-R001",
+          "quality_flags": [],
+          "quota_value": 1357.7992
+        },
+        {
+          "fund_id": "PFM",
+          "series_id": "PFM",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "PFM-R001",
+          "quality_flags": [],
+          "quota_value": 1357.8855
+        },
+        {
+          "fund_id": "PLT",
+          "series_id": "PLT",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "PLT-R001",
+          "quality_flags": [],
+          "quota_value": 11074.7432
+        },
+        {
+          "fund_id": "PLT",
+          "series_id": "PLT",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "PLT-R001",
+          "quality_flags": [],
+          "quota_value": 11076.5259
+        },
+        {
+          "fund_id": "PLT",
+          "series_id": "PLT",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "PLT-R001",
+          "quality_flags": [],
+          "quota_value": 11078.3386
+        },
+        {
+          "fund_id": "PLT",
+          "series_id": "PLT",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "PLT-R001",
+          "quality_flags": [],
+          "quota_value": 11079.84
+        },
+        {
+          "fund_id": "PLT",
+          "series_id": "PLT",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "PLT-R001",
+          "quality_flags": [],
+          "quota_value": 11081.5574
+        },
+        {
+          "fund_id": "POS",
+          "series_id": "POS",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "POS-R001",
+          "quality_flags": [],
+          "quota_value": 137.1237
+        },
+        {
+          "fund_id": "POS",
+          "series_id": "POS",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "POS-R001",
+          "quality_flags": [],
+          "quota_value": 137.1263
+        },
+        {
+          "fund_id": "POS",
+          "series_id": "POS",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "POS-R001",
+          "quality_flags": [],
+          "quota_value": 137.1288
+        },
+        {
+          "fund_id": "POS",
+          "series_id": "POS",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "POS-R001",
+          "quality_flags": [],
+          "quota_value": 137.1314
+        },
+        {
+          "fund_id": "POS",
+          "series_id": "POS",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "POS-R001",
+          "quality_flags": [],
+          "quota_value": 137.1339
+        },
+        {
+          "fund_id": "PQU",
+          "series_id": "PQU",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "PQU-R001",
+          "quality_flags": [],
+          "quota_value": 189286.7538
+        },
+        {
+          "fund_id": "PQU",
+          "series_id": "PQU",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "PQU-R001",
+          "quality_flags": [],
+          "quota_value": 189286.7538
+        },
+        {
+          "fund_id": "PQU",
+          "series_id": "PQU",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "PQU-R001",
+          "quality_flags": [],
+          "quota_value": 189286.7538
+        },
+        {
+          "fund_id": "PQU",
+          "series_id": "PQU",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "PQU-R001",
+          "quality_flags": [],
+          "quota_value": 189286.7538
+        },
+        {
+          "fund_id": "PQU",
+          "series_id": "PQU",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "PQU-R001",
+          "quality_flags": [],
+          "quota_value": 189286.7538
+        },
+        {
+          "fund_id": "PRD",
+          "series_id": "PRD",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "PRD-R001",
+          "quality_flags": [],
+          "quota_value": 186.2954
+        },
+        {
+          "fund_id": "PRD",
+          "series_id": "PRD",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "PRD-R001",
+          "quality_flags": [],
+          "quota_value": 186.2972
+        },
+        {
+          "fund_id": "PRD",
+          "series_id": "PRD",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "PRD-R001",
+          "quality_flags": [],
+          "quota_value": 186.2991
+        },
+        {
+          "fund_id": "PRD",
+          "series_id": "PRD",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "PRD-R001",
+          "quality_flags": [],
+          "quota_value": 186.3017
+        },
+        {
+          "fund_id": "PRD",
+          "series_id": "PRD",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "PRD-R001",
+          "quality_flags": [],
+          "quota_value": 186.3034
+        },
+        {
+          "fund_id": "PUC",
+          "series_id": "PUC",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "PUC-R001",
+          "quality_flags": [],
+          "quota_value": 97929.085
+        },
+        {
+          "fund_id": "PUC",
+          "series_id": "PUC",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "PUC-R001",
+          "quality_flags": [],
+          "quota_value": 97929.085
+        },
+        {
+          "fund_id": "PUC",
+          "series_id": "PUC",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "PUC-R001",
+          "quality_flags": [],
+          "quota_value": 97929.085
+        },
+        {
+          "fund_id": "PUC",
+          "series_id": "PUC",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "PUC-R001",
+          "quality_flags": [],
+          "quota_value": 97929.085
+        },
+        {
+          "fund_id": "PUC",
+          "series_id": "PUC",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "PUC-R001",
+          "quality_flags": [],
+          "quota_value": 97929.085
+        },
+        {
+          "fund_id": "RAE",
+          "series_id": "RAE",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "RAE-R001",
+          "quality_flags": [],
+          "quota_value": 253643.7736
+        },
+        {
+          "fund_id": "RAE",
+          "series_id": "RAE",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "RAE-R001",
+          "quality_flags": [],
+          "quota_value": 253770.5777
+        },
+        {
+          "fund_id": "RAE",
+          "series_id": "RAE",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "RAE-R001",
+          "quality_flags": [],
+          "quota_value": 253937.8421
+        },
+        {
+          "fund_id": "RAE",
+          "series_id": "RAE",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "RAE-R001",
+          "quality_flags": [],
+          "quota_value": 253818.0822
+        },
+        {
+          "fund_id": "RAE",
+          "series_id": "RAE",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "RAE-R001",
+          "quality_flags": [],
+          "quota_value": 254033.1429
+        },
+        {
+          "fund_id": "RAG",
+          "series_id": "RAG",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "RAG-R001",
+          "quality_flags": [],
+          "quota_value": 249457.2018
+        },
+        {
+          "fund_id": "RAG",
+          "series_id": "RAG",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "RAG-R001",
+          "quality_flags": [],
+          "quota_value": 249495.3412
+        },
+        {
+          "fund_id": "RAG",
+          "series_id": "RAG",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "RAG-R001",
+          "quality_flags": [],
+          "quota_value": 249539.591
+        },
+        {
+          "fund_id": "RAG",
+          "series_id": "RAG",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "RAG-R001",
+          "quality_flags": [],
+          "quota_value": 249548.2071
+        },
+        {
+          "fund_id": "RAG",
+          "series_id": "RAG",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "RAG-R001",
+          "quality_flags": [],
+          "quota_value": 249598.2502
+        },
+        {
+          "fund_id": "REP",
+          "series_id": "REP",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "REP-R001",
+          "quality_flags": [],
+          "quota_value": 250364.8906
+        },
+        {
+          "fund_id": "REP",
+          "series_id": "REP",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "REP-R001",
+          "quality_flags": [],
+          "quota_value": 250475.8202
+        },
+        {
+          "fund_id": "REP",
+          "series_id": "REP",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "REP-R001",
+          "quality_flags": [],
+          "quota_value": 250630.5973
+        },
+        {
+          "fund_id": "REP",
+          "series_id": "REP",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "REP-R001",
+          "quality_flags": [],
+          "quota_value": 250498.8242
+        },
+        {
+          "fund_id": "REP",
+          "series_id": "REP",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "REP-R001",
+          "quality_flags": [],
+          "quota_value": 250705.1773
+        },
+        {
+          "fund_id": "SEM",
+          "series_id": "SEM",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "SEM-R001",
+          "quality_flags": [],
+          "quota_value": 1383294.2267
+        },
+        {
+          "fund_id": "SEM",
+          "series_id": "SEM",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "SEM-R001",
+          "quality_flags": [],
+          "quota_value": 1383621.8429
+        },
+        {
+          "fund_id": "SEM",
+          "series_id": "SEM",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "SEM-R001",
+          "quality_flags": [],
+          "quota_value": 1383981.3003
+        },
+        {
+          "fund_id": "SEM",
+          "series_id": "SEM",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "SEM-R001",
+          "quality_flags": [],
+          "quota_value": 1384189.3879
+        },
+        {
+          "fund_id": "SEM",
+          "series_id": "SEM",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "SEM-R001",
+          "quality_flags": [],
+          "quota_value": 1384579.4511
+        },
+        {
+          "fund_id": "SFI",
+          "series_id": "SFI",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "SFI-R001",
+          "quality_flags": [],
+          "quota_value": 293696.6815
+        },
+        {
+          "fund_id": "SFI",
+          "series_id": "SFI",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "SFI-R001",
+          "quality_flags": [],
+          "quota_value": 293529.1856
+        },
+        {
+          "fund_id": "SFI",
+          "series_id": "SFI",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "SFI-R001",
+          "quality_flags": [],
+          "quota_value": 293506.222
+        },
+        {
+          "fund_id": "SFI",
+          "series_id": "SFI",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "SFI-R001",
+          "quality_flags": [],
+          "quota_value": 293440.8605
+        },
+        {
+          "fund_id": "SFI",
+          "series_id": "SFI",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "SFI-R001",
+          "quality_flags": [],
+          "quota_value": 293311.4407
+        },
+        {
+          "fund_id": "SFM",
+          "series_id": "SFM",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "SFM-R002",
+          "quality_flags": [],
+          "quota_value": 2511.9475
+        },
+        {
+          "fund_id": "SFM",
+          "series_id": "SFM",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "SFM-R002",
+          "quality_flags": [],
+          "quota_value": 2512.2654
+        },
+        {
+          "fund_id": "SFM",
+          "series_id": "SFM",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "SFM-R002",
+          "quality_flags": [],
+          "quota_value": 2512.5837
+        },
+        {
+          "fund_id": "SFM",
+          "series_id": "SFM",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "SFM-R002",
+          "quality_flags": [],
+          "quota_value": 2512.892
+        },
+        {
+          "fund_id": "SFM",
+          "series_id": "SFM",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "SFM-R002",
+          "quality_flags": [],
+          "quota_value": 2513.2237
+        },
+        {
+          "fund_id": "SMC",
+          "series_id": "SMC",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "SMC-R001",
+          "quality_flags": [],
+          "quota_value": 17908862.392
+        },
+        {
+          "fund_id": "SMC",
+          "series_id": "SMC",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "SMC-R001",
+          "quality_flags": [],
+          "quota_value": 17912967.6273
+        },
+        {
+          "fund_id": "SMC",
+          "series_id": "SMC",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "SMC-R001",
+          "quality_flags": [],
+          "quota_value": 17917918.1756
+        },
+        {
+          "fund_id": "SMC",
+          "series_id": "SMC",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "SMC-R001",
+          "quality_flags": [],
+          "quota_value": 17919665.7358
+        },
+        {
+          "fund_id": "SMC",
+          "series_id": "SMC",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "SMC-R001",
+          "quality_flags": [],
+          "quota_value": 17924620.7584
+        },
+        {
+          "fund_id": "SPF",
+          "series_id": "SPF",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "SPF-R001",
+          "quality_flags": [],
+          "quota_value": 123258.8324
+        },
+        {
+          "fund_id": "SPF",
+          "series_id": "SPF",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "SPF-R001",
+          "quality_flags": [],
+          "quota_value": 123286.0628
+        },
+        {
+          "fund_id": "SPF",
+          "series_id": "SPF",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "SPF-R001",
+          "quality_flags": [],
+          "quota_value": 123312.9846
+        },
+        {
+          "fund_id": "SPF",
+          "series_id": "SPF",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "SPF-R001",
+          "quality_flags": [],
+          "quota_value": 123329.0372
+        },
+        {
+          "fund_id": "SPF",
+          "series_id": "SPF",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "SPF-R001",
+          "quality_flags": [],
+          "quota_value": 123358.3329
+        },
+        {
+          "fund_id": "TFC",
+          "series_id": "TFC",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "TFC-R001",
+          "quality_flags": [],
+          "quota_value": 214178.4061
+        },
+        {
+          "fund_id": "TFC",
+          "series_id": "TFC",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "TFC-R001",
+          "quality_flags": [],
+          "quota_value": 214211.2326
+        },
+        {
+          "fund_id": "TFC",
+          "series_id": "TFC",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "TFC-R001",
+          "quality_flags": [],
+          "quota_value": 214261.7803
+        },
+        {
+          "fund_id": "TFC",
+          "series_id": "TFC",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "TFC-R001",
+          "quality_flags": [],
+          "quota_value": 214278.1623
+        },
+        {
+          "fund_id": "TFC",
+          "series_id": "TFC",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "TFC-R001",
+          "quality_flags": [],
+          "quota_value": 214324.3503
+        },
+        {
+          "fund_id": "TUI",
+          "series_id": "TUI",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "TUI-R001",
+          "quality_flags": [],
+          "quota_value": 244.2563
+        },
+        {
+          "fund_id": "TUI",
+          "series_id": "TUI",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "TUI-R001",
+          "quality_flags": [],
+          "quota_value": 244.269
+        },
+        {
+          "fund_id": "TUI",
+          "series_id": "TUI",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "TUI-R001",
+          "quality_flags": [],
+          "quota_value": 244.284
+        },
+        {
+          "fund_id": "TUI",
+          "series_id": "TUI",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "TUI-R001",
+          "quality_flags": [],
+          "quota_value": 244.2956
+        },
+        {
+          "fund_id": "TUI",
+          "series_id": "TUI",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "TUI-R001",
+          "quality_flags": [],
+          "quota_value": 244.3111
+        },
+        {
+          "fund_id": "UFM",
+          "series_id": "UFM",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "UFM-R002",
+          "quality_flags": [],
+          "quota_value": 2789.3388
+        },
+        {
+          "fund_id": "UFM",
+          "series_id": "UFM",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "UFM-R002",
+          "quality_flags": [],
+          "quota_value": 2790.0273
+        },
+        {
+          "fund_id": "UFM",
+          "series_id": "UFM",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "UFM-R002",
+          "quality_flags": [],
+          "quota_value": 2790.8579
+        },
+        {
+          "fund_id": "UFM",
+          "series_id": "UFM",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "UFM-R002",
+          "quality_flags": [],
+          "quota_value": 2790.6169
+        },
+        {
+          "fund_id": "UFM",
+          "series_id": "UFM",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "UFM-R002",
+          "quality_flags": [],
+          "quota_value": 2791.6681
+        },
+        {
+          "fund_id": "UNI",
+          "series_id": "UNI",
+          "observation_date": "2026-11-16",
+          "currency": "USD",
+          "segment_id": "UNI-R001",
+          "quality_flags": [],
+          "quota_value": 223.6112
+        },
+        {
+          "fund_id": "UNI",
+          "series_id": "UNI",
+          "observation_date": "2026-11-17",
+          "currency": "USD",
+          "segment_id": "UNI-R001",
+          "quality_flags": [],
+          "quota_value": 223.6107
+        },
+        {
+          "fund_id": "UNI",
+          "series_id": "UNI",
+          "observation_date": "2026-11-18",
+          "currency": "USD",
+          "segment_id": "UNI-R001",
+          "quality_flags": [],
+          "quota_value": 223.6094
+        },
+        {
+          "fund_id": "UNI",
+          "series_id": "UNI",
+          "observation_date": "2026-11-19",
+          "currency": "USD",
+          "segment_id": "UNI-R001",
+          "quality_flags": [],
+          "quota_value": 223.6126
+        },
+        {
+          "fund_id": "UNI",
+          "series_id": "UNI",
+          "observation_date": "2026-11-20",
+          "currency": "USD",
+          "segment_id": "UNI-R001",
+          "quality_flags": [],
+          "quota_value": 223.6106
+        },
+        {
+          "fund_id": "UPA",
+          "series_id": "UPA",
+          "observation_date": "2026-11-16",
+          "currency": "UFV",
+          "segment_id": "UPA-R001",
+          "quality_flags": [],
+          "quota_value": 975.3014
+        },
+        {
+          "fund_id": "UPA",
+          "series_id": "UPA",
+          "observation_date": "2026-11-17",
+          "currency": "UFV",
+          "segment_id": "UPA-R001",
+          "quality_flags": [],
+          "quota_value": 975.2716
+        },
+        {
+          "fund_id": "UPA",
+          "series_id": "UPA",
+          "observation_date": "2026-11-18",
+          "currency": "UFV",
+          "segment_id": "UPA-R001",
+          "quality_flags": [],
+          "quota_value": 975.2391
+        },
+        {
+          "fund_id": "UPA",
+          "series_id": "UPA",
+          "observation_date": "2026-11-19",
+          "currency": "UFV",
+          "segment_id": "UPA-R001",
+          "quality_flags": [],
+          "quota_value": 975.2111
+        },
+        {
+          "fund_id": "UPA",
+          "series_id": "UPA",
+          "observation_date": "2026-11-20",
+          "currency": "UFV",
+          "segment_id": "UPA-R001",
+          "quality_flags": [],
+          "quota_value": 975.1832
+        },
+        {
+          "fund_id": "VUA",
+          "series_id": "VUA",
+          "observation_date": "2026-11-16",
+          "currency": "UFV",
+          "segment_id": "VUA-R001",
+          "quality_flags": [],
+          "quota_value": 98.4423
+        },
+        {
+          "fund_id": "VUA",
+          "series_id": "VUA",
+          "observation_date": "2026-11-17",
+          "currency": "UFV",
+          "segment_id": "VUA-R001",
+          "quality_flags": [],
+          "quota_value": 98.4425
+        },
+        {
+          "fund_id": "VUA",
+          "series_id": "VUA",
+          "observation_date": "2026-11-18",
+          "currency": "UFV",
+          "segment_id": "VUA-R001",
+          "quality_flags": [],
+          "quota_value": 98.443
+        },
+        {
+          "fund_id": "VUA",
+          "series_id": "VUA",
+          "observation_date": "2026-11-19",
+          "currency": "UFV",
+          "segment_id": "VUA-R001",
+          "quality_flags": [],
+          "quota_value": 98.4474
+        },
+        {
+          "fund_id": "VUA",
+          "series_id": "VUA",
+          "observation_date": "2026-11-20",
+          "currency": "UFV",
+          "segment_id": "VUA-R001",
+          "quality_flags": [],
+          "quota_value": 98.4464
+        },
+        {
+          "fund_id": "XTU",
+          "series_id": "XTU",
+          "observation_date": "2026-11-16",
+          "currency": "BOB",
+          "segment_id": "XTU-R002",
+          "quality_flags": [],
+          "quota_value": 740.3448
+        },
+        {
+          "fund_id": "XTU",
+          "series_id": "XTU",
+          "observation_date": "2026-11-17",
+          "currency": "BOB",
+          "segment_id": "XTU-R002",
+          "quality_flags": [],
+          "quota_value": 740.5134
+        },
+        {
+          "fund_id": "XTU",
+          "series_id": "XTU",
+          "observation_date": "2026-11-18",
+          "currency": "BOB",
+          "segment_id": "XTU-R002",
+          "quality_flags": [],
+          "quota_value": 740.658
+        },
+        {
+          "fund_id": "XTU",
+          "series_id": "XTU",
+          "observation_date": "2026-11-19",
+          "currency": "BOB",
+          "segment_id": "XTU-R002",
+          "quality_flags": [],
+          "quota_value": 740.8021
+        },
+        {
+          "fund_id": "XTU",
+          "series_id": "XTU",
+          "observation_date": "2026-11-20",
+          "currency": "BOB",
+          "segment_id": "XTU-R002",
+          "quality_flags": [],
+          "quota_value": 740.9395
+        }
+      ]
+    }
+  ]
+}

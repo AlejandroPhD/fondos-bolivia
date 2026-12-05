@@ -1,0 +1,24 @@
+﻿field;source_column_index;source_column;type;unit;description;nullable;origin
+fund_id;;Código del fondo / índice;string;identificador;"Identidad ASFI estable; nombre no forma parte de la clave.";no;registry_or_provenance
+series_id;0;Serie;string;identificador;Identificador registrado sin espacios: CGF- A → CGF-A. No crear serie A para códigos sin clase.;no;source
+observation_date;1;Fecha;string(date);fecha;"YYYY-MM-DD; fecha de observación, sin hora ni conversión de huso.";no;source
+currency;14;Moneda;string(enum);unidad de denominación;"BS→BOB; DA→USD; U→UFV. UFV es una unidad indexada, no un código ISO de moneda que deba reinterpretarse.";no;source
+segment_id;;Registro de tramos;string;identificador;"Tramo continuo de moneda observada; identificador persistente R001, R002…; no renumerar después de asignar.";no;registry_or_provenance
+quota_value;2;Valor Cuota;number|null;moneda por cuota;Valor cuota publicado. No es una cotización OHLC ni valor ajustado por distribuciones.;yes;source
+units_outstanding;3;Cuota Vigente;number|null;cuotas;"Conservar fracciones y precisión de origen; denominación ASFI preservada en diccionario.";yes;source
+participant_count;4;Participantes;integer|null;participantes;"Solo convertir un número a entero si no tiene parte fraccionaria; desconocido no equivale a cero.";yes;source
+reported_rate_1d_pct;5;Tasa Último Día;number|null;porcentaje publicado;"Ventana de referencia 1 día; anualización y base de días por verificar. No usar directamente como retorno diario.";yes;source
+reported_rate_30d_pct;6;Tasa Últimos 30 Días;number|null;porcentaje publicado;"Ventana 30 días; no etiquetar como retorno acumulado mensual sin verificar convención.";yes;source
+reported_rate_90d_pct;7;Tasa Últimos 90 Días;number|null;porcentaje publicado;"Ventana 90 días; conservar sin recalcular.";yes;source
+reported_rate_180d_pct;8;Tasa Últimos 180 Días;number|null;porcentaje publicado;"Ventana 180 días; conservar sin recalcular.";yes;source
+reported_rate_360d_pct;9;Tasa Últimos 360 Días;number|null;porcentaje publicado;"Ventana 360 días; conservar sin recalcular.";yes;source
+reported_effective_annual_rate_pct;10;Tasa Efectiva Anual;number|null;porcentaje anual efectivo publicado;"Denominación anual efectiva según columna de origen; fórmula y day count no inferidos.";yes;source
+liquidity_total;11;Total Liquidez;number|null;moneda de observación;"Preservar negativos de origen con alerta; no forzar a cero.";yes;source
+portfolio_net;12;Cartera Neta;number|null;moneda de observación;"Alcance por fondo/serie no confirmado para agregación; no sumar clases automáticamente.";yes;source
+portfolio_gross;13;Cartera Bruta;number|null;moneda de observación;No interpretar diferencia bruta−neta como comisión ni volver a sumar entre clases.;yes;source
+source_file_id;;SHA256 del XLS;string(sha256);identificador de fuente;"Hash del archivo que aportó la versión vigente de esta fila; filas sin cambios conservan su referencia.";no;registry_or_provenance
+source_sheet;;Hoja XLS;string;trazabilidad;Nombre exacto de la hoja fuente.;no;registry_or_provenance
+source_row;;Fila XLS;integer;trazabilidad;Número de fila desde 1, incluido encabezado y filas de título.;no;registry_or_provenance
+source_series_label;0;Serie (texto original);string;trazabilidad;"Texto original de celda sin retirar espacios; no reemplaza series_id.";no;source
+source_currency_code;14;Moneda (texto original);string;trazabilidad;"Texto original de celda; normalización usa strip para buscar en tabla explícita.";no;source
+quality_flags;;Reglas de calidad;array<string>;alertas;"Códigos definidos en política; [] cuando no hay alertas de fila. CSV: lista JSON compacta en celda.";no;registry_or_provenance

@@ -1,0 +1,4 @@
+* text=auto
+site/api/** -text
+site/schemas/** -text
+site/expected.json -text

@@ -1,0 +1,20 @@
+{
+  "result": "prepared_not_published",
+  "target_repository": "https://github.com/AlejandroPhD/fondos-bolivia",
+  "planned_pages_url": "https://alejandrophd.github.io/fondos-bolivia/",
+  "api_files_copied_unchanged": 2893,
+  "bytes": 531635330,
+  "files": 2937,
+  "remote_actions_performed": false,
+  "local_validation": {
+    "result": "passed",
+    "manifest_file_hashes": 2891,
+    "json_partitions": 1340,
+    "observations": 461319,
+    "site_bytes": 531409401,
+    "subpath_browser_checks": 15,
+    "subpath_browser_result": "passed",
+    "browser_cross_origin": false,
+    "remote_domain_tested": false
+  }
+}

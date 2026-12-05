@@ -1,0 +1,211 @@
+{
+  "result": "passed",
+  "cases": 34,
+  "dataset_version": "20261205T134956Z-f9eae09c",
+  "transport": "HTTP loopback",
+  "api_url": "http://127.0.0.1:8765",
+  "values_compared_to": "independent SQLite read-only",
+  "network_publication": false,
+  "checks": [
+    {
+      "name": "Un fondo y límites inclusivos",
+      "result": "passed",
+      "rows": 5,
+      "selected_series": 1,
+      "empty_series": 0,
+      "files_downloaded": 1,
+      "cache_hits": 1,
+      "downloaded_bytes": 230206
+    },
+    {
+      "name": "Varios fondos y varias variables",
+      "result": "passed",
+      "rows": 10,
+      "selected_series": 2,
+      "empty_series": 0,
+      "files_downloaded": 1,
+      "cache_hits": 2,
+      "downloaded_bytes": 226521
+    },
+    {
+      "name": "Dos clases elegidas explícitamente",
+      "result": "passed",
+      "rows": 6,
+      "selected_series": 2,
+      "empty_series": 0,
+      "files_downloaded": 2,
+      "cache_hits": 1,
+      "downloaded_bytes": 461464
+    },
+    {
+      "name": "Historia con transición de moneda",
+      "result": "passed",
+      "rows": 4,
+      "selected_series": 1,
+      "empty_series": 0,
+      "files_downloaded": 1,
+      "cache_hits": 1,
+      "downloaded_bytes": 245276
+    },
+    {
+      "name": "Selección de moneda UFV",
+      "result": "passed",
+      "rows": 2,
+      "selected_series": 1,
+      "empty_series": 0,
+      "files_downloaded": 0,
+      "cache_hits": 2,
+      "downloaded_bytes": 0
+    },
+    {
+      "name": "Liquidez negativa fuente con alerta",
+      "result": "passed",
+      "rows": 4,
+      "selected_series": 1,
+      "empty_series": 0,
+      "files_downloaded": 1,
+      "cache_hits": 1,
+      "downloaded_bytes": 248155
+    },
+    {
+      "name": "Fondo histórico conservado",
+      "result": "passed",
+      "rows": 3,
+      "selected_series": 1,
+      "empty_series": 0,
+      "files_downloaded": 1,
+      "cache_hits": 1,
+      "downloaded_bytes": 76732
+    },
+    {
+      "name": "Consulta que cruza dos años",
+      "result": "passed",
+      "rows": 4,
+      "selected_series": 1,
+      "empty_series": 0,
+      "files_downloaded": 1,
+      "cache_hits": 2,
+      "downloaded_bytes": 251530
+    },
+    {
+      "name": "Todos los fondos con disponibilidad visible",
+      "result": "passed",
+      "rows": 440,
+      "selected_series": 108,
+      "empty_series": 20,
+      "files_downloaded": 84,
+      "cache_hits": 5,
+      "downloaded_bytes": 18747907
+    },
+    {
+      "name": "Clase no elegida",
+      "result": "passed"
+    },
+    {
+      "name": "Fondo desconocido",
+      "result": "passed"
+    },
+    {
+      "name": "Serie desconocida",
+      "result": "passed"
+    },
+    {
+      "name": "Fondo sin historia",
+      "result": "passed"
+    },
+    {
+      "name": "Rango sin datos",
+      "result": "passed"
+    },
+    {
+      "name": "Fecha inexistente",
+      "result": "passed"
+    },
+    {
+      "name": "Rango invertido",
+      "result": "passed"
+    },
+    {
+      "name": "Campo no disponible",
+      "result": "passed"
+    },
+    {
+      "name": "Selección de universo explícita",
+      "result": "passed"
+    },
+    {
+      "name": "Moneda desconocida",
+      "result": "passed"
+    },
+    {
+      "name": "Tramo desconocido",
+      "result": "passed"
+    },
+    {
+      "name": "Fondo/serie incompatibles",
+      "result": "passed"
+    },
+    {
+      "name": "Booleano de configuración ambiguo",
+      "result": "passed"
+    },
+    {
+      "name": "Ausencia explícita sin fila ficticia",
+      "result": "passed"
+    },
+    {
+      "name": "Matriz rechaza cambio de moneda",
+      "result": "passed"
+    },
+    {
+      "name": "Matriz con moneda seleccionada",
+      "result": "passed"
+    },
+    {
+      "name": "Intersección/unión sin forward fill",
+      "result": "passed",
+      "intersection_dates": 2,
+      "union_dates": 5
+    },
+    {
+      "name": "Join obligatorio",
+      "result": "passed"
+    },
+    {
+      "name": "Campo no descargado",
+      "result": "passed"
+    },
+    {
+      "name": "DataFrames para econometría/ML",
+      "result": "passed",
+      "wide_shape": [
+        5,
+        2
+      ]
+    },
+    {
+      "name": "Resultado anterior protegido de mutación externa",
+      "result": "passed"
+    },
+    {
+      "name": "Refresh reutiliza caché completa",
+      "result": "passed",
+      "downloaded_files": 0,
+      "cache_hits": 3
+    },
+    {
+      "name": "Última observación de cada serie",
+      "result": "passed",
+      "rows": 108
+    },
+    {
+      "name": "Lectura CSV HTTP sin SDK",
+      "result": "passed",
+      "rows": 7646
+    },
+    {
+      "name": "404/HTML de alojamiento estático",
+      "result": "passed"
+    }
+  ]
+}

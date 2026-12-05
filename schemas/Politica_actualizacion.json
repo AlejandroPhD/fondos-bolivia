@@ -1,0 +1,141 @@
+{
+  "design_version": "1.0.0",
+  "stage": "design_only",
+  "source_preservation": {
+    "existing_originals": "immutable",
+    "new_raw_downloads": "archive_outside_pages_before_merge",
+    "never_overwrite_original_files": true,
+    "initial_retrieved_on": "2026-12-04",
+    "initial_retrieved_at": null
+  },
+  "identity": {
+    "observation_key": [
+      "series_id",
+      "observation_date"
+    ],
+    "same_day_parallel_currencies": "block_and_review_source_model",
+    "series_id": "persistent_explicit_registry; trim spaces only to propose mapping; collisions block",
+    "segment_id": "persistent_registry; never renumber on backfill; assign next unused ID and record boundary changes",
+    "currencies": {
+      "BS": "BOB",
+      "DA": "USD",
+      "U": "UFV"
+    },
+    "unknown_currency": "block; never infer by name"
+  },
+  "normalization": {
+    "csv": {
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "decimal_separator": ".",
+      "date_format": "YYYY-MM-DD",
+      "header": true,
+      "null_representation": "empty_numeric_cell",
+      "quality_flags": "compact JSON array",
+      "line_ending": "LF"
+    },
+    "json": {
+      "encoding": "UTF-8",
+      "unknown_value": null,
+      "allow_nan": false,
+      "measure_values": "numbers; no rounding beyond source binary precision"
+    },
+    "participant_count": "exact integer conversion only",
+    "source_zero": "preserve; never infer missing from zero",
+    "observations_order": [
+      "series_id",
+      "observation_date"
+    ],
+    "calendar": "observed_dates_only",
+    "reported_rates": "percent as source; never divide by 100 silently or label horizon returns",
+    "scope_of_assets_across_classes": "not_verified; do not sum classes by default"
+  },
+  "update": {
+    "execution": "manual_script_or_authorized_assistant_or_future_scheduler",
+    "daily_window_days": 400,
+    "window_condition": "only after ASFI date filters are tested; otherwise full export",
+    "full_reconciliation_interval_days": 30,
+    "historical_funds": "monthly full reconciliation plus on-demand checks",
+    "drop_missing_old_rows": false,
+    "source_removals": "retain existing row and log discrepancy; no automatic deletion",
+    "unexpected_schema": "block",
+    "no_new_rows": "valid no_change when retrieval and structure checks pass",
+    "changed_value": "new row revision and audit log; preserve previous published version",
+    "unchanged_value": "keep observation source_file_id and partition bytes; record verification separately",
+    "partial_refresh": "no new publication by default; previous validated snapshot stays active",
+    "retry_attempts": 3,
+    "source_concurrency": 1,
+    "new_fund_without_history": "metadata only; zero observations; no fabricated partition"
+  },
+  "publish": {
+    "contract_version": "1.0.0",
+    "dataset_version_format": "YYYYMMDDTHHMMSSZ-8hex",
+    "pages_content": "current validated snapshot; stable paths, no daily full-copy history",
+    "archive": "versioned compressed snapshots/raw outside Pages; initial local archive retained; migration to remote archive assessed before unattended hosted runs",
+    "history_is_durable": "Actions temporary artifacts alone are not the permanent archive",
+    "first_party_data_scope": "public ASFI evolutivos and documented registry only",
+    "private_connectors_or_work_documents": "not part of public export",
+    "before_network_publish": [
+      "license_and_source_reuse_terms_recorded",
+      "all_structural_checks_pass",
+      "known_financial_anomalies_preserved_with_flags",
+      "client_consistency_pilot_pass",
+      "public_package_scanned_for_unrelated_files"
+    ],
+    "size_budget_bytes": 800000000,
+    "size_budget_action": "block publication and review partition/archive layout; no automatic deletion"
+  },
+  "client": {
+    "auth": "none for public read",
+    "server_query_parameters_supported": false,
+    "download": "read manifest; identify files; reuse hash-matching cache; fetch required partitions; verify bytes/hash",
+    "snapshot_consistency": "pin one manifest; if referenced file mismatches or manifest changes during first download, discard mixed candidate and retry boundedly; keep prior complete cache",
+    "max_snapshot_retry_attempts": 3,
+    "return_after_failed_update": "explicit failure status; previous cache retained; never silently mark refreshed",
+    "date_filter": "inclusive after download; strict requested range unless caller permits empty result",
+    "multi_series": "long format by default; wide format only explicit join choice",
+    "join_default": "none; caller chooses intersection or union",
+    "fill_default": "none",
+    "multi_currency": "raw long data retains currency/segment; pivot or returns across currencies requires explicit selection or verified conversion",
+    "fund_with_multiple_series": "require series selection or explicit all_series=True; never select first silently",
+    "derived_returns": "not in observed-data contract; separate methodology and currency/event checks",
+    "cache_invalidation": "file SHA256; timestamps alone do not prove content change"
+  },
+  "hard_checks": [
+    "recognized_header_and_currency",
+    "registered_fund_and_series",
+    "finite_numbers_and_valid_dates",
+    "unique_series_date",
+    "date_currency_segment_consistency",
+    "source_file_hash_and_sheet_row_trace",
+    "partition_year_and_identifiers_match_rows",
+    "row_count_and_file_hash_match_manifest",
+    "complete_snapshot_and_catalog_foreign_keys",
+    "no_future_observation_relative_to_run_date"
+  ],
+  "warning_checks": [
+    "negative_liquidity_reported",
+    "unexpected_time_gap",
+    "currency_transition_unreviewed",
+    "source_missing_value",
+    "historical_row_disappeared_in_new_export",
+    "large_change_requiring_review"
+  ],
+  "initial_acceptance": {
+    "source_files": 101,
+    "history_funds": 101,
+    "catalog_funds": 104,
+    "series": 108,
+    "currency_segments": 117,
+    "observations": 461319,
+    "identical_duplicates": 0,
+    "conflicting_duplicates": 0,
+    "negative_liquidity_cells_preserved": 15,
+    "known_currency_counts": {
+      "BS": 261194,
+      "DA": 187015,
+      "U": 13110
+    },
+    "raw_source_headers": 15
+  }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.sqlite
+*.sqlite-*
+archives/
+.staging/
+.env
+.env.*
+site/api/

@@ -1,0 +1,367 @@
+{
+  "openapi": "3.1.1",
+  "info": {
+    "title": "Fondos Bolivia — datos ASFI",
+    "version": "1.0.0",
+    "description": "Contrato de diseño de una API estática de lectura. No hay servicio desplegado ni credenciales de acceso. Los datos proceden de ASFI; no se representa a ASFI. Identidad del repositorio y condiciones de reutilización se completan antes de publicar."
+  },
+  "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
+  "servers": [
+    {
+      "url": "https://{owner}.github.io/{repository}",
+      "description": "Plantilla de URL; NO es un servidor existente. El cliente recibe base_url configurable.",
+      "variables": {
+        "owner": {
+          "default": "PENDIENTE",
+          "description": "Usuario u organización GitHub por definir en etapa de publicación"
+        },
+        "repository": {
+          "default": "fondos-bolivia",
+          "description": "Nombre propuesto, configurable antes del despliegue"
+        }
+      }
+    }
+  ],
+  "security": [],
+  "paths": {
+    "/api/v1/manifest.json": {
+      "get": {
+        "operationId": "getManifest",
+        "summary": "Inventario de la publicación validada",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./Modelo_datos.schema.json#/$defs/Manifest"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    },
+    "/api/v1/catalog.json": {
+      "get": {
+        "operationId": "getCatalog",
+        "summary": "Fondos y series identificadas",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./Modelo_datos.schema.json#/$defs/Catalog"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    },
+    "/api/v1/status.json": {
+      "get": {
+        "operationId": "getStatus",
+        "summary": "Último intento de actualización y publicación activa",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./Modelo_datos.schema.json#/$defs/Status"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    },
+    "/api/v1/latest.json": {
+      "get": {
+        "operationId": "getLatest",
+        "summary": "Última observación publicada por serie",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./Modelo_datos.schema.json#/$defs/Latest"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    },
+    "/api/v1/sources.json": {
+      "get": {
+        "operationId": "getSources",
+        "summary": "Fuentes originales referenciadas por el conjunto",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./Modelo_datos.schema.json#/$defs/SourceIndex"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    },
+    "/api/v1/quality.json": {
+      "get": {
+        "operationId": "getQuality",
+        "summary": "Alertas de calidad documentadas",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./Modelo_datos.schema.json#/$defs/QualityReport"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    },
+    "/api/v1/corrections.json": {
+      "get": {
+        "operationId": "getCorrections",
+        "summary": "Correcciones incorporadas en la publicación actual",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./Modelo_datos.schema.json#/$defs/CorrectionLog"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    },
+    "/api/v1/dictionary.csv": {
+      "get": {
+        "operationId": "getDictionary",
+        "summary": "Diccionario de campos",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    },
+    "/api/v1/funds/{fund_id}/metadata.json": {
+      "get": {
+        "operationId": "getFundMetadata",
+        "summary": "Identidad y series del fondo",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "parameters": [
+          {
+            "name": "fund_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Z0-9]{2,20}$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./Modelo_datos.schema.json#/$defs/FundMetadata"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    },
+    "/api/v1/funds/{fund_id}/history.csv": {
+      "get": {
+        "operationId": "getFundHistoryCsv",
+        "summary": "Historia completa del fondo, todas sus series",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "parameters": [
+          {
+            "name": "fund_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Z0-9]{2,20}$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    },
+    "/api/v1/series/{series_id}/{year}.json": {
+      "get": {
+        "operationId": "getSeriesYearJson",
+        "summary": "Observaciones de una serie en un año",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "parameters": [
+          {
+            "name": "series_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$",
+              "maxLength": 50
+            }
+          },
+          {
+            "name": "year",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 1900,
+              "maximum": 2199
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./Modelo_datos.schema.json#/$defs/Partition"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    },
+    "/api/v1/series/{series_id}/{year}.csv": {
+      "get": {
+        "operationId": "getSeriesYearCsv",
+        "summary": "Observaciones CSV de una serie en un año",
+        "description": "Contrato previsto; todavía no desplegado. GET público. start/end/fields y selección múltiple se resuelven en el cliente, no mediante query parameters.",
+        "parameters": [
+          {
+            "name": "series_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Z0-9]+(?:-[A-Z0-9]+)*$",
+              "maxLength": 50
+            }
+          },
+          {
+            "name": "year",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 1900,
+              "maximum": 2199
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Archivo publicado. Verificar versión y SHA256 usando el manifiesto.",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Ruta no publicada. La respuesta del alojamiento estático puede ser HTML; no se garantiza un sobre JSON de errores."
+          }
+        }
+      }
+    }
+  },
+  "x-design-status": "not_implemented",
+  "x-static-hosting": true,
+  "x-client-filtering": {
+    "range": "inclusive",
+    "multiple_funds": true,
+    "join": "explicit_union_or_intersection",
+    "missing_values": "no_automatic_fill",
+    "download_consistency": "one_manifest_with_hashes_and_bounded_retry"
+  }
+}

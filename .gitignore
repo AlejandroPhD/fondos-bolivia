@@ -8,3 +8,5 @@ archives/
 .env
 .env.*
 site/api/
+site/dashboard/Fondos_inversion.html
+site/dashboard/Fondos_inversion.zip

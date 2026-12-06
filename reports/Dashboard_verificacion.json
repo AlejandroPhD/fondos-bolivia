@@ -1,0 +1,102 @@
+{
+  "result": "passed",
+  "dataset_version": "20261205T134956Z-f9eae09c",
+  "source": "Independent SQLite read versus JavaScript API client and analytics engine",
+  "cases": [
+    {
+      "series_id": "AME",
+      "result": "passed",
+      "observations": 1097,
+      "monthly_returns": 35,
+      "indicators_compared": [
+        "cumulative",
+        "annual",
+        "vol",
+        "dd",
+        "worst",
+        "positive"
+      ]
+    },
+    {
+      "series_id": "CFB",
+      "result": "passed",
+      "observations": 1096,
+      "monthly_returns": 35,
+      "indicators_compared": [
+        "cumulative",
+        "annual",
+        "vol",
+        "dd",
+        "worst",
+        "positive"
+      ]
+    },
+    {
+      "series_id": "CRB",
+      "result": "passed",
+      "observations": 1095,
+      "monthly_returns": 35,
+      "indicators_compared": [
+        "cumulative",
+        "annual",
+        "vol",
+        "dd",
+        "worst",
+        "positive"
+      ]
+    },
+    {
+      "series_id": "FOL",
+      "result": "passed",
+      "observations": 1091,
+      "monthly_returns": 35,
+      "indicators_compared": [
+        "cumulative",
+        "annual",
+        "vol",
+        "dd",
+        "worst",
+        "positive"
+      ]
+    },
+    {
+      "series_id": "CGF-A",
+      "result": "passed",
+      "observations": 1096,
+      "monthly_returns": 35,
+      "indicators_compared": [
+        "cumulative",
+        "annual",
+        "vol",
+        "dd",
+        "worst",
+        "positive"
+      ]
+    },
+    {
+      "series_id": "CGF-B",
+      "result": "passed",
+      "observations": 1095,
+      "monthly_returns": 35,
+      "indicators_compared": [
+        "cumulative",
+        "annual",
+        "vol",
+        "dd",
+        "worst",
+        "positive"
+      ]
+    }
+  ],
+  "unit_tests": 11,
+  "browser_checks": [
+    "navigation",
+    "documentary_facts",
+    "metric_interpretation",
+    "USD_selection",
+    "invalid_dates_preserve_previous_analysis",
+    "mobile_no_page_horizontal_overflow",
+    "standalone_embedded_data",
+    "no_browser_console_errors"
+  ]
+}

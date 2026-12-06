@@ -1,5 +1,8 @@
 # Dashboard de análisis de fondos
 
+Estado: revisión local. El dashboard y sus descargables están excluidos de GitHub Pages. Se conserva este código y su historial; la publicación ofrece exclusivamente el servicio de datos. El workflow ya no construye ni prueba el dashboard.
+
+
 La aplicación está en `site/dashboard/`. HTML, CSS y JavaScript sin dependencias
 de gráficos externas ni motor Python en el navegador. Lee la API mediante el
 cliente existente, verifica SHA256 y conserva el análisis anterior si una nueva

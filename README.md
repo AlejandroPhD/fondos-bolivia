@@ -22,9 +22,9 @@ clases y cambios de moneda. GAE, GPA y NMP figuran sin historia disponible en
 este conjunto, sin observaciones artificiales. Los archivos fuente se descargaron
 el 2026-12-04; publicar esta base no actualiza sus fechas.
 
-## Dashboard interactivo
+## Dashboard
 
-[Analizar fondos](https://alejandrophd.github.io/fondos-bolivia/dashboard/): evolución de cuota, comparador multidimensional, riesgo, liquidez y fichas de 91 reglamentos. El botón de descarga ofrece un HTML autónomo con una copia verificable de AME, CFB, CRB y FOL desde 2021. Consulta y actualización en línea disponibles para el resto de la base. [Metodología y alcance](docs/DASHBOARD.md).
+El dashboard se desarrolla y revisa localmente. Su página y su descarga HTML no se publican en este servicio; el código y su historial se conservan. GitHub Pages ofrece la base y sus clientes de lectura.
 
 ## Usos
 

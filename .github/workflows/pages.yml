@@ -2,6 +2,23 @@ name: Validar y publicar datos
 on:
   push:
     branches: [main]
+    paths:
+      - dataset-release.json
+      - site/index.html
+      - site/style.css
+      - site/app.mjs
+      - site/checks.html
+      - site/browser-checks.mjs
+      - site/expected.json
+      - site/sdk/**
+      - clients/**
+      - schemas/**
+      - registry/**
+      - tools/materialize_dataset.py
+      - tools/validate_publication.py
+      - tools/check_live_api.py
+      - tools/prepare_data_site.py
+      - .github/workflows/pages.yml
   workflow_dispatch:
 permissions:
   contents: read
@@ -14,20 +31,18 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
-      - name: Verificar motor de indicadores
-        run: node --test tests/dashboard.test.mjs
       - name: Recuperar edición de datos verificada
         run: python3 tools/materialize_dataset.py
-      - name: Construir HTML descargable con datos incluidos
-        run: python3 tools/build_dashboard.py --publish-assets
       - name: Validar paquete público
         run: python3 tools/validate_publication.py
+      - name: Preparar solo el servicio público de datos
+        run: python3 tools/prepare_data_site.py
       - name: Configurar Pages
         uses: actions/configure-pages@v5
       - name: Preparar sitio
         uses: actions/upload-pages-artifact@v4
         with:
-          path: site
+          path: .staging/public-data-site
   deploy:
     needs: validate
     runs-on: ubuntu-latest

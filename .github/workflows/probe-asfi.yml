@@ -1,0 +1,15 @@
+name: Probar conexión ASFI
+on:
+  push:
+    branches: [automatizacion-asfi]
+    paths: [tools/probe_asfi.py, .github/workflows/probe-asfi.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 tools/probe_asfi.py

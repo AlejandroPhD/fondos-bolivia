@@ -53,7 +53,11 @@ function selectionOptions(){const start=$('start').value,end=$('end').value;if(!
   if(selected.size<1||selected.size>6)throw new Error('Selecciona entre una y seis clases o tramos.');
   const entries=[...selected].map(k=>universe.find(e=>e.key===k));
   if(entries.some(e=>!e||e.segment.currency!==$('currency').value))throw new Error('La selección debe pertenecer a la moneda elegida.');
-  return {entries,start,end,currency:$('currency').value,alignment:$('alignment').value};
+  if(entries.some(e=>!matches(e.fund,{search:false})))throw new Error('Hay fondos seleccionados fuera de la modalidad o dimensiones elegidas. Quita esas selecciones o cambia los filtros.');
+  const criteria=[['Moneda',$('currency').value]];
+  if($('type').value)criteria.push(['Modalidad',$('type').selectedOptions[0].textContent]);
+  for(const n of [1,2])if($('val'+n).value)criteria.push([$('dim'+n).value,$('val'+n).value]);
+  return {entries,start,end,currency:$('currency').value,alignment:$('alignment').value,criteria};
 }
 async function run({online=false}={}){
   if(busy)return;const options=selectionOptions();$('error').hidden=true;setBusy(true);$('status').textContent='Descargando y verificando la selección. El análisis anterior se conserva durante la consulta.';
@@ -110,7 +114,7 @@ function render(){
   $('liquidity-facts').innerHTML=[['Liquidez al último dato',num(a.last.liquidity_total)],['Liquidez / cartera neta',pct(a.liquidityRatio)],['Cuotas vigentes',num(a.last.units_outstanding)],['Participantes declarados',num(a.last.participant_count,0)]].map(([l,v])=>`<span>${esc(l)}<b>${esc(v)}</b></span>`).join('');
   $('correlations').innerHTML='<table><thead><tr><th>Serie</th>'+state.entries.map(e=>`<th>${esc(e.label)}</th>`).join('')+'</tr></thead><tbody>'+state.entries.map(x=>'<tr><th>'+esc(x.label)+'</th>'+state.entries.map(y=>{const r=calc.correlation(x.analysis.monthly,y.analysis.monthly);return `<td title="${r.n} pares mensuales con fechas idénticas">${num(r.value)}<small>n = ${r.n}</small></td>`;}).join('')+'</tr>').join('')+'</tbody></table>';
   $('comparison').tBodies[0].innerHTML=state.entries.map(e=>{const a=e.analysis;return `<tr><td><button data-focus="${esc(e.key)}">${esc(e.label)}</button><small>${esc(e.key)} · ${esc(e.segment.currency)}<br>${date(a.first.observation_date)} → ${date(a.last.observation_date)}</small></td>`+[a.cumulative,a.annual,a.volatility,a.maxDrawdown,a.worstMonth,a.positiveMonths].map(v=>'<td>'+pct(v)+'</td>').join('')+`<td>${a.monthlyCount}</td></tr>`;}).join('');
-  $('table-note').textContent='Variación de cuota, sin ajuste supuesto por distribuciones. '+(state.alignment==='common'?'Mismas fechas y moneda.':'Coberturas diferentes: comparar con cautela.');
+  $('table-note').textContent='Variación de cuota, sin ajuste supuesto por distribuciones. '+(state.alignment==='common'?'Mismas fechas y moneda.':'Coberturas diferentes: comparar con cautela.')+' Criterios: '+state.criteria.map(([d,v])=>d+' = '+v).join(' · ')+'.';
   renderDocument(e,d);showView(view);
   $('offline-notice').hidden=!state.embedded;$('offline-notice').textContent='Copia incluida y verificada: AME, CFB, CRB y FOL · datos desde 2021 · corte '+date(state.history.metadata.max_observation_date)+'. Para consultar otros fondos o la última edición publicada, pulsa Actualizar datos. Esa acción consulta GitHub.';
   $('edition').textContent='Fuente: ASFI · edición '+state.edition+' · consulta '+new Date().toLocaleString('es-BO')+' · metodología de cuota 1.0.0 · reglamentos revisados el 04/12/2026. La última fecha de la base puede diferir de la de cada fondo.';
@@ -148,7 +152,7 @@ $('refresh').addEventListener('click',async()=>{try{if(!catalog){client=newClien
 $('focus').addEventListener('change',()=>{focus=$('focus').value;render();});
 $('method').addEventListener('click',()=>showHelp('method'));$('close-dialog').addEventListener('click',()=>$('interpretation').close());
 $('print').addEventListener('click',()=>window.print());
-$('export-metrics').addEventListener('click',()=>{if(!state)return;exportCSV('fondos-indicadores',state.entries.map(e=>{const a=e.analysis;return {series_id:e.series.series_id,segment_id:e.key,fund_id:e.fund.fund_id,currency:state.currency,requested_start:state.start,requested_end:state.end,actual_start:a.first.observation_date,actual_end:a.last.observation_date,alignment:state.alignment,measure:'quota_variation_not_verified_total_return',cumulative_decimal:a.cumulative,annualized_decimal:a.annual,monthly_vol_annualized_decimal:a.volatility,max_drawdown_decimal:a.maxDrawdown,worst_month_decimal:a.worstMonth,positive_month_fraction:a.positiveMonths,monthly_observations:a.monthlyCount,liquidity_to_net_portfolio:a.liquidityRatio,dataset_version:state.edition,methodology:'quota-1.0.0'};}));});
+$('export-metrics').addEventListener('click',()=>{if(!state)return;exportCSV('fondos-indicadores',state.entries.map(e=>{const a=e.analysis;return {series_id:e.series.series_id,segment_id:e.key,fund_id:e.fund.fund_id,currency:state.currency,requested_start:state.start,requested_end:state.end,actual_start:a.first.observation_date,actual_end:a.last.observation_date,alignment:state.alignment,peer_criteria:state.criteria,measure:'quota_variation_not_verified_total_return',cumulative_decimal:a.cumulative,annualized_decimal:a.annual,monthly_vol_annualized_decimal:a.volatility,max_drawdown_decimal:a.maxDrawdown,worst_month_decimal:a.worstMonth,positive_month_fraction:a.positiveMonths,monthly_observations:a.monthlyCount,liquidity_to_net_portfolio:a.liquidityRatio,dataset_version:state.edition,methodology:'quota-1.0.0'};}));});
 $('export-rows').addEventListener('click',()=>{if(state)exportCSV('fondos-observaciones',state.entries.flatMap(e=>e.analysis.rows.map(r=>({...r,dataset_version:state.edition}))));});
 function setInitialDates(end){$('end').value=end;$('start').value=calc.shiftYears(end,-3);}
 async function boot(){try{

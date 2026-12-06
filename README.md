@@ -82,6 +82,11 @@ datos públicos de ASFI organizados para consulta*. Edición
 
 ## Desarrollo y publicación
 
+El [diseño del actualizador ASFI](docs/ACTUALIZADOR.md) define la descarga diaria,
+la conciliación mensual y la ejecución manual. Actions incluye **Planificar
+actualización ASFI**, que genera un plan sin consultar la fuente ni publicar.
+La descarga automática y el horario siguen pendientes de implementación y prueba.
+
 Los datos completos se almacenan en una release versionada, fuera del historial
 Git. Se ofrecen dos ZIP independientes, uno con la API CSV/JSON y otro con la
 base maestra SQLite, acompañados de `SHA256SUMS.txt`.

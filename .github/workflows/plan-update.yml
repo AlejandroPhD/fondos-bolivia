@@ -1,0 +1,34 @@
+name: Planificar actualización ASFI
+on:
+  push:
+    branches: [main]
+    paths:
+      - config/actualizacion.json
+      - tools/plan_update.py
+      - .github/workflows/plan-update.yml
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Alcance del plan (no descarga ni publica)
+        required: true
+        default: daily
+        type: choice
+        options: [daily, full]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Generar plan desde el registro y comprobar las reglas
+        env:
+          PLAN_MODE: ${{ inputs.mode || 'daily' }}
+        run: python3 tools/plan_update.py --mode "$PLAN_MODE" --output .staging/update-plan.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Adjuntar plan temporal
+        uses: actions/upload-artifact@v4
+        with:
+          name: plan-asfi-${{ github.run_id }}
+          path: .staging/update-plan.json
+          retention-days: 1

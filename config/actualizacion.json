@@ -1,0 +1,64 @@
+{
+  "design_version": "1.0.0",
+  "stage": "design_only",
+  "automation_enabled": false,
+  "asfi_download_verified_from_github": false,
+  "source": {
+    "catalog_url": "https://appweb2.asfi.gob.bo/PaginasPublicas2/vistareportevalores/EvolutivoFondosInversion.aspx",
+    "transport": "aspnet_session_and_export_to_be_verified",
+    "discover_catalog_each_run": true,
+    "first_history_date": "1900-01-01",
+    "date_filters_verified": false,
+    "fallback": "full_export",
+    "concurrency": 1,
+    "attempts_total": 3,
+    "request_timeout_seconds": 90,
+    "max_source_file_bytes": 50000000
+  },
+  "schedule_proposal": {
+    "timezone": "America/La_Paz",
+    "local_time": "07:23",
+    "cron_utc": "23 11 * * *",
+    "monthly_full_day": 1,
+    "full_reconciliation_max_interval_days": 30,
+    "enabled": false
+  },
+  "selection": {
+    "daily_window_days": 400,
+    "daily_scope": "reporting_at_reference_cutoff",
+    "full_scope": "all_available_history",
+    "without_history": "rediscover_without_fabricating_observations",
+    "new_fund_or_series": "stage_for_explicit_registry_review"
+  },
+  "preservation": {
+    "baseline_raw_archive_uploaded_and_verified": false,
+    "raw_archive_backend_proposal": "github_releases",
+    "archive_changed_raw_before_merge": true,
+    "unchanged_observation_keeps_source_id": true,
+    "delete_missing_old_rows": false,
+    "retain_all_published_editions": true,
+    "temporary_artifacts_retention_days": 1
+  },
+  "publication": {
+    "allow_partial": false,
+    "runner": "ubuntu-latest",
+    "size_budget_bytes": 800000000,
+    "default_branch": "main",
+    "dataset_pointer": "dataset-release.json",
+    "no_change_creates_data_release": false,
+    "deployment_strategy_proposal": "explicit_workflow_call_with_pinned_candidate_commit",
+    "rollback": "redeploy_previous_verified_release_with_recovery_status"
+  },
+  "activation_gates": [
+    "asfi_session_export_and_filters_tested_on_github_runner",
+    "initial_raw_archive_recoverable_remotely_with_matching_hashes",
+    "source_parser_and_original_ole_workbook_reading_verified",
+    "pilot_matches_manual_asfi_exports_for_multiple_classes_and_currencies",
+    "incremental_merge_revisions_and_idempotence_verified",
+    "incomplete_source_run_blocks_publication",
+    "candidate_release_api_sqlite_and_sources_recoverable",
+    "explicit_deployment_and_public_verification_pass",
+    "failure_status_and_rollback_exercised",
+    "storage_retention_and_size_budget_checked"
+  ]
+}

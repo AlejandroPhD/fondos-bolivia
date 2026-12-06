@@ -2,6 +2,7 @@
 import hashlib
 import json
 import urllib.request
+import subprocess
 from html.parser import HTMLParser
 
 URL = 'https://appweb2.asfi.gob.bo/PaginasPublicas2/vistareportevalores/EvolutivoFondosInversion.aspx'
@@ -40,6 +41,18 @@ class Form(HTMLParser):
 
 
 def main():
+    endpoints = [URL,
+        URL.replace('https://', 'http://'),
+        URL.replace('appweb2.', 'appweb.'),
+        'https://www.asfi.gob.bo/',
+        'https://appweb2.asfi.gob.bo/PaginasPublicas2/ReportesGenerados/InformacionEvolutivoFondosDeInversion(2026-12-04_al_1900-01-01_de_AEG).xls']
+    for endpoint in endpoints:
+        result = subprocess.run(['curl', '-4', '--connect-timeout', '8', '--max-time', '15',
+            '--silent', '--show-error', '--output', '/tmp/asfi-probe-response',
+            '--write-out', '%{http_code} %{remote_ip} %{content_type} %{size_download}', endpoint],
+            capture_output=True, text=True, timeout=20)
+        print(json.dumps({'url':endpoint,'exit_code':result.returncode,
+            'response':result.stdout,'error':result.stderr},ensure_ascii=False),flush=True)
     request = urllib.request.Request(URL, headers={'User-Agent': 'Fondos-Bolivia-ASFI/1.0 (+https://github.com/AlejandroPhD/fondos-bolivia)'})
     with urllib.request.urlopen(request, timeout=45) as response:
         raw = response.read(3_000_001)

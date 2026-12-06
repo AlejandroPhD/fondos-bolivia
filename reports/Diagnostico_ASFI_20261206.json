@@ -1,0 +1,46 @@
+{
+  "checked_on": "2026-12-06",
+  "runner": "ubuntu-latest",
+  "run_url": "https://github.com/AlejandroPhD/fondos-bolivia/actions/runs/47712617328",
+  "result": "blocked_source_unreachable",
+  "checks": [
+    {
+      "url": "https://appweb2.asfi.gob.bo/PaginasPublicas2/vistareportevalores/EvolutivoFondosInversion.aspx",
+      "exit_code": 28,
+      "response": "000   0",
+      "error": "curl: (28) Connection timed out after 8001 milliseconds\n"
+    },
+    {
+      "url": "http://appweb2.asfi.gob.bo/PaginasPublicas2/vistareportevalores/EvolutivoFondosInversion.aspx",
+      "exit_code": 28,
+      "response": "000   0",
+      "error": "curl: (28) Connection timed out after 8002 milliseconds\n"
+    },
+    {
+      "url": "https://appweb.asfi.gob.bo/PaginasPublicas2/vistareportevalores/EvolutivoFondosInversion.aspx",
+      "exit_code": 28,
+      "response": "000   0",
+      "error": "curl: (28) Connection timed out after 8001 milliseconds\n"
+    },
+    {
+      "url": "https://www.asfi.gob.bo/",
+      "exit_code": 0,
+      "response": "200 181.191.68.151 text/html; charset=UTF-8 164561",
+      "error": ""
+    },
+    {
+      "url": "https://appweb2.asfi.gob.bo/PaginasPublicas2/ReportesGenerados/InformacionEvolutivoFondosDeInversion(2026-12-04_al_1900-01-01_de_AEG).xls",
+      "exit_code": 28,
+      "response": "000   0",
+      "error": "curl: (28) Connection timed out after 8003 milliseconds\n"
+    }
+  ],
+  "owner_report": "El evolutivo tampoco carga desde su navegador; corrigió su primera respuesta.",
+  "interpretation": "El portal principal responde; la aplicación del evolutivo no responde en las pruebas realizadas. No se confirma restricción geográfica.",
+  "data_changed": false,
+  "automation_enabled": false,
+  "requested_local_time": "12:00",
+  "timezone": "America/La_Paz",
+  "cron_utc_proposal": "0 16 * * *",
+  "next_required": "Recuperar acceso al evolutivo y probar sesión, exportación y archivo antes de activar el recolector."
+}

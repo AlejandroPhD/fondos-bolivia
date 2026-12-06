@@ -1,8 +1,11 @@
 """Diagnóstico de la página pública ASFI desde el runner, sin modificar datos."""
 import hashlib
 import json
-import urllib.request
 import subprocess
+import argparse
+import datetime as dt
+import tempfile
+from pathlib import Path
 from html.parser import HTMLParser
 
 URL = 'https://appweb2.asfi.gob.bo/PaginasPublicas2/vistareportevalores/EvolutivoFondosInversion.aspx'
@@ -41,29 +44,47 @@ class Form(HTMLParser):
 
 
 def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument('--output', type=Path, default=Path('.staging/asfi-connectivity.json'))
+    args = cli.parse_args()
     endpoints = [URL,
         URL.replace('https://', 'http://'),
         URL.replace('appweb2.', 'appweb.'),
         'https://www.asfi.gob.bo/',
         'https://appweb2.asfi.gob.bo/PaginasPublicas2/ReportesGenerados/InformacionEvolutivoFondosDeInversion(2026-12-04_al_1900-01-01_de_AEG).xls']
-    for endpoint in endpoints:
-        result = subprocess.run(['curl', '-4', '--connect-timeout', '8', '--max-time', '15',
-            '--silent', '--show-error', '--output', '/tmp/asfi-probe-response',
-            '--write-out', '%{http_code} %{remote_ip} %{content_type} %{size_download}', endpoint],
-            capture_output=True, text=True, timeout=20)
-        print(json.dumps({'url':endpoint,'exit_code':result.returncode,
-            'response':result.stdout,'error':result.stderr},ensure_ascii=False),flush=True)
-    request = urllib.request.Request(URL, headers={'User-Agent': 'Fondos-Bolivia-ASFI/1.0 (+https://github.com/AlejandroPhD/fondos-bolivia)'})
-    with urllib.request.urlopen(request, timeout=45) as response:
-        raw = response.read(3_000_001)
-        if len(raw) > 3_000_000:
-            raise ValueError('Formulario demasiado grande')
-        html = raw.decode(response.headers.get_content_charset() or 'utf-8')
-        print('HTTP', response.status, 'bytes', len(raw), 'sha256', hashlib.sha256(raw).hexdigest(), flush=True)
-    parser = Form()
-    parser.feed(html)
-    print(json.dumps(parser.controls, ensure_ascii=False, indent=2), flush=True)
+    checks, controls, available = [], [], False
+    with tempfile.TemporaryDirectory(prefix='asfi_probe_') as temp:
+        for number, endpoint in enumerate(endpoints):
+            body = Path(temp) / f'response-{number}.bin'
+            try:
+                result = subprocess.run(['curl', '-4', '--connect-timeout', '8', '--max-time', '15',
+                    '--max-filesize', '3000000', '--silent', '--show-error', '--output', str(body),
+                    '--write-out', '%{http_code} %{remote_ip} %{content_type} %{size_download}', endpoint],
+                    capture_output=True, text=True, timeout=20)
+                check = {'url': endpoint, 'exit_code': result.returncode,
+                         'response': result.stdout, 'error': result.stderr}
+                if number == 0 and result.returncode == 0 and result.stdout.startswith('200 '):
+                    raw = body.read_bytes()
+                    parser = Form()
+                    parser.feed(raw.decode('utf-8', errors='replace'))
+                    controls = parser.controls
+                    available = any(c.get('tag') == 'select' and
+                        sum('fondo' in opt['text'].lower() for opt in c['options']) >= 2
+                        for c in controls)
+                    check['sha256'] = hashlib.sha256(raw).hexdigest()
+            except (subprocess.TimeoutExpired, OSError) as exc:
+                check = {'url': endpoint, 'exit_code': None, 'error': str(exc)}
+            checks.append(check)
+            print(json.dumps(check, ensure_ascii=False), flush=True)
+    report = {'checked_at': dt.datetime.now(dt.timezone.utc).isoformat(),
+              'collector_implemented': False, 'data_updated': False,
+              'fund_selector_observed': available, 'checks': checks, 'controls': controls}
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print('Selector de fondos observado; falta probar la exportación.' if available else
+          'El evolutivo no está disponible desde este entorno; la base publicada no se modifica.', flush=True)
+    return 0 if available else 1
 
 
 if __name__ == '__main__':
-    main()
+    raise SystemExit(main())

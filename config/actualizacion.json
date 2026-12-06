@@ -17,8 +17,8 @@
   },
   "schedule_proposal": {
     "timezone": "America/La_Paz",
-    "local_time": "07:23",
-    "cron_utc": "23 11 * * *",
+    "local_time": "12:00",
+    "cron_utc": "0 16 * * *",
     "monthly_full_day": 1,
     "full_reconciliation_max_interval_days": 30,
     "enabled": false

@@ -16,6 +16,15 @@ La descarga automatizada desde un runner de GitHub sigue pendiente de prueba.
 La programación está desactivada; no existe un cron de recolección activo.
 El workflow actual `pages.yml` sigue publicando la edición ya verificada.
 
+**Prueba de conexión del 6 de diciembre:** el portal principal de ASFI respondió
+HTTP 200 desde GitHub, pero el evolutivo, la dirección anterior y un XLS conocido
+agotaron el tiempo de espera. El propietario también informó que el evolutivo no
+cargaba. Esto bloquea el piloto; no prueba una restricción geográfica. Se conserva
+el [diagnóstico](../reports/Diagnostico_ASFI_20261206.json) y se puede repetir desde
+Actions → **Probar conexión ASFI** → Run workflow. Ese diagnóstico no actualiza
+la base ni sustituye la prueba de exportación. El horario elegido para la futura
+actualización es **12:00 de Bolivia**; la programación sigue desactivada.
+
 La configuración propuesta está en [`config/actualizacion.json`](../config/actualizacion.json).
 Complementa [`Politica_actualizacion.json`](../schemas/Politica_actualizacion.json)
 y conserva su ventana de 400 días, sus identidades y su política de no borrado.
@@ -25,7 +34,7 @@ Las decisiones marcadas como propuestas se ajustarán con los resultados del pil
 
 | Operación prevista | Comportamiento |
 |---|---|
-| Automática diaria | 07:23 de Bolivia; propuesta `23 11 * * *` en UTC, pendiente de activación. |
+| Automática diaria | 12:00 de Bolivia; propuesta `0 16 * * *` en UTC, pendiente de activación. |
 | Conciliación completa | Primer día de cada mes o cuando hayan pasado 30 días desde la última conciliación completa exitosa; sustituye la tarea diaria. Si falla, reintentar al día siguiente. |
 | Manual | Actions → Actualizar datos ASFI → Run workflow; alcance diario, completo o selección explícita de fondos. Este workflow productivo aún debe construirse. |
 | Prueba | Ejecutar el mismo proceso y validar un candidato sin mover la publicación activa. |

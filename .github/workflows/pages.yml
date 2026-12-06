@@ -19,7 +19,7 @@ jobs:
       - name: Recuperar edición de datos verificada
         run: python3 tools/materialize_dataset.py
       - name: Construir HTML descargable con datos incluidos
-        run: python3 tools/build_dashboard.py
+        run: python3 tools/build_dashboard.py --publish-assets
       - name: Validar paquete público
         run: python3 tools/validate_publication.py
       - name: Configurar Pages

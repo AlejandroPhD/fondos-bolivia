@@ -4,6 +4,8 @@ No modifica la API ni incorpora XLS o SQLite al historial Git.
 """
 from pathlib import Path
 import base64
+import argparse
+import hashlib
 import json
 import re
 import zipfile
@@ -13,16 +15,23 @@ SITE = ROOT / 'site'
 DASH = SITE / 'dashboard'
 
 
-def build():
+def build(publish_assets=False):
     api = SITE / 'api/v1'
     manifest = json.loads((api / 'manifest.json').read_text(encoding='utf-8'))
+    inputs = [DASH / p for p in ['app.mjs', 'analytics.mjs', 'charts.mjs', 'dashboard.css', 'documents.json']]
+    inputs.append(SITE / 'sdk/fondos-client.mjs')
+    fingerprint = hashlib.sha256(manifest['dataset_version'].encode() + b''.join(p.read_bytes() for p in inputs)).hexdigest()[:12]
     paths = ['manifest.json', 'catalog.json', 'latest.json']
     paths += [f['path'] for f in manifest['files'] if f['role'] == 'series_partition'
               and f['media_type'] == 'application/json' and f['series_id'] in ['AME', 'FOL', 'CFB', 'CRB']
               and f['year'] >= 2021]
     snapshot = {'dataset_version': manifest['dataset_version'],
                 'files': {p: (api / p).read_text(encoding='utf-8') for p in paths}}
-    html = (DASH / 'index.html').read_text(encoding='utf-8')
+    template = (DASH / 'index.html').read_text(encoding='utf-8')
+    template = re.sub(r'href="./dashboard.css\?v=[a-f0-9]+"', 'href="./dashboard.css"', template)
+    template = re.sub(r'src="./assets/app-[a-f0-9]+.mjs"', 'src="./app.mjs"', template)
+    template = re.sub(r'href="./Fondos_inversion.zip\?v=[a-f0-9]+"', 'href="./Fondos_inversion.zip"', template)
+    html = template
     css = (DASH / 'dashboard.css').read_text(encoding='utf-8')
     for font in ['schibsted-grotesk.woff2', 'geist-mono.woff2']:
         data = base64.b64encode((DASH / 'fonts' / font).read_bytes()).decode('ascii')
@@ -53,14 +62,29 @@ def build():
         raise ValueError('El código contiene una etiqueta script de cierre inesperada')
     html = html.replace('<script type="module" src="./app.mjs"></script>', '<script type="module">\n' + js + '\n</script>')
     html = html.replace('href="../"', 'href="https://alejandrophd.github.io/fondos-bolivia/"')
-    html = html.replace('href="./Fondos_inversion.zip"', 'href="https://alejandrophd.github.io/fondos-bolivia/dashboard/Fondos_inversion.zip"')
+    html = html.replace('href="./Fondos_inversion.zip"', f'href="https://alejandrophd.github.io/fondos-bolivia/dashboard/Fondos_inversion.zip?v={fingerprint}"')
     target = DASH / 'Fondos_inversion.html'
     target.write_text(html, encoding='utf-8')
     with zipfile.ZipFile(DASH / 'Fondos_inversion.zip', 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
         archive.write(target, target.name)
+    if publish_assets:
+        web_app = (DASH / 'app.mjs').read_text(encoding='utf-8')
+        web_app = web_app.replace("from '../sdk/fondos-client.mjs'", f"from '../../sdk/fondos-client.mjs?v={fingerprint}'")
+        for name in ['analytics', 'charts']:
+            web_app = web_app.replace(f"from './{name}.mjs'", f"from '../{name}.mjs?v={fingerprint}'")
+        web_app = web_app.replace("fetch('./documents.json')", f"fetch('./documents.json?v={fingerprint}')")
+        assets = DASH / 'assets'
+        assets.mkdir(exist_ok=True)
+        (assets / f'app-{fingerprint}.mjs').write_text(web_app, encoding='utf-8')
+        template = template.replace('href="./dashboard.css"', f'href="./dashboard.css?v={fingerprint}"')
+        template = template.replace('src="./app.mjs"', f'src="./assets/app-{fingerprint}.mjs"')
+        template = template.replace('href="./Fondos_inversion.zip"', f'href="./Fondos_inversion.zip?v={fingerprint}"')
+        (DASH / 'index.html').write_text(template, encoding='utf-8')
     print(json.dumps({'result': 'passed', 'standalone_bytes': target.stat().st_size,
-                      'snapshot_files': len(paths), 'dataset_version': manifest['dataset_version']}))
+                      'snapshot_files': len(paths), 'dataset_version': manifest['dataset_version'], 'build_id': fingerprint}))
 
 
 if __name__ == '__main__':
-    build()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--publish-assets', action='store_true')
+    build(parser.parse_args().publish_assets)

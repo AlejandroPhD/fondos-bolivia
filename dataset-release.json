@@ -1,7 +1,7 @@
 {
-  "dataset_version": "20261205T134956Z-f9eae09c",
-  "tag": "datos-20261205T134956Z-f9eae09c",
-  "url": "https://github.com/AlejandroPhD/fondos-bolivia/releases/download/datos-20261205T134956Z-f9eae09c/fondos-bolivia-20261205T134956Z-f9eae09c-api.zip",
-  "bytes": 88027901,
-  "sha256": "d84fc1af1acd78befd56f4b669ca61db808194bdfed60ce905775c59a161a12f"
+  "dataset_version": "20261208T184934Z-633289d6",
+  "tag": "datos-20261208T184934Z-633289d6",
+  "url": "https://github.com/AlejandroPhD/fondos-bolivia/releases/download/datos-20261208T184934Z-633289d6/fondos-bolivia-20261208T184934Z-633289d6-api.zip",
+  "bytes": 86616350,
+  "sha256": "1be0699a3768bd3d5f810063bedf2c9f95c878e932fb4b73fcbc42c14e3d090f"
 }

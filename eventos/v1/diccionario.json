@@ -1,0 +1,95 @@
+{
+  "format": "avs-eventos-diccionario",
+  "schema_version": 1,
+  "manifest_url": "https://raw.githubusercontent.com/AlejandroPhD/fondos-bolivia/main/eventos/v1/manifest.json",
+  "distribution": "API estática de archivos JSON UTF-8 comprimidos con gzip; filtros y cálculos se ejecutan en el cliente. No es un servidor SQL.",
+  "events_are": "Segmentos declarativos automáticos más un bloque documental revisado; no se presume que todos sean eventos económicos únicos.",
+  "records_fields": {
+    "id": "Identificador estable del segmento automático.",
+    "category": "Clave de naturaleza del hecho; se relaciona con categories.",
+    "sign": "favorable, desfavorable, neutral, indeterminado o mixto. Etiqueta ordinal, no probabilidad ni rendimiento.",
+    "rule": "Regla de extracción o clasificación aplicada.",
+    "title": "Extracto compacto del texto, con hasta 220 unidades UTF-16 más el signo de truncamiento.",
+    "eventDate": "Fecha del acto identificada; null si no se resolvió. Puede diferir de la fecha de fuente.",
+    "sourceDate": "Fecha indicada en la referencia de origen; no acredita una hora verificada de publicación.",
+    "reporters": "Identificadores de informantes; puede incluir null si no se resolvió.",
+    "subjects": "Identificadores de sujetos del acto; el informante no equivale necesariamente al afectado.",
+    "eligible": "Elegibilidad inicial para el cálculo bajo las reglas conservadas.",
+    "flags": "Alertas de alcance o interpretación de la extracción.",
+    "refs": "Referencias [índice_de_texto, inicio, fin); posiciones en caracteres Unicode del texto canónico.",
+    "reviewed": "false en los registros automáticos; los eventos revisados se distribuyen en reviewed.",
+    "links": "Identificadores de participantes vinculados al segmento.",
+    "detailIndex": "Posición global del registro automático; metadata_map localiza su archivo de metadatos."
+  },
+  "catalog_fields": {
+    "entities": "Catálogo de participantes con entity_id, name, type y base de identificación.",
+    "categories": "Clave y nombre de las categorías automáticas. La categoría adicional acciones corresponde a Acciones y propiedad en el bloque revisado.",
+    "reasons": "Motivos de clasificación; índice usado por cada fila de metadatos.",
+    "coverage": "Cobertura por participante y alcance del corpus.",
+    "relations": "Cruces documentados entre eventos, afirmaciones y fuentes; no implican fusión automática.",
+    "state_labels": "Diccionario de estados reportados del bloque revisado.",
+    "group_map": "Para cada índice de texto canónico, índice de su archivo dentro de manifest.evidence.",
+    "metadata_map": "Para cada detailIndex, índice de su archivo dentro de manifest.metadata.",
+    "summary": "Conteos, versión del procesamiento y limitaciones."
+  },
+  "metadata_layout": [
+    "flags",
+    "values",
+    "people",
+    "instruments",
+    "dates",
+    "context_dates",
+    "source_dates",
+    "related_ids",
+    "matched_rules",
+    "context",
+    "reason_index"
+  ],
+  "metadata_value_layout": [
+    "tipo",
+    "texto_original",
+    "valor_normalizado_como_texto_decimal",
+    "unidad_o_moneda",
+    "inicio",
+    "fin"
+  ],
+  "metadata_date_layout": [
+    "fecha_ISO",
+    "rol_semántico",
+    "inicio",
+    "fin",
+    "texto_original"
+  ],
+  "context_reference": "Texto directo o [índice_de_texto, inicio, fin).",
+  "evidence_payload": {
+    "groups": "Pares [índice_global, [text_id, texto_canónico, índices_de_unidades_fuente]].",
+    "units": "Pares [índice_global, unidad_fuente]."
+  },
+  "source_unit_layout": [
+    "source_unit_id",
+    "reporter_id",
+    "reporter_name",
+    "source_section",
+    "source_date",
+    "official_url",
+    "source_locator"
+  ],
+  "reviewed_payload": "reviewed es una lista de objetos completos con event_id, evaluación, hechos, instrumentos, evidencia textual, entity_links y limitaciones.",
+  "joins": [
+    "records.reporters / subjects / links -> entities.entity_id",
+    "records.refs[i][0] -> group_map -> manifest.evidence -> groups",
+    "records.detailIndex -> metadata_map -> manifest.metadata -> metadata[detailIndex - start]",
+    "groups[*][1][2] -> units por índice global",
+    "relations.from_event / to_event -> reviewed.event_id"
+  ],
+  "initial_scoring": {
+    "favorable": 1,
+    "desfavorable": -1,
+    "neutral": 0,
+    "indeterminado": "Sin aporte por defecto",
+    "mixto": "Sin aporte por defecto",
+    "balance": "50 × (1 + media ponderada de señales puntuables); sin puntuación no hay valor. No es rentabilidad, solvencia ni probabilidad de crisis.",
+    "reviewed_duplicate_groups": "El Observatorio conserva tres grupos económicos revisados de aporte único. Consultar las relaciones y los criterios de consolidación del HTML local antes de replicar el índice."
+  },
+  "integrity": "Cada descriptor declara bytes, json_bytes y sha256 del archivo gzip. Verificar antes de usar; consultar una sola edición de manifiesto por carga."
+}

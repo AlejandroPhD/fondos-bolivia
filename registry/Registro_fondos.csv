@@ -1,105 +1,105 @@
 ﻿fund_id;source_name;fund_type;history_status;reporting_status;observations;first_observation_date;last_observation_date;source_sha256
-AEG;Alianza Segura Fondo de Inversión Abierto de Largo Plazo;open_end;available;reporting_at_reference_cutoff;516;2025-07-18;2026-12-15;84cf950349316efde92c7563eeed96d44d652d0985ae7996ed2ebabb6e57d184
-AGP;Agroperativo Fondo de Inversión Cerrado;closed_end;available;historical_series;3241;2012-11-16;2021-09-30;8426a916995a141851482dbf96f6f6dde5598449bf8b53e7297c96f42416f8a2
-AME;A Medida Fondo de Inversión Abierto de Corto Plazo;open_end;available;reporting_at_reference_cutoff;7662;2005-12-23;2026-12-15;17729c64be34b0bee486917a18ab7776ece1f95438941b93812083c5e442a903
-AUF;Activo Union Bs Fondo de Inversión Abierto - Largo Plazo;open_end;available;reporting_at_reference_cutoff;4380;2014-12-18;2026-12-15;501aff059ca467f3cdbc5cb4cf0f6147ba404567b2745516e6fe153d7c1b7335
-AVZ;Avanza Bs Fondo de Inversión Abierto de Corto Plazo;open_end;available;reporting_at_reference_cutoff;659;2025-02-25;2026-12-15;b4034ffd2dc5ea1bed58b4f2fdd9a10867dcd2c1eb50bc9e7bb303d95bd2225b
-BEN;+ BENEFICIO Fondo Mutuo Mediano Plazo;open_end;available;reporting_at_reference_cutoff;3119;2018-06-01;2026-12-15;6ba61a1311fb1bbcc407a2f096c7cb7745697f115c04cf176bd91a096cc96547
-BSK;Capital Fondo de Inversión Abierto de Mediano Plazo;open_end;available;reporting_at_reference_cutoff;11121;1996-07-04;2026-12-15;55140ee4a5905f03966dc25dc897d16099f9d697b566d344e36ae37030c206b4
-BSP;Premier Fondo de Inversión Abierto de Corto Plazo;open_end;available;reporting_at_reference_cutoff;11620;1995-02-21;2026-12-15;90e1517295984f5efd0544028bd4a6efae890c6c4a301dc42ed69d9382712953
-CBO;Credifondo Crecimiento Bs. Fondo de Inversión Abierto a Largo Plazo;open_end;available;reporting_at_reference_cutoff;3260;2018-01-11;2026-12-15;f110b9bb7b6dfc52777f004b7784e80ed462b606fdf82e8e0ad0f4dbd84d4176
-CCP;Credifondo Corto Plazo, Fondo de Inversión Abierto;open_end;available;reporting_at_reference_cutoff;8797;2002-11-13;2026-12-15;f35e63758ad769ea5bd131bb4e043abf030acd9448d918939f120ee47b1c110b
-CFB;Credifondo Liquidez Bs Fondo de Inversión Abierto a Mediano Plazo;open_end;available;reporting_at_reference_cutoff;7334;2006-11-15;2026-12-15;3a924d063540ab5a9fc5c7456145f1a59dd1ab1575ada534822c53d6623c6d21
-CFO;Credifondo Renta Fija, Fondo de Inversión Abierto a Mediano Plazo;open_end;available;reporting_at_reference_cutoff;10443;1998-05-12;2026-12-15;b10e7de4631359835be89c6c50f4d52ab7e595f9c0c517736ae05568db2d685d
-CFU;Credifondo UFV Fondo de Inversión Abierto a Mediano Plazo;open_end;available;historical_series;184;2008-10-22;2009-04-23;6682975c1ed8c7d82d5a97b2e16fec1aa07cffe3c62000d42da442c83ddb0a75
-CGF;Credifondo Garantiza - Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;7299;2016-12-16;2026-12-15;00812eb43ef23ad8195616c85102e28f8d3f41b1968125287c95a808f48a1d1d
-CMR;Credifondo + Rendimiento Fondo de Inversión Abierto a Mediano Plazo;open_end;available;reporting_at_reference_cutoff;4748;2013-12-13;2026-12-15;8cb31eeeb9ad1eda305083d62ca50c0ce255f33b42bb744b1d11b3f3a949ffb2
-CPF;Credifondo Promotor Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2174;2020-12-30;2026-12-15;ba31bdb4540ee708f82fae6ef640b1f74fab153e81f074974749aeafa59849f6
-CRB;Crecer Bolivianos - Fondo Mutuo Mediano Plazo;open_end;available;reporting_at_reference_cutoff;7656;2005-12-27;2026-12-15;6ddc655cd82986b8aa4e5f5434bfa2c5dea83eea994a51721bba86ca2f1bb02f
-CRF;Crecimiento Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4085;2015-10-06;2026-12-15;d5ad0ff516c6dfb14147c67add86ea733cdc481109bc322a034a4018c80fe56b
-CRR;Credifondo Renta Inmediata Fondo de Inversión Abierto a Corto Plazo;open_end;available;reporting_at_reference_cutoff;1782;2022-01-25;2026-12-15;bc26fceaa0b8fe2d2f603023049d19aa7595dc1bcd69089b88fd90f6c634a0d2
-DFA;FORTALEZA DISPONIBLE Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;3608;2017-01-25;2026-12-15;ce91baf33cff191c45263d9573624c8a16226665203c52c10ca1c189d969ac68
-DIV;Diverso Import-Export Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2672;2019-08-19;2026-12-15;909022cf9bc2fad3d10e0d148fd1a4d7fb53c3f88e0785895fba30a3a9b13a9e
-DMC;Dinámico Fondo Mutuo Corto Plazo;open_end;available;reporting_at_reference_cutoff;2133;2021-02-08;2026-12-15;64c4b9ff17d9309d494b8731804d75eddc5b7f5bab137ad63f4bf9cef32ae861
-DUN;Fondo de Inversión Dinero Unión - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;7955;2005-03-02;2026-12-15;7d05d608af115f53f59b050a061d8bce7ca68d6c20bf2508a1f387fd6332d0cf
-EAF;En Acción Fondo de Inversión Abierto Mediano Plazo;open_end;available;reporting_at_reference_cutoff;5549;2011-10-03;2026-12-15;4c6c30bc2e265f577e357ca6460eda0245b7f4607385603f8df65172425fb0a8
-EFC;MSC Estratégico Fondo de Inversión Cerrado;closed_end;available;historical_series;2548;2012-08-20;2019-08-11;f752379586364857a7cd7a7d98609733eda2279e2aec9d98d930f5481294c5e2
-EFE;Efectivo Fondo de Inversión Corto Plazo;open_end;available;reporting_at_reference_cutoff;10805;1997-05-13;2026-12-15;e47ef142068f42c87d6c80397bad2d8561809b99d110aa732ed8a56c20ed6c5b
-ELI;Élite Fondo de Inversión Abierto - Corto Plazo;open_end;available;reporting_at_reference_cutoff;2495;2020-02-12;2026-12-15;e9c5b46f104d7d9c2c98ccb3a9067091fee9d91503d93665e566c8b19895f2a3
-EMP;Equilibrio Fondo Mutuo Mediano Plazo;open_end;available;reporting_at_reference_cutoff;1601;2022-07-25;2026-12-15;3c2ad9e24f399b8bc9daeaf8218041cc999365f5d227ab32f0b0412649c76939
-EXP;MSC Expansión Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2977;2018-10-18;2026-12-15;c90b191767eb5bcea06c29985fe6d8f37cef73abc5ac6f4c50ddf9d37c9ffb05
-FAE;Acelerador de Empresas Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4760;2013-11-29;2026-12-15;1e67cfdd8f0dbfce76b77b5abd2aee88c2c7992dcbc61c2a5970d279899becb7
-FCI;Internacional Fondo de Inversión Cerrado;closed_end;available;historical_series;2521;2012-04-10;2019-03-05;56a954ea7685b09185e3b18f8c4ec0d066a576b76a591c608042e947a83ea88a
-FDO;Credifondo Crecimiento USD. Fondo de Inversión Abierto a Largo Plazo;open_end;available;reporting_at_reference_cutoff;3263;2018-01-05;2026-12-15;dc5cd61ce4cb478a229bf56066a166762b3989cebeaf2d5ff5fbb3e31e36f2ad
-FFA;Futuro Asegurado Fondo de Inversión Abierto de Largo Plazo;open_end;available;reporting_at_reference_cutoff;3731;2016-09-23;2026-12-15;1568e573eb601b541f9025e933c7bcf395a7781801aa37ab31fc248d9f35c4f7
-FFC;FIBRA Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;3850;2016-05-25;2026-12-15;4ca6c72bdae95c14faf005b9af7a3e8c251db635eba2da841eb9f0500ddc68a8
-FFI;Fondo de Inversión Cerrado Fortaleza Factoring Internacional;closed_end;available;historical_series;3010;2008-11-28;2017-02-23;9218215b6ab5918557ff5506963f1b7235fb14fe55c2719773e2128188afe955
-FFU;Fondo Fortaleza UFV Rendimiento Total Fondo de Inversión Abierto - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;6894;2008-01-24;2026-12-15;a918b61c271855476b3167d8286ef16b60562fbd05ef4e75358d995e74ea3f8b
-FFY;PYME II Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4585;2014-05-21;2026-12-15;91654c352fb53b284b3324d80fe5db6b4f5216bea03a9f5694437ff19458c220
-FII;Fortaleza Inversión Internacional Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;6715;2008-07-21;2026-12-15;4ef0856607c791cb9780e58f47c4354bf1ce015360f7ec43de6bb15e72f4c533
-FMU;Fortaleza Multiplica Fondo de Inversión Abierto Mediano Plazo;open_end;available;reporting_at_reference_cutoff;653;2025-02-25;2026-12-15;98238db36bead7a6780551df92c7146b2cb97794744c34ed0144d1a3a24b0ded
-FOI;Fortaleza Interés + Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;7667;2005-12-12;2026-12-15;0d4799673acb55a28103281bed5bcde724f7a5ac295246670f51de25c578223d
-FOL;Fortaleza Liquidez Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;11474;1995-07-11;2026-12-15;b1eac5a82cdd233a7c9b6d537bd9719213a82ef23827664eb67d5ce39370def6
-FOP;Fortaleza Porvenir Fondo de Inversión Abierto Mediano Plazo;open_end;available;reporting_at_reference_cutoff;10603;1997-11-26;2026-12-15;459c9e08129c30456b9416ab9740ebd4bd543f0f33b72e82b962ced96a43143d
-FPB;FORTALEZA POTENCIA BOLIVIANOS FONDO DE INVERSIÓN ABIERTO MEDIANO PLAZO;open_end;available;reporting_at_reference_cutoff;4368;2014-12-23;2026-12-15;a10e5d7446cf728c22475140768946e19db51f72f21a820025cfb9a8a4f200c8
-FPP;PYME Progreso Fondo de Inversión Cerrado;closed_end;available;historical_series;8140;2012-09-12;2023-11-08;3520257eebee8918827b0f94e44ee4af099addb4d4fbd8e1bad4bdd7d5073c87
-FPY;Fortaleza PYME Fondo de Inversión Cerrado;closed_end;available;historical_series;2547;2006-10-25;2013-10-14;a1cbc9485c7cc819545de54f569d01951679c55bcb469330a13e884e926abcea
-FRM;Fortaleza Renta Mixta Internacional Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;5516;2011-11-01;2026-12-15;2e1ba530e534a1e6a336f4d62384d53c87929661e2fc1dedd2b5931dcce4cfeb
-GAC;Gestión Activa Fondos de Inversión Cerrado;closed_end;available;historical_series;3602;2007-10-26;2017-09-04;26ad08d19903586a9c5c8ba92e6aa2cfff74968c192c75239358e2f54c2adf78
-GCT;GanaCobertura - Fondo de Inversión Cerrado (GanaCobertura - FIC);closed_end;available;reporting_at_reference_cutoff;2530;2023-06-22;2026-12-15;5be47c2b8ed98d01ae205bddff673d86020e30f88da68ae460979c5fb4f5de88
-GFC;GLOBAL Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;3882;2016-04-22;2026-12-15;857d7f5ee6e7d34c4fbf002b2459ca7dfa03efd90ed8fcb8220f7c5926417200
-GIC;GanaInversiones Fondo de Inversión Abierto a Corto Plazo;open_end;available;reporting_at_reference_cutoff;1846;2021-11-18;2026-12-15;0fd311318a7eef53dacd6ea079e82419d70b95cb29dc2c2d2ef885208d03381e
-GNP;GanAnticipo Fondo de Inversión Cerrado (GanAnticipo FIC);closed_end;available;reporting_at_reference_cutoff;818;2024-09-12;2026-12-15;cfa4257769404d0c47a5757351f36825b70fab668647dbd25ba9c2fcfd1435ed
-GRF;GanaRendimiento Fondo de Inversión Abierto a Corto Plazo;open_end;available;reporting_at_reference_cutoff;1791;2022-01-12;2026-12-15;d27fea66165348b8559729ffcf298d31728a972944ff1e2da6154a2cf1cc4a66
-GRO;AGROFIN Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;677;2025-01-31;2026-12-15;6472baf7c21c467d6983651220e309a2f83d43cd43a4e48bc20736b7577fef6b
-GUF;Global Union $us Fondo de inversión abierto - largo plazo;open_end;available;reporting_at_reference_cutoff;4372;2014-12-18;2026-12-15;64b66472b12ede86586ec6f4672389f816c17b5ca3f9d24705a27f3d60aa5489
-HOR;Horizonte Fondo de Inversión Abierto - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;8591;2003-05-31;2026-12-15;1d037d1f6b6d52418469cfcd9d9186172b1fcfe234e725810bc081d7b6b5f877
-IFI;Impulsor Fondo de Inversión Cerrado;closed_end;available;historical_series;2918;2011-10-04;2019-09-29;42e36ea981122c8eac2b8c96060993b832c2f07e05f19c9a86b89146aaa4121e
-IIF;Inversor Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2483;2020-02-19;2026-12-15;62106d8e6e8810ecd725d7e9387c5d903812252fb435c8df1d3b77a09a89fe6e
-INC;Inclusión Empresarial Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;7177;2017-02-08;2026-12-15;db955a8c5f11e7c470b2e9bdecc40fbb8c72013c5c2161ac6ce110972a775d94
-ITF;INTERFIN Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2813;2019-03-25;2026-12-15;0ecb6449ebb24e026e2d75391c4cdf39129482615f150b1394f02f4cf808bcdd
-IVC;INVERSEC + Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;320;2026-01-28;2026-12-15;7d3b29c6614a494a14486fdb46369c7b67eac655268a1cb266b3ee5d0238b7c5
-KFC;K12 Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4716;2014-01-07;2026-12-15;3760bfb0e9d121ea1854c98348569c5f3b2e02aeecd9f207f9767a32edc74072
-KFI;CAP Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;3693;2016-10-26;2026-12-15;0da8f883921b8bbf28780cb15a42963c3c844c0c7acb632e1efaac0cba1df266
-MFC;Fondo de Microfinancieras Fondo de Inversión Cerrado (MICROFIC);closed_end;available;historical_series;2882;2011-02-07;2018-12-28;1d046bef1d6eef4d258756c416a08366e2b74f4e16a1852d54a8e4f1dd0d6d6d
-MFI;Microfinancieras Fondo de Inversión Cerrado II (MICROFIC II);closed_end;available;reporting_at_reference_cutoff;1557;2022-08-31;2026-12-15;1f35b1280766371e536c1cced6bc7b8cb8a53f0030f4150aecef9045854f84dd
-MFM;Mercantil Fondo Mutuo - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;11082;1996-08-02;2026-12-15;9b20ac43d206aead20d460829a7205bbf09fe2964df93a0cc71938e97620b313
-MIC;Microfinanzas - Fondo de Inversión Cerrado;closed_end;available;historical_series;9692;2009-10-22;2016-06-09;8b305904ff7a7f408ee302de666412281b8134363214349bb4035cdda5eb2a59
-MPM;MiPyME Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2160;2021-01-05;2026-12-15;03254f48d2d43c3a28bee43c89916f63964bf07e8e2dff704e8ff1da68b602e5
-MSE;MSC SERCOM + Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;178;2026-06-20;2026-12-15;7831415310318e9c37f4c19cc758699242f4c9ff79c7eca173887ff57d89c384
-MSP;MSC Productivo Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4324;2015-02-02;2026-12-15;da65a2461d080ba0d4736b749e495e28c3f2bb823192b34d4325c17f5a0ba6c6
-OAC;Operativo Avanza Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;138;2026-07-30;2026-12-15;e36abe602a13b15bf7bb9f24d34b1861db9278b19c2c43b134b5298e72a87e8b
-OFI;Oportuno Fondo de Inversión Corto Plazo;open_end;available;reporting_at_reference_cutoff;8192;2004-06-30;2026-12-15;4f60ffa00d08022635bb1560221f541056b1d71f1bbf43738a8ef39bf638cb14
-OPU;Opción Fondo de Inversión Mediano Plazo;open_end;available;reporting_at_reference_cutoff;6858;2008-02-25;2026-12-15;0c3f8da6f5156daa733602ba82be764651829b3142b2d8a217b1d11edd81f0a9
-PBC;Portafolio Fondo de Inversión Mediano Plazo;open_end;available;reporting_at_reference_cutoff;10742;1997-07-08;2026-12-15;c8cb1f4a3b6c9a435fff2569495cbf3a7241ced104b0d719a3a9119b78ba80e8
-PFA;Fortaleza Planifica Fondo de Inversión Abierto Mediano Plazo;open_end;available;reporting_at_reference_cutoff;3614;2017-01-12;2026-12-15;879dae8c5258c391cb47175fc57c4c39d46e43a8d3cc920816877bca6c895ac6
-PFI;PROYECCIÓN Fondo de Inversión Abierto de Largo Plazo;open_end;available;reporting_at_reference_cutoff;2755;2019-05-21;2026-12-15;51e3ef9bd8ac0df3887847e4f77f3ac6a67e1ec4929d631be881ca5f709b2e3a
-PFM;Previsor Fondo Mutuo Largo Plazo;open_end;available;reporting_at_reference_cutoff;3231;2018-01-30;2026-12-15;265869c253b10714453e780511d68b3e8609a64b009a15cf1a8ee8a1b08c5f28
-PLT;Platinum Fondo Mutuo Mediano Plazo;open_end;available;reporting_at_reference_cutoff;401;2025-11-08;2026-12-15;b175d14ea44c283e3bf96a94dbb63580a1bc684a229ec9b48c5d5050f7cdc943
-POS;Prossimo - Fondo de Inversión Abierto - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;8590;2003-05-30;2026-12-15;2a09bf2c0db16ef721079a2526b03f015026b9f6caa2d1fdd6f83f2d647f3734
-PQU;Proquinua Unión Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4979;2011-11-14;2026-12-15;7a470e7648440ac238971d030e15c126536d228e3ecc288f6f69d6e26b11682e
-PRD;Fortaleza Produce Ganancia Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;11129;1996-06-14;2026-12-15;2327ba8f24e2c4a2f50373b851f70eaf58a1afcfa02219e05be29c09fa390aaa
-PUC;PROPYME Unión Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;5355;2010-03-10;2026-12-15;f870c99da1a245e6cf4cc9d7f400ba74560ed849e30795d182f11921b99e9783
-RAC;Renta Activa Fondo de Inversión Abierto Corto Plazo;open_end;available;historical_series;6162;2009-02-27;2026-01-21;496cebdd56f798cb30a8051784150d184a6272d58999e94cb68da7489ca8c4bc
-RAE;Renta Activa Emergente Fondo de Inversión Cerrado de Capital Privado;closed_end;available;reporting_at_reference_cutoff;5070;2013-01-15;2026-12-15;73790dcccc8bc219010102fa9c49ace76c16d621a78c72e015ca68cf526f0adb
-RAF;Renta Activa Internacional Fondo de Inversión Cerrado;closed_end;available;historical_series;481;2010-06-10;2011-10-03;0cfb70b9e6b7f37ad3e589cd5d24078d27865a2e7d8d1b935ec0af8eb078ef81
-RAG;Renta Activa Agroindustrial Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2339;2020-07-09;2026-12-15;abcef712251ec6956ba6e97d09529847d30f2a28a66ad849a9d059abfcd70070
-RAL;Renta Activa Largo Plazo Fondo de Inversión Abierto;open_end;available;historical_series;856;2010-01-11;2012-05-15;62a3e70d4c8609c2838998085f8061aa54d09f56380e9353e73f44e867c352e5
-RAP;Renta Activa PYME Fondo de Inversión Cerrado de Capital Privado;closed_end;available;historical_series;3566;2011-12-05;2021-09-08;ea1fae085ce9fcdf51d1dcc52d002916fcd421130c2f256970fd841eaadad200
-RBF;Renta Activa Bolivianos - Fondo de Inversión Abierto de Corto Plazo;open_end;available;historical_series;5492;2010-12-29;2026-01-21;a2f8983c8e4fb81150be45896cf89ca16fc80cab401a016f05a9f38773dee078
-REP;Renta Activa Puente Fondo de Inversión Cerrado de Capital Privado;closed_end;available;reporting_at_reference_cutoff;4216;2015-05-20;2026-12-15;a6e5d98c8b13e70c2e5e164c7c56ebf3f402b0842a01432f8ced1e9c63f1b491
-SEM;Sembrar Alimentario Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;5176;2012-10-02;2026-12-15;365b6379060eb21053578cefccb6be138f13f9d697db3fc50e4a915dd44d665f
-SFI;Sembrar Exportador Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;3172;2018-03-29;2026-12-15;07a325b890a9fcf344250829bb50382e05c781b2d864560da464232fe6db2bae
-SFM;Superior Fondo Mutuo Largo Plazo;open_end;available;reporting_at_reference_cutoff;6908;2008-01-04;2026-12-15;3254f28e5409292236d59ddf638f22b1ba09a69c1cbefd796c5da0f6cda8479d
-SMC;Sembrar Micro Capital Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;5565;2011-09-08;2026-12-15;53c6224eb1d2aff4e78c44e997c73bd9fcbfedf2e0471192dfe7be8f6077a343
-SPF;Sembrar Productivo Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4068;2015-10-14;2026-12-15;e84bedd6f51cd13f6149551f96d0c62fa553082bc2e14fb14af6fa764b002285
-TFC;TERRA-PRODUCTIVO Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;238;2026-04-21;2026-12-15;392c7466df9cab0cdf51cf3f0e0dd7c7482fca082cbb98cfc3fd784fdbc8cce9
-TUI;Trabajo Unión Bs. Fondo de Inversión Abierto - Corto Plazo;open_end;available;reporting_at_reference_cutoff;1569;2022-08-17;2026-12-15;9a487f3dabc4867c47a809f4f115e0fb8064cc4ceed289065f0160a51728faad
-UFM;Ultra Fondo de Inversión Abierto de Mediano Plazo;open_end;available;reporting_at_reference_cutoff;6723;2008-07-07;2026-12-15;19835137a23babe0b9d3a1ae561ee3a86003972960a63a4fd9c2d6036d2387ba
-UNI;Fondo de Inversión Mutuo Unión - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;10816;1997-04-22;2026-12-15;9842790f0f36cd436c148203fed327208705c73b44e14750f513076f34d9e6ba
-UPA;UFV Protección Fondo de Inversión Abierto de Mediano Plazo;open_end;available;reporting_at_reference_cutoff;308;2026-02-10;2026-12-15;7dfa52b51c10548ada9996b21faa16617ec97ab597515fdd4e659ace81d4ae9b
-VUA;Valor UFV Fondo de Inversión Abierto Mediano Plazo;open_end;available;reporting_at_reference_cutoff;392;2025-11-18;2026-12-15;86402381e97e002edbcdbef072af649c1dacdf1c98c22533a371777cecdb1c6f
-XTU;XTRAVALOR Unión FIA Mediano Plazo;open_end;available;reporting_at_reference_cutoff;6802;2008-04-18;2026-12-15;a1c5dc03cd04f43ee600700dbe9e2b320c37a08165725be3a3f7e65ac3f260d5
+AEG;Alianza Segura Fondo de Inversión Abierto de Largo Plazo;open_end;available;reporting_at_reference_cutoff;521;2025-07-18;2026-12-20;b6b8590bd07d7f286b2fc7fa874a5d3f90918a5c9a1e5a6f102b867c292e5e44
+AGP;Agroperativo Fondo de Inversión Cerrado;closed_end;available;historical_series;3241;2012-11-16;2021-09-30;48d4364a9b03049fa8199b453e7a5d3b839e851b84792cff339bdebf2998eb87
+AME;A Medida Fondo de Inversión Abierto de Corto Plazo;open_end;available;reporting_at_reference_cutoff;7667;2005-12-23;2026-12-20;bf8a5c3d935d9128ec07aea897b055a45681fc1f6b0c41669a7e026c46576c99
+AUF;Activo Union Bs Fondo de Inversión Abierto - Largo Plazo;open_end;available;reporting_at_reference_cutoff;4385;2014-12-18;2026-12-20;590690541e028398672b132656a8d8a60a943fabd62bea05a868daaba6053b93
+AVZ;Avanza Bs Fondo de Inversión Abierto de Corto Plazo;open_end;available;reporting_at_reference_cutoff;664;2025-02-25;2026-12-20;1e2c800f1b0d5abd85d5093f6ed1b763230a8e40abd19911f58142f2a54e6bce
+BEN;+ BENEFICIO Fondo Mutuo Mediano Plazo;open_end;available;reporting_at_reference_cutoff;3124;2018-06-01;2026-12-20;d021d0cab077aa15b75cc5b5d5b2bb4eee04b5a4ae9bfd4a43c977c846d3f16b
+BSK;Capital Fondo de Inversión Abierto de Mediano Plazo;open_end;available;reporting_at_reference_cutoff;11126;1996-07-04;2026-12-20;d2a50fd0e5218c58f794d1bb067c79bea74abea09bd4288061b07fcc08e4753b
+BSP;Premier Fondo de Inversión Abierto de Corto Plazo;open_end;available;reporting_at_reference_cutoff;11625;1995-02-21;2026-12-20;9123678113b77f71c9710b7443830aab5d0a332c11622af29d166e97bc006e8e
+CBO;Credifondo Crecimiento Bs. Fondo de Inversión Abierto a Largo Plazo;open_end;available;reporting_at_reference_cutoff;3265;2018-01-11;2026-12-20;e70216b6327ed50e22615c1174ecd931e51a4692bb7d59bae978faa8d11382cb
+CCP;Credifondo Corto Plazo, Fondo de Inversión Abierto;open_end;available;reporting_at_reference_cutoff;8802;2002-11-13;2026-12-20;ceee75934dba75a109b0392b2455d2e4d9e21be4b8a324f6b7defde3f31bf8f2
+CFB;Credifondo Liquidez Bs Fondo de Inversión Abierto a Mediano Plazo;open_end;available;reporting_at_reference_cutoff;7339;2006-11-15;2026-12-20;637419b4f37d3b773c86bfab1b1e45a057896b89be7189da13f01553f26d1fb1
+CFO;Credifondo Renta Fija, Fondo de Inversión Abierto a Mediano Plazo;open_end;available;reporting_at_reference_cutoff;10448;1998-05-12;2026-12-20;18c089a316100cb8b2ed46dcf0a850ee28e1599545027eec56ba6d3001f7239a
+CFU;Credifondo UFV Fondo de Inversión Abierto a Mediano Plazo;open_end;available;historical_series;184;2008-10-22;2009-04-23;b88fd3d4197caeb3b5bb7cf74835f9e38ca471b432467ef66cc84fb875515f04
+CGF;Credifondo Garantiza - Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;7309;2016-12-16;2026-12-20;d869718bbd4ce6ad4b76f9d80e5ecd92c78ba9eca1572c49db956713f4af2bef
+CMR;Credifondo + Rendimiento Fondo de Inversión Abierto a Mediano Plazo;open_end;available;reporting_at_reference_cutoff;4753;2013-12-13;2026-12-20;6d95789626d49b58f7d699646fac1e4dc59ebe4ae95790a2ba402326ed417fc3
+CPF;Credifondo Promotor Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2179;2020-12-30;2026-12-20;53abaa2a903c5c5beaa8ae697d25e4ef58a919b8faf29f3a8e4a880c0ec6afc5
+CRB;Crecer Bolivianos - Fondo Mutuo Mediano Plazo;open_end;available;reporting_at_reference_cutoff;7661;2005-12-27;2026-12-20;40e33fafc1f2b75e2b5d774879355b80bde6b29018d5ac7bcf4e2461f813ec69
+CRF;Crecimiento Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4090;2015-10-06;2026-12-20;acfb10111f69950c0258c7baefdd7d9451986292c6129334acd146a669e6dd35
+CRR;Credifondo Renta Inmediata Fondo de Inversión Abierto a Corto Plazo;open_end;available;reporting_at_reference_cutoff;1787;2022-01-25;2026-12-20;4b276996787ca1a31f5b5150991cb473c34deba8c8ff4cc4d9beffc7e927ebd2
+DFA;FORTALEZA DISPONIBLE Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;3613;2017-01-25;2026-12-20;34a95ec0830e3e656b2b285bd3a5fe983a3f618bc9f36b7ed7d07420034d54f8
+DIV;Diverso Import-Export Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2677;2019-08-19;2026-12-20;c8502a851d09d31887feafbeae4be33375bc0a9335c268de55a7d4e5f17d4258
+DMC;Dinámico Fondo Mutuo Corto Plazo;open_end;available;reporting_at_reference_cutoff;2138;2021-02-08;2026-12-20;62e56a85b15c0320118beb498129bf38a257dcbc5f090cbe7c450ca23119e0f9
+DUN;Fondo de Inversión Dinero Unión - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;7960;2005-03-02;2026-12-20;e6a7714c391e33129e805c9cb085de5d316b59075d7f154573aca134f35e9658
+EAF;En Acción Fondo de Inversión Abierto Mediano Plazo;open_end;available;reporting_at_reference_cutoff;5554;2011-10-03;2026-12-20;d3572e0b31e67c72015bc6e91a8c010d1e933447c22f710a6900b6ed6ef85e28
+EFC;MSC Estratégico Fondo de Inversión Cerrado;closed_end;available;historical_series;2548;2012-08-20;2019-08-11;2a7709eb6c7faf6d683ff10d0cbc130b05ea3b1352cdf6e39836883017396bff
+EFE;Efectivo Fondo de Inversión Corto Plazo;open_end;available;reporting_at_reference_cutoff;10810;1997-05-13;2026-12-20;69f03a2ea6e6579271bfea5c8fb899fee7c1844c262306e8082dee2b290da69c
+ELI;Élite Fondo de Inversión Abierto - Corto Plazo;open_end;available;reporting_at_reference_cutoff;2500;2020-02-12;2026-12-20;e9c5cdaf6883786146a127708332b6b291c88f09b0b511d0213a170de5fc7cce
+EMP;Equilibrio Fondo Mutuo Mediano Plazo;open_end;available;reporting_at_reference_cutoff;1606;2022-07-25;2026-12-20;0cf4796cf728abe39407b78b9405b44102654291619ec49cae830cd47fde8c7d
+EXP;MSC Expansión Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2982;2018-10-18;2026-12-20;af5edb9c5bca0d2f3d887cd75aba7f8a234f3e0a6e6f4e48eacdb3c8a5e94223
+FAE;Acelerador de Empresas Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4765;2013-11-29;2026-12-20;ac30aaf6ea9270c0063ad0b6d24150bfe05708afa6a06f7f6bd280611a82a7bd
+FCI;Internacional Fondo de Inversión Cerrado;closed_end;available;historical_series;2521;2012-04-10;2019-03-05;19750bc75fa729641f9beacd9d6706b3587f423929dffc38d39f921f8d3eb596
+FDO;Credifondo Crecimiento USD. Fondo de Inversión Abierto a Largo Plazo;open_end;available;reporting_at_reference_cutoff;3268;2018-01-05;2026-12-20;3b6a244b959c8eec83f859d75afc98d4deeec2936f3b098729b410ddaa10dc3b
+FFA;Futuro Asegurado Fondo de Inversión Abierto de Largo Plazo;open_end;available;reporting_at_reference_cutoff;3736;2016-09-23;2026-12-20;980b1b20a3fee6364bee5d5f8147e4e82ed92b083718f77a08a9e68ea0756899
+FFC;FIBRA Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;3855;2016-05-25;2026-12-20;24335cffee5d70ca3b275afb2e2ab30e9bf1fcfdc1f9ab0bceb1dfb077308c55
+FFI;Fondo de Inversión Cerrado Fortaleza Factoring Internacional;closed_end;available;historical_series;3010;2008-11-28;2017-02-23;090053cd9d98eebb5431c724e347cdceded30bcfd26f82e272d4af4057bb1e17
+FFU;Fondo Fortaleza UFV Rendimiento Total Fondo de Inversión Abierto - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;6899;2008-01-24;2026-12-20;97cf01029835cf6794c93d72bbd6ea125ebdda029bd32b6db4bf8cae2242bd0b
+FFY;PYME II Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4590;2014-05-21;2026-12-20;c35d9f871ed3a73a49c9813798c906dc75c47213d54878a5c43ae1db82ab5e4f
+FII;Fortaleza Inversión Internacional Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;6720;2008-07-21;2026-12-20;675e8027865fe36163dd794a931e995c8232e80433ad50bf9809d3e56d22f364
+FMU;Fortaleza Multiplica Fondo de Inversión Abierto Mediano Plazo;open_end;available;reporting_at_reference_cutoff;658;2025-02-25;2026-12-20;64fbf67f241e90531fcecd9c9f8acba19bc94075a11787a7684c773acfd324a7
+FOI;Fortaleza Interés + Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;7672;2005-12-12;2026-12-20;54e8a7e577ae6aebb7069d3ed0c6f0cff7103d95f0f12205a8d197522500cd1f
+FOL;Fortaleza Liquidez Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;11479;1995-07-11;2026-12-20;13996f49a301b8d9aa8f10a6944c0af1c7ee8354e075f0a29b8a1f30d41fc8a6
+FOP;Fortaleza Porvenir Fondo de Inversión Abierto Mediano Plazo;open_end;available;reporting_at_reference_cutoff;10608;1997-11-26;2026-12-20;a2c3ed7702387832710604803448d584206ef80eb1bc4c8349d0a5fbe8445bd7
+FPB;FORTALEZA POTENCIA BOLIVIANOS FONDO DE INVERSIÓN ABIERTO MEDIANO PLAZO;open_end;available;reporting_at_reference_cutoff;4373;2014-12-23;2026-12-20;4805d26b149f754a158c99e9afae2cfc93ec3daba172835f426e62155f95aa65
+FPP;PYME Progreso Fondo de Inversión Cerrado;closed_end;available;historical_series;8140;2012-09-12;2023-11-08;46a0bd758b375f865a3ddd0ff6bdfcba96ec36cd592e62dcf6182d54c47ec453
+FPY;Fortaleza PYME Fondo de Inversión Cerrado;closed_end;available;historical_series;2547;2006-10-25;2013-10-14;cd55b6de61e43a97c0f1ac3e6100f3712ab696f25451d353bd06144d69fb40cd
+FRM;Fortaleza Renta Mixta Internacional Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;5521;2011-11-01;2026-12-20;58e1718cd97a46e25494c7cc53442d998e17a6d39c89e6fc73b90e2f4425bcc9
+GAC;Gestión Activa Fondos de Inversión Cerrado;closed_end;available;historical_series;3602;2007-10-26;2017-09-04;85e9f7122426da689ddc2e57157686673824ea60f356ef7c26b485acc04ddf51
+GCT;GanaCobertura - Fondo de Inversión Cerrado (GanaCobertura - FIC);closed_end;available;reporting_at_reference_cutoff;2540;2023-06-22;2026-12-20;0c4a321bd4280738d06afe0f00dded2e383b9d3c753794f346ff08303d2b085d
+GFC;GLOBAL Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;3887;2016-04-22;2026-12-20;fb6f860f973d73c747911501aca8c8b43b9a77b9bf49cd93972bf371b6fddb3f
+GIC;GanaInversiones Fondo de Inversión Abierto a Corto Plazo;open_end;available;reporting_at_reference_cutoff;1851;2021-11-18;2026-12-20;e493cf5d057aa5afd77d77ab4407dfb76174c04fe93b0d79c8080f62b5dec48f
+GNP;GanAnticipo Fondo de Inversión Cerrado (GanAnticipo FIC);closed_end;available;reporting_at_reference_cutoff;823;2024-09-12;2026-12-20;723da16a60501d530513a5d6a2039cefe521de4f7ce60cd883f6624881fd527a
+GRF;GanaRendimiento Fondo de Inversión Abierto a Corto Plazo;open_end;available;reporting_at_reference_cutoff;1796;2022-01-12;2026-12-20;330b53d70eabdd6fc98fa4c5805b7d702631caa71bdca1151f32a960d69171ea
+GRO;AGROFIN Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;682;2025-01-31;2026-12-20;7259f42e33a61a1501afaef6d1ed10431e6e0c8b6c8ca1633a92606c4a848030
+GUF;Global Union $us Fondo de inversión abierto - largo plazo;open_end;available;reporting_at_reference_cutoff;4377;2014-12-18;2026-12-20;bc7a38536fa1f7dab91ca37b8ce6ca56582cbaded8689f64f2ebc66f1d1eaf17
+HOR;Horizonte Fondo de Inversión Abierto - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;8596;2003-05-31;2026-12-20;e3fadc1107bedce0760815328bad2ff6cf62a8bf635ea27c176509d1fa804a66
+IFI;Impulsor Fondo de Inversión Cerrado;closed_end;available;historical_series;2918;2011-10-04;2019-09-29;d69c85b27ba663e24579ac54823df2dfcbd8aeeee71b52f9805cf7f79fabda8a
+IIF;Inversor Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2488;2020-02-19;2026-12-20;f4eb61cc5d6ef0cf842daf8f4f9729086ccad8b7e5ea74cf40448b3b269529ff
+INC;Inclusión Empresarial Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;7187;2017-02-08;2026-12-20;5e646357ecf5dfe460ec9f18b7eaa7479176c520c1dd0e356d4f773b6b1bdccc
+ITF;INTERFIN Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2818;2019-03-25;2026-12-20;5db01785862bda9598229e450eb0daf96fdb19431e7d4476383bb894da1ca559
+IVC;INVERSEC + Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;325;2026-01-28;2026-12-20;7096a5f4b889b92206983aa24b4cb006aa46a86a04cdf803b6bde063fe4ed887
+KFC;K12 Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4721;2014-01-07;2026-12-20;eade3bf5c17f3a6987d17a532d045211a769a0976d05d461ba82ccbface42a3f
+KFI;CAP Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;3698;2016-10-26;2026-12-20;e5a8dda10b32f42f7c2c21dfe9b1c8255df955842b2d71c94cbd0f1365b6230b
+MFC;Fondo de Microfinancieras Fondo de Inversión Cerrado (MICROFIC);closed_end;available;historical_series;2882;2011-02-07;2018-12-28;a01846f65051b7ab04116b2eeea24121781b190648d1a0a3194131e1f9446d7e
+MFI;Microfinancieras Fondo de Inversión Cerrado II (MICROFIC II);closed_end;available;reporting_at_reference_cutoff;1562;2022-08-31;2026-12-20;abe997632bbfdd23f3683bc657bd4c75d4a2b7587292f21ef68880fa2b5eed86
+MFM;Mercantil Fondo Mutuo - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;11087;1996-08-02;2026-12-20;47e00493f4bf578b9d6f24da859d11db508b04f5849cbd062e6e2ac3f361dae2
+MIC;Microfinanzas - Fondo de Inversión Cerrado;closed_end;available;historical_series;9692;2009-10-22;2016-06-09;959242c7cef13cfffab4b82e226eed089c24ae2662eb4c057c32d99fd3d34839
+MPM;MiPyME Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2165;2021-01-05;2026-12-20;1e16d724f450c8ac6e8f660b8f2bd7257c725dccc02608796b65e3b9bc4ff5e0
+MSE;MSC SERCOM + Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;183;2026-06-20;2026-12-20;664573478b22166bbbacc0ed96232f098c5ee1bea0db2bac2d331591977b7d81
+MSP;MSC Productivo Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4329;2015-02-02;2026-12-20;b573beed253352894b2a3bc84435adbf3c23a5d3f83391a586bd00d435ed8835
+OAC;Operativo Avanza Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;143;2026-07-30;2026-12-20;fec76053bba1ad85fa04ac3cb301a997302ac1ffa4e2de803d7ba1be410f8bee
+OFI;Oportuno Fondo de Inversión Corto Plazo;open_end;available;reporting_at_reference_cutoff;8197;2004-06-30;2026-12-20;f3feb9c955518a3c6459b331aadca3da65b303c52f810b7b5695853da662b4bf
+OPU;Opción Fondo de Inversión Mediano Plazo;open_end;available;reporting_at_reference_cutoff;6863;2008-02-25;2026-12-20;b7c63154a7d90d39994d0616e099bfe8dbe30acbeac10128cb9f41bb98827e7f
+PBC;Portafolio Fondo de Inversión Mediano Plazo;open_end;available;reporting_at_reference_cutoff;10747;1997-07-08;2026-12-20;954f61d47ef533c6e36f4022657f0290015385685a55128d519c90fe65004649
+PFA;Fortaleza Planifica Fondo de Inversión Abierto Mediano Plazo;open_end;available;reporting_at_reference_cutoff;3619;2017-01-12;2026-12-20;ed6722ebc495840d858142328a3d555ad73bcfae9bad032925968faef71c9a8d
+PFI;PROYECCIÓN Fondo de Inversión Abierto de Largo Plazo;open_end;available;reporting_at_reference_cutoff;2760;2019-05-21;2026-12-20;8d868b3e70badbae0b16a5d2bc273fae217fd9354fced5c6fc6197ff6c837954
+PFM;Previsor Fondo Mutuo Largo Plazo;open_end;available;reporting_at_reference_cutoff;3236;2018-01-30;2026-12-20;2945473f7c3f09510fcf983ab508b613c8f3cddc3b8981915727d7ab19602d80
+PLT;Platinum Fondo Mutuo Mediano Plazo;open_end;available;reporting_at_reference_cutoff;406;2025-11-08;2026-12-20;9e11bea5c06f4500a65604265bdac552c1f299dfccab6fa627a16253bd24e577
+POS;Prossimo - Fondo de Inversión Abierto - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;8595;2003-05-30;2026-12-20;07751f52af2d4f26304e7e4017701d2ffb2c97ade09ae9ce50f9acba4e3eb356
+PQU;Proquinua Unión Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4984;2011-11-14;2026-12-20;5423e483b24f8354f703f345a2c01ec0dc545860485965d40f400b857d91fdae
+PRD;Fortaleza Produce Ganancia Fondo de Inversión Abierto Corto Plazo;open_end;available;reporting_at_reference_cutoff;11134;1996-06-14;2026-12-20;444953ed2d4f075ee642e1d97f9d29d336b46137902ce6141aeafe3865c30e7c
+PUC;PROPYME Unión Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;5360;2010-03-10;2026-12-20;b14967bdf5c35fc925d64fd81b299462cbdb4bea8ee42ea62a55a2cdd7f0c1e6
+RAC;Renta Activa Fondo de Inversión Abierto Corto Plazo;open_end;available;historical_series;6162;2009-02-27;2026-01-21;1efb38c95881722d614a616bb2fde18e285655eb12e16601d6f8518dbf1a0277
+RAE;Renta Activa Emergente Fondo de Inversión Cerrado de Capital Privado;closed_end;available;reporting_at_reference_cutoff;5075;2013-01-15;2026-12-20;b078bf8ec77cb806acf6eb25c02f3aae6f842ab999ba8f71755fcd157c854256
+RAF;Renta Activa Internacional Fondo de Inversión Cerrado;closed_end;available;historical_series;481;2010-06-10;2011-10-03;2cfe53416e5c68197f2ed5fb455a7492d92b0cb6f21b28692555164e2d7c9299
+RAG;Renta Activa Agroindustrial Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;2344;2020-07-09;2026-12-20;6662e3b858a153f0f0b7bd571de49807b01badb82d0c4c63ef9a89d7e316f979
+RAL;Renta Activa Largo Plazo Fondo de Inversión Abierto;open_end;available;historical_series;856;2010-01-11;2012-05-15;9bd4c575797e47bdf5f96ca37b5744ef3e0baa7e543b7b6097a14ed1abc59dcd
+RAP;Renta Activa PYME Fondo de Inversión Cerrado de Capital Privado;closed_end;available;historical_series;3566;2011-12-05;2021-09-08;0e2623f7bdb0c9318ea31504b3838aca3c1d338917c3795ea782915caa2fe47a
+RBF;Renta Activa Bolivianos - Fondo de Inversión Abierto de Corto Plazo;open_end;available;historical_series;5492;2010-12-29;2026-01-21;885bf946a240be59214acc3d3cbb48bd02ba490ceab0ce94816e5a734d42661d
+REP;Renta Activa Puente Fondo de Inversión Cerrado de Capital Privado;closed_end;available;reporting_at_reference_cutoff;4221;2015-05-20;2026-12-20;2c209ca8519ff455a30b519a9ab8748f1badadfce4eec56e4d12d539e5ef487b
+SEM;Sembrar Alimentario Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;5181;2012-10-02;2026-12-20;c1cd22b7a822c5b60244349b40e1f646dd8dcafc6185952bfd9da42d6211cce6
+SFI;Sembrar Exportador Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;3177;2018-03-29;2026-12-20;001c3557dbc12b2a27cbdca1aaf6f10bfcb30b17e4084dd2b7f0e268c873d919
+SFM;Superior Fondo Mutuo Largo Plazo;open_end;available;reporting_at_reference_cutoff;6913;2008-01-04;2026-12-20;266d90d01cb8e5071b9ae9378f65be0fcea9ca9953d43f4287e69ecf27f369b9
+SMC;Sembrar Micro Capital Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;5570;2011-09-08;2026-12-20;2a6acbb6958e966c297cc423416ee38ba4082319534797b790aeb6142e0025c8
+SPF;Sembrar Productivo Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;4073;2015-10-14;2026-12-20;9ae36c926d15f5a24be60635d8c25751d4abf10520d11a14875f1e72f4457f8d
+TFC;TERRA-PRODUCTIVO Fondo de Inversión Cerrado;closed_end;available;reporting_at_reference_cutoff;243;2026-04-21;2026-12-20;ca87302e31891a338e09d7d0f5afb2340b1c0e1ba934d19200ffe2d51239a0a3
+TUI;Trabajo Unión Bs. Fondo de Inversión Abierto - Corto Plazo;open_end;available;reporting_at_reference_cutoff;1574;2022-08-17;2026-12-20;47c8eb596c6e21c638374765d98fe53b6c44a010447044fb217fa779d5d3d2a6
+UFM;Ultra Fondo de Inversión Abierto de Mediano Plazo;open_end;available;reporting_at_reference_cutoff;6728;2008-07-07;2026-12-20;82c4bc313022386c29fa96c26282b50d48b2235b476b878a15e0ed899f652eea
+UNI;Fondo de Inversión Mutuo Unión - Mediano Plazo;open_end;available;reporting_at_reference_cutoff;10821;1997-04-22;2026-12-20;ce722b711ae3bb441058e0a5b2e9c3e46cf15a92a9c2687dc7babb6e1f3ecc10
+UPA;UFV Protección Fondo de Inversión Abierto de Mediano Plazo;open_end;available;reporting_at_reference_cutoff;313;2026-02-10;2026-12-20;fa42f1422bd550b0fb973beb0b9c68d514b469dceedc9b29a632529c2b11e256
+VUA;Valor UFV Fondo de Inversión Abierto Mediano Plazo;open_end;available;reporting_at_reference_cutoff;397;2025-11-18;2026-12-20;2dc97322f081451235bd8a3878a14868af4193f54dec40b51a3480fa2151ec81
+XTU;XTRAVALOR Unión FIA Mediano Plazo;open_end;available;reporting_at_reference_cutoff;6807;2008-04-18;2026-12-20;a34cc8abcf550bc084fe4a7d5ebe95668773ef48b62972c0e38aa8efd8dbd53c
 GAE;GanaEstratégico Fondo de Inversión Cerrado (GanaEstratégico FIC);closed_end;not_published_in_source_selector;not_assessed_without_history;0;;;
 GPA;GanaPrevisión Fondo de Inversión Abierto;open_end;not_published_in_source_selector;not_assessed_without_history;0;;;
 NMP;NEOFONDO Fondo de Inversión Abierto de Mediano Plazo;open_end;not_published_in_source_selector;not_assessed_without_history;0;;;
